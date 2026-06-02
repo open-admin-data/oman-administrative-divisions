@@ -1,0 +1,2682 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/om/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/oman-administrative-divisions",
+  "data": [
+    {
+      "id": "OM01",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      },
+      "code": {
+        "id": "OM01",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 8,
+        "village": 87
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.388",
+        "lon": "57.224"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/ad-dakhliyah-om01/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0101",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      },
+      "code": {
+        "id": "OM0101",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM01",
+          "level": 1,
+          "name": {
+            "local": "الداخلية",
+            "en": "Ad Dakhliyah",
+            "slug": "ad-dakhliyah-om01"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 10
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "21.706",
+        "lon": "57.536"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0102",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      },
+      "code": {
+        "id": "OM0102",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM01",
+          "level": 1,
+          "name": {
+            "local": "الداخلية",
+            "en": "Ad Dakhliyah",
+            "slug": "ad-dakhliyah-om01"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 9
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.912",
+        "lon": "56.892"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0103",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      },
+      "code": {
+        "id": "OM0103",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM01",
+          "level": 1,
+          "name": {
+            "local": "الداخلية",
+            "en": "Ad Dakhliyah",
+            "slug": "ad-dakhliyah-om01"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 18
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.644",
+        "lon": "56.997"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0104",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Bid Bid",
+        "en": "Bid Bid",
+        "slug": "bid-bid-om0104"
+      },
+      "code": {
+        "id": "OM0104",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM01",
+          "level": 1,
+          "name": {
+            "local": "الداخلية",
+            "en": "Ad Dakhliyah",
+            "slug": "ad-dakhliyah-om01"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.136",
+        "lon": "58.435"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0105",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      },
+      "code": {
+        "id": "OM0105",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM01",
+          "level": 1,
+          "name": {
+            "local": "الداخلية",
+            "en": "Ad Dakhliyah",
+            "slug": "ad-dakhliyah-om01"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 11
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.064",
+        "lon": "57.829"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0106",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "مـنح",
+        "en": "Manah",
+        "slug": "manah-om0106"
+      },
+      "code": {
+        "id": "OM0106",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM01",
+          "level": 1,
+          "name": {
+            "local": "الداخلية",
+            "en": "Ad Dakhliyah",
+            "slug": "ad-dakhliyah-om01"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 4
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.736",
+        "lon": "57.642"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0107",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      },
+      "code": {
+        "id": "OM0107",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM01",
+          "level": 1,
+          "name": {
+            "local": "الداخلية",
+            "en": "Ad Dakhliyah",
+            "slug": "ad-dakhliyah-om01"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 21
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.029",
+        "lon": "57.532"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0108",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      },
+      "code": {
+        "id": "OM0108",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM01",
+          "level": 1,
+          "name": {
+            "local": "الداخلية",
+            "en": "Ad Dakhliyah",
+            "slug": "ad-dakhliyah-om01"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 14
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.111",
+        "lon": "58.146"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM02",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      },
+      "code": {
+        "id": "OM02",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 6,
+        "village": 104
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "24.235",
+        "lon": "56.574"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/al-batinah-north-om02/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0209",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      },
+      "code": {
+        "id": "OM0209",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM02",
+          "level": 1,
+          "name": {
+            "local": "شمال الباطنة",
+            "en": "Al Batinah North",
+            "slug": "al-batinah-north-om02"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 15
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.734",
+        "lon": "57.066"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0210",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      },
+      "code": {
+        "id": "OM0210",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM02",
+          "level": 1,
+          "name": {
+            "local": "شمال الباطنة",
+            "en": "Al Batinah North",
+            "slug": "al-batinah-north-om02"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 25
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.704",
+        "lon": "57.481"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0211",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "لـوى",
+        "en": "Liwa",
+        "slug": "liwa-om0211"
+      },
+      "code": {
+        "id": "OM0211",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM02",
+          "level": 1,
+          "name": {
+            "local": "شمال الباطنة",
+            "en": "Al Batinah North",
+            "slug": "al-batinah-north-om02"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 9
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "24.361",
+        "lon": "56.361"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0212",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      },
+      "code": {
+        "id": "OM0212",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM02",
+          "level": 1,
+          "name": {
+            "local": "شمال الباطنة",
+            "en": "Al Batinah North",
+            "slug": "al-batinah-north-om02"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 21
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "24.093",
+        "lon": "56.725"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0213",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      },
+      "code": {
+        "id": "OM0213",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM02",
+          "level": 1,
+          "name": {
+            "local": "شمال الباطنة",
+            "en": "Al Batinah North",
+            "slug": "al-batinah-north-om02"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 12
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "24.755",
+        "lon": "56.311"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0214",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      },
+      "code": {
+        "id": "OM0214",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM02",
+          "level": 1,
+          "name": {
+            "local": "شمال الباطنة",
+            "en": "Al Batinah North",
+            "slug": "al-batinah-north-om02"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 22
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "24.288",
+        "lon": "56.535"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM03",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      },
+      "code": {
+        "id": "OM03",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 5,
+        "village": 30
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.483",
+        "lon": "57.649"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/al-batinah-south-om03/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0315",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "A Rustaq",
+        "en": "A Rustaq",
+        "slug": "a-rustaq-om0315"
+      },
+      "code": {
+        "id": "OM0315",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM03",
+          "level": 1,
+          "name": {
+            "local": "جنوب الباطنة",
+            "en": "Al Batinah South",
+            "slug": "al-batinah-south-om03"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.365",
+        "lon": "57.472"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0316",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "العـوابي",
+        "en": "Al Awabi",
+        "slug": "al-awabi-om0316"
+      },
+      "code": {
+        "id": "OM0316",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM03",
+          "level": 1,
+          "name": {
+            "local": "جنوب الباطنة",
+            "en": "Al Batinah South",
+            "slug": "al-batinah-south-om03"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 5
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.438",
+        "lon": "57.749"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0317",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Al Masnaah",
+        "en": "Al Masnaah",
+        "slug": "al-masnaah-om0317"
+      },
+      "code": {
+        "id": "OM0317",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM03",
+          "level": 1,
+          "name": {
+            "local": "جنوب الباطنة",
+            "en": "Al Batinah South",
+            "slug": "al-batinah-south-om03"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.678",
+        "lon": "57.721"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0318",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      },
+      "code": {
+        "id": "OM0318",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM03",
+          "level": 1,
+          "name": {
+            "local": "جنوب الباطنة",
+            "en": "Al Batinah South",
+            "slug": "al-batinah-south-om03"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 17
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.653",
+        "lon": "57.96"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0319",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      },
+      "code": {
+        "id": "OM0319",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM03",
+          "level": 1,
+          "name": {
+            "local": "جنوب الباطنة",
+            "en": "Al Batinah South",
+            "slug": "al-batinah-south-om03"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 8
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.379",
+        "lon": "57.937"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM04",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "البريمي",
+        "en": "Al Buraymi",
+        "slug": "al-buraymi-om04"
+      },
+      "code": {
+        "id": "OM04",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 2,
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "24.292",
+        "lon": "56.045"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/al-buraymi-om04/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0420",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "البريمي",
+        "en": "Al Buraimi",
+        "slug": "al-buraimi-om0420"
+      },
+      "code": {
+        "id": "OM0420",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM04",
+        "level": 1,
+        "name": {
+          "local": "البريمي",
+          "en": "Al Buraymi",
+          "slug": "al-buraymi-om04"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM04",
+          "level": 1,
+          "name": {
+            "local": "البريمي",
+            "en": "Al Buraymi",
+            "slug": "al-buraymi-om04"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.973",
+        "lon": "55.81"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0421",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Mahdha",
+        "en": "Mahdha",
+        "slug": "mahdha-om0421"
+      },
+      "code": {
+        "id": "OM0421",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM04",
+        "level": 1,
+        "name": {
+          "local": "البريمي",
+          "en": "Al Buraymi",
+          "slug": "al-buraymi-om04"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM04",
+          "level": 1,
+          "name": {
+            "local": "البريمي",
+            "en": "Al Buraymi",
+            "slug": "al-buraymi-om04"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "24.504",
+        "lon": "56.007"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM05",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "الظاهرة",
+        "en": "Al Dhahira",
+        "slug": "al-dhahira-om05"
+      },
+      "code": {
+        "id": "OM05",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 3,
+        "village": 26
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.005",
+        "lon": "55.988"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/al-dhahira-om05/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0522",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "ضـنـك",
+        "en": "Dhank",
+        "slug": "dhank-om0522"
+      },
+      "code": {
+        "id": "OM0522",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM05",
+          "level": 1,
+          "name": {
+            "local": "الظاهرة",
+            "en": "Al Dhahira",
+            "slug": "al-dhahira-om05"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.451",
+        "lon": "55.851"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0523",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      },
+      "code": {
+        "id": "OM0523",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM05",
+          "level": 1,
+          "name": {
+            "local": "الظاهرة",
+            "en": "Al Dhahira",
+            "slug": "al-dhahira-om05"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 26
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.674",
+        "lon": "55.951"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0524",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "ينقل",
+        "en": "Yanqul",
+        "slug": "yanqul-om0524"
+      },
+      "code": {
+        "id": "OM0524",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM05",
+          "level": 1,
+          "name": {
+            "local": "الظاهرة",
+            "en": "Al Dhahira",
+            "slug": "al-dhahira-om05"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.674",
+        "lon": "56.551"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM06",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "الوسطى",
+        "en": "Al Wusta",
+        "slug": "al-wusta-om06"
+      },
+      "code": {
+        "id": "OM06",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 1,
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "20.476",
+        "lon": "56.904"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/al-wusta-om06/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0625",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Al Wusta",
+        "en": "Al Wusta",
+        "slug": "al-wusta-om0625"
+      },
+      "code": {
+        "id": "OM0625",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM06",
+        "level": 1,
+        "name": {
+          "local": "الوسطى",
+          "en": "Al Wusta",
+          "slug": "al-wusta-om06"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM06",
+          "level": 1,
+          "name": {
+            "local": "الوسطى",
+            "en": "Al Wusta",
+            "slug": "al-wusta-om06"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "20.476",
+        "lon": "56.904"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM07",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      },
+      "code": {
+        "id": "OM07",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 5,
+        "village": 46
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "21.722",
+        "lon": "58.547"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/ash-sharqiyah-north-om07/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0726",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      },
+      "code": {
+        "id": "OM0726",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM07",
+          "level": 1,
+          "name": {
+            "local": "شمال الشرقية",
+            "en": "Ash Sharqiyah North",
+            "slug": "ash-sharqiyah-north-om07"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 32
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "21.828",
+        "lon": "58.22"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0727",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "القابل",
+        "en": "Al Qabil",
+        "slug": "al-qabil-om0727"
+      },
+      "code": {
+        "id": "OM0727",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM07",
+          "level": 1,
+          "name": {
+            "local": "شمال الشرقية",
+            "en": "Ash Sharqiyah North",
+            "slug": "ash-sharqiyah-north-om07"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 4
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.178",
+        "lon": "59.236"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0728",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Al Wafi",
+        "en": "Al Wafi",
+        "slug": "al-wafi-om0728"
+      },
+      "code": {
+        "id": "OM0728",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM07",
+          "level": 1,
+          "name": {
+            "local": "شمال الشرقية",
+            "en": "Ash Sharqiyah North",
+            "slug": "ash-sharqiyah-north-om07"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.159",
+        "lon": "59.368"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0729",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Biddiya",
+        "en": "Biddiya",
+        "slug": "biddiya-om0729"
+      },
+      "code": {
+        "id": "OM0729",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM07",
+          "level": 1,
+          "name": {
+            "local": "شمال الشرقية",
+            "en": "Ash Sharqiyah North",
+            "slug": "ash-sharqiyah-north-om07"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "21.722",
+        "lon": "58.697"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0730",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      },
+      "code": {
+        "id": "OM0730",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM07",
+          "level": 1,
+          "name": {
+            "local": "شمال الشرقية",
+            "en": "Ash Sharqiyah North",
+            "slug": "ash-sharqiyah-north-om07"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 10
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.519",
+        "lon": "58.495"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM08",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "جنوب الشرقية",
+        "en": "Ash Sharqiyah South",
+        "slug": "ash-sharqiyah-south-om08"
+      },
+      "code": {
+        "id": "OM08",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 3,
+        "village": 51
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.116",
+        "lon": "59.521"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/ash-sharqiyah-south-om08/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0831",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      },
+      "code": {
+        "id": "OM0831",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM08",
+          "level": 1,
+          "name": {
+            "local": "جنوب الشرقية",
+            "en": "Ash Sharqiyah South",
+            "slug": "ash-sharqiyah-south-om08"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 32
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "21.855",
+        "lon": "59.311"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0832",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "مصـيره",
+        "en": "Masirah",
+        "slug": "masirah-om0832"
+      },
+      "code": {
+        "id": "OM0832",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM08",
+          "level": 1,
+          "name": {
+            "local": "جنوب الشرقية",
+            "en": "Ash Sharqiyah South",
+            "slug": "ash-sharqiyah-south-om08"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "20.429",
+        "lon": "58.796"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0833",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      },
+      "code": {
+        "id": "OM0833",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM08",
+          "level": 1,
+          "name": {
+            "local": "جنوب الشرقية",
+            "en": "Ash Sharqiyah South",
+            "slug": "ash-sharqiyah-south-om08"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 18
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "22.586",
+        "lon": "59.41"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM09",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      },
+      "code": {
+        "id": "OM09",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 7,
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "18.86",
+        "lon": "54.557"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/dhofar-om09/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM0934",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Al Halaniyat Islands",
+        "en": "Al Halaniyat Islands",
+        "slug": "al-halaniyat-islands-om0934"
+      },
+      "code": {
+        "id": "OM0934",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM09",
+          "level": 1,
+          "name": {
+            "local": "ظفار",
+            "en": "Dhofar",
+            "slug": "dhofar-om09"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "17.517",
+        "lon": "56.015"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0935",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Marbat",
+        "en": "Marbat",
+        "slug": "marbat-om0935"
+      },
+      "code": {
+        "id": "OM0935",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM09",
+          "level": 1,
+          "name": {
+            "local": "ظفار",
+            "en": "Dhofar",
+            "slug": "dhofar-om09"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "17.37",
+        "lon": "54.728"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0936",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "مقشن",
+        "en": "Muqshin",
+        "slug": "muqshin-om0936"
+      },
+      "code": {
+        "id": "OM0936",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM09",
+          "level": 1,
+          "name": {
+            "local": "ظفار",
+            "en": "Dhofar",
+            "slug": "dhofar-om09"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "19.458",
+        "lon": "54.87"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0937",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "صــلالـة",
+        "en": "Salalah",
+        "slug": "salalah-om0937"
+      },
+      "code": {
+        "id": "OM0937",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM09",
+          "level": 1,
+          "name": {
+            "local": "ظفار",
+            "en": "Dhofar",
+            "slug": "dhofar-om09"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "17.047",
+        "lon": "53.467"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0938",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Sudh",
+        "en": "Sudh",
+        "slug": "sudh-om0938"
+      },
+      "code": {
+        "id": "OM0938",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM09",
+          "level": 1,
+          "name": {
+            "local": "ظفار",
+            "en": "Dhofar",
+            "slug": "dhofar-om09"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "17.726",
+        "lon": "55.027"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0939",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "طاقة",
+        "en": "Taqah",
+        "slug": "taqah-om0939"
+      },
+      "code": {
+        "id": "OM0939",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM09",
+          "level": 1,
+          "name": {
+            "local": "ظفار",
+            "en": "Dhofar",
+            "slug": "dhofar-om09"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "17.215",
+        "lon": "54.375"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM0940",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "ثمريت",
+        "en": "Thumrait",
+        "slug": "thumrait-om0940"
+      },
+      "code": {
+        "id": "OM0940",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM09",
+          "level": 1,
+          "name": {
+            "local": "ظفار",
+            "en": "Dhofar",
+            "slug": "dhofar-om09"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "18.061",
+        "lon": "53.623"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM10",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      },
+      "code": {
+        "id": "OM10",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 4,
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "25.997",
+        "lon": "56.298"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/musandam-om10/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM1041",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Al Khasab",
+        "en": "Al Khasab",
+        "slug": "al-khasab-om1041"
+      },
+      "code": {
+        "id": "OM1041",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM10",
+        "level": 1,
+        "name": {
+          "local": "مسندم",
+          "en": "Musandam",
+          "slug": "musandam-om10"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM10",
+          "level": 1,
+          "name": {
+            "local": "مسندم",
+            "en": "Musandam",
+            "slug": "musandam-om10"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "26.088",
+        "lon": "56.306"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM1042",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Bukha",
+        "en": "Bukha",
+        "slug": "bukha-om1042"
+      },
+      "code": {
+        "id": "OM1042",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM10",
+        "level": 1,
+        "name": {
+          "local": "مسندم",
+          "en": "Musandam",
+          "slug": "musandam-om10"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM10",
+          "level": 1,
+          "name": {
+            "local": "مسندم",
+            "en": "Musandam",
+            "slug": "musandam-om10"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "26.008",
+        "lon": "56.23"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM1043",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Diba",
+        "en": "Diba",
+        "slug": "diba-om1043"
+      },
+      "code": {
+        "id": "OM1043",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM10",
+        "level": 1,
+        "name": {
+          "local": "مسندم",
+          "en": "Musandam",
+          "slug": "musandam-om10"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM10",
+          "level": 1,
+          "name": {
+            "local": "مسندم",
+            "en": "Musandam",
+            "slug": "musandam-om10"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "25.762",
+        "lon": "56.235"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM1044",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Madha",
+        "en": "Madha",
+        "slug": "madha-om1044"
+      },
+      "code": {
+        "id": "OM1044",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM10",
+        "level": 1,
+        "name": {
+          "local": "مسندم",
+          "en": "Musandam",
+          "slug": "musandam-om10"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM10",
+          "level": 1,
+          "name": {
+            "local": "مسندم",
+            "en": "Musandam",
+            "slug": "musandam-om10"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "26.258",
+        "lon": "56.331"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM11",
+      "level": 1,
+      "level_name": {
+        "local": "محافظة",
+        "en": "Governorate"
+      },
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      },
+      "code": {
+        "id": "OM11",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "wilayat": 5,
+        "village": 17
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.25",
+        "lon": "58.76"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/om/governorates/muscat-om11/",
+        "api": "https://openadmindata.org/api/om/"
+      }
+    },
+    {
+      "id": "OM1145",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "A Seeb",
+        "en": "A Seeb",
+        "slug": "a-seeb-om1145"
+      },
+      "code": {
+        "id": "OM1145",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM11",
+          "level": 1,
+          "name": {
+            "local": "مسقط",
+            "en": "Muscat",
+            "slug": "muscat-om11"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.582",
+        "lon": "58.236"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM1146",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Bausher",
+        "en": "Bausher",
+        "slug": "bausher-om1146"
+      },
+      "code": {
+        "id": "OM1146",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM11",
+          "level": 1,
+          "name": {
+            "local": "مسقط",
+            "en": "Muscat",
+            "slug": "muscat-om11"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.406",
+        "lon": "58.505"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM1147",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "مسـقط",
+        "en": "Muscat",
+        "slug": "muscat-om1147"
+      },
+      "code": {
+        "id": "OM1147",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM11",
+          "level": 1,
+          "name": {
+            "local": "مسقط",
+            "en": "Muscat",
+            "slug": "muscat-om11"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 7
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.48",
+        "lon": "58.663"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM1148",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      },
+      "code": {
+        "id": "OM1148",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM11",
+          "level": 1,
+          "name": {
+            "local": "مسقط",
+            "en": "Muscat",
+            "slug": "muscat-om11"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 10
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.568",
+        "lon": "58.502"
+      },
+      "metadata": {},
+      "source": {}
+    },
+    {
+      "id": "OM1149",
+      "level": 2,
+      "level_name": {
+        "local": "ولاية",
+        "en": "Wilayat"
+      },
+      "name": {
+        "local": "Quriyat",
+        "en": "Quriyat",
+        "slug": "quriyat-om1149"
+      },
+      "code": {
+        "id": "OM1149",
+        "iso": null
+      },
+      "parent": {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      "ancestors": [
+        {
+          "id": "OM11",
+          "level": 1,
+          "name": {
+            "local": "مسقط",
+            "en": "Muscat",
+            "slug": "muscat-om11"
+          }
+        }
+      ],
+      "children_count": {
+        "village": 0
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "23.129",
+        "lon": "58.786"
+      },
+      "metadata": {},
+      "source": {}
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Al Buraymi — Oman Administrative Divisions
+
+> 2 wilayats, 0 villages
+> Code: OM04
+> Coordinates: 24.292, 56.045
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### البريمي (Al Buraimi)
+
+Code: OM0420, Coordinates: 23.973, 55.81
+Villages: 0
+
+### Mahdha
+
+Code: OM0421, Coordinates: 24.504, 56.007
+Villages: 0
+

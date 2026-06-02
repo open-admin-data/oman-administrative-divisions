@@ -1,0 +1,47 @@
+{
+  "id": "OM1041",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Al Khasab",
+    "en": "Al Khasab",
+    "slug": "al-khasab-om1041"
+  },
+  "code": {
+    "id": "OM1041",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM10",
+    "level": 1,
+    "name": {
+      "local": "مسندم",
+      "en": "Musandam",
+      "slug": "musandam-om10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM10",
+      "level": 1,
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "26.088",
+    "lon": "56.306"
+  },
+  "metadata": {},
+  "source": {}
+}

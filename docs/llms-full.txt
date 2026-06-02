@@ -1,0 +1,33 @@
+# Oman Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Per-Governorate Data Files
+
+- [Ad Dakhliyah](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/ad-dakhliyah-om01.txt) — 8 wilayats, 87 villages
+- [Al Batinah North](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/al-batinah-north-om02.txt) — 6 wilayats, 104 villages
+- [Al Batinah South](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/al-batinah-south-om03.txt) — 5 wilayats, 30 villages
+- [Al Buraymi](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/al-buraymi-om04.txt) — 2 wilayats, 0 villages
+- [Al Dhahira](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/al-dhahira-om05.txt) — 3 wilayats, 26 villages
+- [Al Wusta](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/al-wusta-om06.txt) — 1 wilayats, 0 villages
+- [Ash Sharqiyah North](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/ash-sharqiyah-north-om07.txt) — 5 wilayats, 46 villages
+- [Ash Sharqiyah South](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/ash-sharqiyah-south-om08.txt) — 3 wilayats, 51 villages
+- [Dhofar](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/dhofar-om09.txt) — 7 wilayats, 0 villages
+- [Musandam](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/musandam-om10.txt) — 4 wilayats, 0 villages
+- [Muscat](https://github.com/open-admin-data/oman-administrative-divisions/blob/main/docs/llms-full/muscat-om11.txt) — 5 wilayats, 17 villages
+
+## Summary
+
+| Governorate | Wilayats | Villages | 
+|---|---|---|
+| Ad Dakhliyah | 8 | 87 | 
+| Al Batinah North | 6 | 104 | 
+| Al Batinah South | 5 | 30 | 
+| Al Buraymi | 2 | 0 | 
+| Al Dhahira | 3 | 26 | 
+| Al Wusta | 1 | 0 | 
+| Ash Sharqiyah North | 5 | 46 | 
+| Ash Sharqiyah South | 3 | 51 | 
+| Dhofar | 7 | 0 | 
+| Musandam | 4 | 0 | 
+| Muscat | 5 | 17 | 

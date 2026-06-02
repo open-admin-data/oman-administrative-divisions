@@ -1,0 +1,56 @@
+[
+  {
+    "id": "OM0832_ras-halaf",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "راس حلف",
+      "en": "Ras Halaf",
+      "slug": "ras-halaf"
+    },
+    "code": {
+      "id": "OM0832_ras-halaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0832",
+      "level": 2,
+      "name": {
+        "local": "مصـيره",
+        "en": "Masirah",
+        "slug": "masirah-om0832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0832",
+        "level": 2,
+        "name": {
+          "local": "مصـيره",
+          "en": "Masirah",
+          "slug": "masirah-om0832"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "20.66",
+      "lon": "58.876"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

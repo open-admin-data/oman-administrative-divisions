@@ -1,0 +1,920 @@
+[
+  {
+    "id": "OM0318_al-aqadah-west",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العقدة الغربية",
+      "en": "Al Aqadah West",
+      "slug": "al-aqadah-west"
+    },
+    "code": {
+      "id": "OM0318_al-aqadah-west",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.699",
+      "lon": "57.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-aqir",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العقير",
+      "en": "Al Aqir",
+      "slug": "al-aqir"
+    },
+    "code": {
+      "id": "OM0318_al-aqir",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.661",
+      "lon": "57.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-balah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البلة",
+      "en": "Al Balah",
+      "slug": "al-balah"
+    },
+    "code": {
+      "id": "OM0318_al-balah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.713",
+      "lon": "57.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-basat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الباسط",
+      "en": "Al Basat",
+      "slug": "al-basat"
+    },
+    "code": {
+      "id": "OM0318_al-basat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.706",
+      "lon": "57.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-haram-south",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الهرم الجنوبية",
+      "en": "Al Haram South",
+      "slug": "al-haram-south"
+    },
+    "code": {
+      "id": "OM0318_al-haram-south",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.635",
+      "lon": "57.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-jahilah-east",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الجحيله (شرق)",
+      "en": "Al Jahilah (East)",
+      "slug": "al-jahilah-east"
+    },
+    "code": {
+      "id": "OM0318_al-jahilah-east",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.714",
+      "lon": "57.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-janinah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الجنينه",
+      "en": "Al Janinah",
+      "slug": "al-janinah"
+    },
+    "code": {
+      "id": "OM0318_al-janinah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.682",
+      "lon": "57.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-maragh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المراغ",
+      "en": "Al Maragh",
+      "slug": "al-maragh"
+    },
+    "code": {
+      "id": "OM0318_al-maragh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.703",
+      "lon": "57.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-marighat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المريغات",
+      "en": "Al Marighat",
+      "slug": "al-marighat"
+    },
+    "code": {
+      "id": "OM0318_al-marighat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.682",
+      "lon": "57.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-marisi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المريصي",
+      "en": "Al Marisi",
+      "slug": "al-marisi"
+    },
+    "code": {
+      "id": "OM0318_al-marisi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.714",
+      "lon": "57.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-ramis-north",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الرميس الشمالية",
+      "en": "Al Ramis North",
+      "slug": "al-ramis-north"
+    },
+    "code": {
+      "id": "OM0318_al-ramis-north",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.443",
+      "lon": "58.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-sawadi-al-sahal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السوادي الساحل",
+      "en": "Al Sawadi Al Sahal",
+      "slug": "al-sawadi-al-sahal"
+    },
+    "code": {
+      "id": "OM0318_al-sawadi-al-sahal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.743",
+      "lon": "57.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_al-sumahan-south",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصومحان الجنوبية",
+      "en": "Al Sumahan South",
+      "slug": "al-sumahan-south"
+    },
+    "code": {
+      "id": "OM0318_al-sumahan-south",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.655",
+      "lon": "57.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_halah-al-ajam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حلة العجم",
+      "en": "Halah Al Ajam",
+      "slug": "halah-al-ajam"
+    },
+    "code": {
+      "id": "OM0318_halah-al-ajam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.704",
+      "lon": "57.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_hayy-asam-west",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي عاصم الغربية",
+      "en": "Hayy Asam West",
+      "slug": "hayy-asam-west"
+    },
+    "code": {
+      "id": "OM0318_hayy-asam-west",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.68",
+      "lon": "57.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_qarahah-al-balush",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قرحة البلوش",
+      "en": "Qarahah Al Balush",
+      "slug": "qarahah-al-balush"
+    },
+    "code": {
+      "id": "OM0318_qarahah-al-balush",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.706",
+      "lon": "57.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318_sawadi-al-hakaman",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سوادي الحكمان",
+      "en": "Sawadi Al Hakaman",
+      "slug": "sawadi-al-hakaman"
+    },
+    "code": {
+      "id": "OM0318_sawadi-al-hakaman",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0318",
+      "level": 2,
+      "name": {
+        "local": "بـركـاء",
+        "en": "Barka",
+        "slug": "barka-om0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0318",
+        "level": 2,
+        "name": {
+          "local": "بـركـاء",
+          "en": "Barka",
+          "slug": "barka-om0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.714",
+      "lon": "57.848"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

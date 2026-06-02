@@ -1,0 +1,102 @@
+# Muscat — Oman Administrative Divisions
+
+> 5 wilayats, 17 villages
+> Code: OM11
+> Coordinates: 23.25, 58.76
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### A Seeb
+
+Code: OM1145, Coordinates: 23.582, 58.236
+Villages: 0
+
+### Bausher
+
+Code: OM1146, Coordinates: 23.406, 58.505
+Villages: 0
+
+### مسـقط (Muscat)
+
+Code: OM1147, Coordinates: 23.48, 58.663
+Villages: 7
+
+#### الخيران (Al Khairan)
+
+Code: OM1147_al-khairan, Coordinates: 23.512, 58.74
+
+#### الراوية (Al Rawayah)
+
+Code: OM1147_al-rawayah, Coordinates: 23.575, 58.302
+
+#### السيفة (Al Sifah)
+
+Code: OM1147_al-sifah, Coordinates: 23.61, 58.454
+
+#### ميابين (Mayabin)
+
+Code: OM1147_mayabin, Coordinates: 23.594, 58.402
+
+#### قنتب (Qantab)
+
+Code: OM1147_qantab, Coordinates: 23.591, 58.386
+
+#### سـداب (Sidab)
+
+Code: OM1147_sidab, Coordinates: 23.589, 58.598
+
+#### يتـي (Yiti)
+
+Code: OM1147_yiti, Coordinates: 23.507, 58.663
+
+### مطرح (Muttrah)
+
+Code: OM1148, Coordinates: 23.568, 58.502
+Villages: 10
+
+#### الولجة (Al Walajah)
+
+Code: OM1148_al-walajah, Coordinates: 23.591, 58.549
+
+#### الوشل (Al Washal)
+
+Code: OM1148_al-washal, Coordinates: 23.704, 57.897
+
+#### الوطيه (Al Wutayyah)
+
+Code: OM1148_al-wutayyah, Coordinates: 23.602, 58.511
+
+#### الزاهيه (Al Zahiyah)
+
+Code: OM1148_al-zahiyah, Coordinates: 23.622, 58.56
+
+#### دارسيت الساحل (Darsait Coast)
+
+Code: OM1148_darsait-coast, Coordinates: 23.628, 58.542
+
+#### حلة القرين (Halah Al Qarin)
+
+Code: OM1148_halah-al-qarin, Coordinates: 23.589, 58.544
+
+#### حلة الصاغة (Halah Al Saghah)
+
+Code: OM1148_halah-al-saghah, Coordinates: 23.623, 58.561
+
+#### روي (Ruwi)
+
+Code: OM1148_ruwi, Coordinates: 23.602, 58.54
+
+#### وادي عدي (Wadi Adi)
+
+Code: OM1148_wadi-adi, Coordinates: 23.586, 58.519
+
+#### الوادي الكبير (Wadi Kabir)
+
+Code: OM1148_wadi-kabir, Coordinates: 23.581, 58.564
+
+### Quriyat
+
+Code: OM1149, Coordinates: 23.129, 58.786
+Villages: 0
+

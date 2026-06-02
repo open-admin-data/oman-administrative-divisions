@@ -1,0 +1,47 @@
+{
+  "id": "OM0522",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "ضـنـك",
+    "en": "Dhank",
+    "slug": "dhank-om0522"
+  },
+  "code": {
+    "id": "OM0522",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM05",
+    "level": 1,
+    "name": {
+      "local": "الظاهرة",
+      "en": "Al Dhahira",
+      "slug": "al-dhahira-om05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM05",
+      "level": 1,
+      "name": {
+        "local": "الظاهرة",
+        "en": "Al Dhahira",
+        "slug": "al-dhahira-om05"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.451",
+    "lon": "55.851"
+  },
+  "metadata": {},
+  "source": {}
+}

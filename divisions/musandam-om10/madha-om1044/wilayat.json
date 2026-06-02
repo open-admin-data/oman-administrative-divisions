@@ -1,0 +1,47 @@
+{
+  "id": "OM1044",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Madha",
+    "en": "Madha",
+    "slug": "madha-om1044"
+  },
+  "code": {
+    "id": "OM1044",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM10",
+    "level": 1,
+    "name": {
+      "local": "مسندم",
+      "en": "Musandam",
+      "slug": "musandam-om10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM10",
+      "level": 1,
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "26.258",
+    "lon": "56.331"
+  },
+  "metadata": {},
+  "source": {}
+}

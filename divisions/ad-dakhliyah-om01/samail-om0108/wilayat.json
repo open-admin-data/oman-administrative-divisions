@@ -1,0 +1,47 @@
+{
+  "id": "OM0108",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "سـمائل",
+    "en": "Samail",
+    "slug": "samail-om0108"
+  },
+  "code": {
+    "id": "OM0108",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM01",
+    "level": 1,
+    "name": {
+      "local": "الداخلية",
+      "en": "Ad Dakhliyah",
+      "slug": "ad-dakhliyah-om01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.111",
+    "lon": "58.146"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "OM0938",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Sudh",
+    "en": "Sudh",
+    "slug": "sudh-om0938"
+  },
+  "code": {
+    "id": "OM0938",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM09",
+    "level": 1,
+    "name": {
+      "local": "ظفار",
+      "en": "Dhofar",
+      "slug": "dhofar-om09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.726",
+    "lon": "55.027"
+  },
+  "metadata": {},
+  "source": {}
+}

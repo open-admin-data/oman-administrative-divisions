@@ -1,0 +1,47 @@
+{
+  "id": "OM0420",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "البريمي",
+    "en": "Al Buraimi",
+    "slug": "al-buraimi-om0420"
+  },
+  "code": {
+    "id": "OM0420",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM04",
+    "level": 1,
+    "name": {
+      "local": "البريمي",
+      "en": "Al Buraymi",
+      "slug": "al-buraymi-om04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM04",
+      "level": 1,
+      "name": {
+        "local": "البريمي",
+        "en": "Al Buraymi",
+        "slug": "al-buraymi-om04"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.973",
+    "lon": "55.81"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,34 @@
+{
+  "id": "OM04",
+  "level": 1,
+  "level_name": {
+    "local": "محافظة",
+    "en": "Governorate"
+  },
+  "name": {
+    "local": "البريمي",
+    "en": "Al Buraymi",
+    "slug": "al-buraymi-om04"
+  },
+  "code": {
+    "id": "OM04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "wilayat": 2,
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.292",
+    "lon": "56.045"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/om/governorates/al-buraymi-om04/",
+    "api": "https://openadmindata.org/api/om/"
+  }
+}

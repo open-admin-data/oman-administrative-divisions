@@ -1,0 +1,47 @@
+{
+  "id": "OM0729",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Biddiya",
+    "en": "Biddiya",
+    "slug": "biddiya-om0729"
+  },
+  "code": {
+    "id": "OM0729",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM07",
+    "level": 1,
+    "name": {
+      "local": "شمال الشرقية",
+      "en": "Ash Sharqiyah North",
+      "slug": "ash-sharqiyah-north-om07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "21.722",
+    "lon": "58.697"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,218 @@
+# Ash Sharqiyah North — Oman Administrative Divisions
+
+> 5 wilayats, 46 villages
+> Code: OM07
+> Coordinates: 21.722, 58.547
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### المضيبي (Al Mudhaibi)
+
+Code: OM0726, Coordinates: 21.828, 58.22
+Villages: 32
+
+#### ابو عبالي الساحل (Abu Abali Al Sahal)
+
+Code: OM0726_abu-abali-al-sahal, Coordinates: 23.77, 57.683
+
+#### الافلاج (Al Afalaj)
+
+Code: OM0726_al-afalaj, Coordinates: 22.386, 58.213
+
+#### العينين (Al Ainin)
+
+Code: OM0726_al-ainin, Coordinates: 22.572, 58.131
+
+#### العلياء (Al Alaya)
+
+Code: OM0726_al-alaya, Coordinates: 22.921, 58.041
+
+#### البديعة (Al Badiah)
+
+Code: OM0726_al-badiah, Coordinates: 23.777, 57.635
+
+#### الفتح (Al Fatah)
+
+Code: OM0726_al-fatah, Coordinates: 22.615, 58.135
+
+#### الجرداء (Al Jarada)
+
+Code: OM0726_al-jarada, Coordinates: 23.035, 58.194
+
+#### الخضراء غرب (Al Khadara West)
+
+Code: OM0726_al-khadara-west, Coordinates: 22.797, 58.003
+
+#### الخشبة (Al Khashabah)
+
+Code: OM0726_al-khashabah, Coordinates: 22.656, 58.045
+
+#### المضيبي (Al Madibi)
+
+Code: OM0726_al-madibi, Coordinates: 22.576, 58.115
+
+#### المغسر (Al Maghsar)
+
+Code: OM0726_al-maghsar, Coordinates: 23.736, 57.681
+
+#### المخترع (Al Makhtar)
+
+Code: OM0726_al-makhtar, Coordinates: 22.671, 57.987
+
+#### الملدة (Al Maladah)
+
+Code: OM0726_al-maladah, Coordinates: 23.76, 57.555
+
+#### المصينعة الغربية (Al Masinah West)
+
+Code: OM0726_al-masinah-west, Coordinates: 23.706, 57.918
+
+#### القرط (Al Qarat)
+
+Code: OM0726_al-qarat, Coordinates: 23.747, 57.633
+
+#### القريحات (Al Qarihat)
+
+Code: OM0726_al-qarihat, Coordinates: 23.762, 57.603
+
+#### القريم (Al Qarim)
+
+Code: OM0726_al-qarim, Coordinates: 23.784, 57.614
+
+#### الروضه (Al Rudah)
+
+Code: OM0726_al-rudah, Coordinates: 22.895, 58.233
+
+#### الصويريج (Al Sawyarij)
+
+Code: OM0726_al-sawyarij, Coordinates: 22.84, 58.161
+
+#### الشارق (Al Sharaq)
+
+Code: OM0726_al-sharaq, Coordinates: 22.525, 58.117
+
+#### الشرس (Al Sharas)
+
+Code: OM0726_al-sharas, Coordinates: 23.791, 57.603
+
+#### الشريعة (Al Shariah)
+
+Code: OM0726_al-shariah, Coordinates: 22.808, 58.155
+
+#### الشعيبه (Al Shibah)
+
+Code: OM0726_al-shibah, Coordinates: 23.766, 57.648
+
+#### الطريف الشمالية (Al Tarif North)
+
+Code: OM0726_al-tarif-north, Coordinates: 23.755, 57.626
+
+#### الزاهرة (Al Zaharah)
+
+Code: OM0726_al-zaharah, Coordinates: 22.144, 58.29
+
+#### بعد (Bad)
+
+Code: OM0726_bad, Coordinates: 22.695, 58.545
+
+#### برج آل خميس (Baraj Al Khamis)
+
+Code: OM0726_baraj-al-khamis, Coordinates: 23.762, 57.651
+
+#### لـزق (Lazaq)
+
+Code: OM0726_lazaq, Coordinates: 22.717, 58.169
+
+#### محاره (Maharah)
+
+Code: OM0726_maharah, Coordinates: 23.744, 57.707
+
+#### سمد الجديدة (Samad New)
+
+Code: OM0726_samad-new, Coordinates: 22.766, 58.144
+
+#### ودام الغاف (Wadam Al Ghaf)
+
+Code: OM0726_wadam-al-ghaf, Coordinates: 23.768, 57.547
+
+#### ودام الساحل (Wadam Al Sahal)
+
+Code: OM0726_wadam-al-sahal, Coordinates: 23.809, 57.549
+
+### القابل (Al Qabil)
+
+Code: OM0727, Coordinates: 22.178, 59.236
+Villages: 4
+
+#### المضيرب (Al Madirab)
+
+Code: OM0727_al-madirab, Coordinates: 22.594, 58.681
+
+#### المعترض (Al Matrad)
+
+Code: OM0727_al-matrad, Coordinates: 22.728, 58.663
+
+#### النبـأ (Al Naba)
+
+Code: OM0727_al-naba, Coordinates: 22.738, 58.694
+
+#### القابل (Al Qabal)
+
+Code: OM0727_al-qabal, Coordinates: 22.572, 58.692
+
+### Al Wafi
+
+Code: OM0728, Coordinates: 22.159, 59.368
+Villages: 0
+
+### Biddiya
+
+Code: OM0729, Coordinates: 21.722, 58.697
+Villages: 0
+
+### ابـراء (Ibra)
+
+Code: OM0730, Coordinates: 22.519, 58.495
+Villages: 10
+
+#### الدكيك (Al Dakik)
+
+Code: OM0730_al-dakik, Coordinates: 22.71, 58.538
+
+#### اليحمدي (Al Ihamadi)
+
+Code: OM0730_al-ihamadi, Coordinates: 22.751, 58.51
+
+#### المعترض (Al Matrad)
+
+Code: OM0730_al-matrad, Coordinates: 22.663, 58.529
+
+#### النجادي (Al Najadi)
+
+Code: OM0730_al-najadi, Coordinates: 22.698, 58.537
+
+#### النصيب (Al Nasib)
+
+Code: OM0730_al-nasib, Coordinates: 22.718, 58.514
+
+#### الصفيح (Al Safih)
+
+Code: OM0730_al-safih, Coordinates: 22.687, 58.555
+
+#### الثابتي (Al Thabati)
+
+Code: OM0730_al-thabati, Coordinates: 22.731, 58.525
+
+#### مصرون (Masarun)
+
+Code: OM0730_masarun, Coordinates: 22.648, 58.529
+
+#### قفيفة (Qafifah)
+
+Code: OM0730_qafifah, Coordinates: 22.845, 58.432
+
+#### سيح العافية (Sayh Al Afiah)
+
+Code: OM0730_sayh-al-afiah, Coordinates: 22.71, 58.538
+

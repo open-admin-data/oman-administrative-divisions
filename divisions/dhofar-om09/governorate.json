@@ -1,0 +1,34 @@
+{
+  "id": "OM09",
+  "level": 1,
+  "level_name": {
+    "local": "محافظة",
+    "en": "Governorate"
+  },
+  "name": {
+    "local": "ظفار",
+    "en": "Dhofar",
+    "slug": "dhofar-om09"
+  },
+  "code": {
+    "id": "OM09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "wilayat": 7,
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.86",
+    "lon": "54.557"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/om/governorates/dhofar-om09/",
+    "api": "https://openadmindata.org/api/om/"
+  }
+}

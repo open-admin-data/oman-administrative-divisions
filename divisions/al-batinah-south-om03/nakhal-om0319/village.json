@@ -1,0 +1,434 @@
+[
+  {
+    "id": "OM0319_al-abid",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الأبيض",
+      "en": "Al Abid",
+      "slug": "al-abid"
+    },
+    "code": {
+      "id": "OM0319_al-abid",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0319",
+      "level": 2,
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0319",
+        "level": 2,
+        "name": {
+          "local": "نـخـل",
+          "en": "Nakhal",
+          "slug": "nakhal-om0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.482",
+      "lon": "57.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0319_al-safalah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السفاله",
+      "en": "Al Safalah",
+      "slug": "al-safalah"
+    },
+    "code": {
+      "id": "OM0319_al-safalah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0319",
+      "level": 2,
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0319",
+        "level": 2,
+        "name": {
+          "local": "نـخـل",
+          "en": "Nakhal",
+          "slug": "nakhal-om0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.396",
+      "lon": "57.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0319_al-tu",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الـطـو",
+      "en": "Al Tu",
+      "slug": "al-tu"
+    },
+    "code": {
+      "id": "OM0319_al-tu",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0319",
+      "level": 2,
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0319",
+        "level": 2,
+        "name": {
+          "local": "نـخـل",
+          "en": "Nakhal",
+          "slug": "nakhal-om0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.509",
+      "lon": "57.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0319_bab-al-zafur-north",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "باب الظفور الشمالية",
+      "en": "Bab Al Zafur North",
+      "slug": "bab-al-zafur-north"
+    },
+    "code": {
+      "id": "OM0319_bab-al-zafur-north",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0319",
+      "level": 2,
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0319",
+        "level": 2,
+        "name": {
+          "local": "نـخـل",
+          "en": "Nakhal",
+          "slug": "nakhal-om0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.398",
+      "lon": "57.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0319_bab-al-zafur-west",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "باب الظفور الغربية",
+      "en": "Bab Al Zafur West",
+      "slug": "bab-al-zafur-west"
+    },
+    "code": {
+      "id": "OM0319_bab-al-zafur-west",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0319",
+      "level": 2,
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0319",
+        "level": 2,
+        "name": {
+          "local": "نـخـل",
+          "en": "Nakhal",
+          "slug": "nakhal-om0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.404",
+      "lon": "57.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0319_buh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بــوه",
+      "en": "Buh",
+      "slug": "buh"
+    },
+    "code": {
+      "id": "OM0319_buh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0319",
+      "level": 2,
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0319",
+        "level": 2,
+        "name": {
+          "local": "نـخـل",
+          "en": "Nakhal",
+          "slug": "nakhal-om0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.498",
+      "lon": "58.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0319_halaban",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حلـبان",
+      "en": "Halaban",
+      "slug": "halaban"
+    },
+    "code": {
+      "id": "OM0319_halaban",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0319",
+      "level": 2,
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0319",
+        "level": 2,
+        "name": {
+          "local": "نـخـل",
+          "en": "Nakhal",
+          "slug": "nakhal-om0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.587",
+      "lon": "58.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0319_wadi-mastal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي مستل",
+      "en": "Wadi Mastal",
+      "slug": "wadi-mastal"
+    },
+    "code": {
+      "id": "OM0319_wadi-mastal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0319",
+      "level": 2,
+      "name": {
+        "local": "نـخـل",
+        "en": "Nakhal",
+        "slug": "nakhal-om0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0319",
+        "level": 2,
+        "name": {
+          "local": "نـخـل",
+          "en": "Nakhal",
+          "slug": "nakhal-om0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.185",
+      "lon": "57.759"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

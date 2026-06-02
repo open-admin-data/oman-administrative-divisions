@@ -1,0 +1,47 @@
+{
+  "id": "OM1043",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Diba",
+    "en": "Diba",
+    "slug": "diba-om1043"
+  },
+  "code": {
+    "id": "OM1043",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM10",
+    "level": 1,
+    "name": {
+      "local": "مسندم",
+      "en": "Musandam",
+      "slug": "musandam-om10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM10",
+      "level": 1,
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.762",
+    "lon": "56.235"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "OM0421",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Mahdha",
+    "en": "Mahdha",
+    "slug": "mahdha-om0421"
+  },
+  "code": {
+    "id": "OM0421",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM04",
+    "level": 1,
+    "name": {
+      "local": "البريمي",
+      "en": "Al Buraymi",
+      "slug": "al-buraymi-om04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM04",
+      "level": 1,
+      "name": {
+        "local": "البريمي",
+        "en": "Al Buraymi",
+        "slug": "al-buraymi-om04"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.504",
+    "lon": "56.007"
+  },
+  "metadata": {},
+  "source": {}
+}

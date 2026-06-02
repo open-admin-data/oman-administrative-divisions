@@ -1,0 +1,218 @@
+[
+  {
+    "id": "OM0727_al-madirab",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المضيرب",
+      "en": "Al Madirab",
+      "slug": "al-madirab"
+    },
+    "code": {
+      "id": "OM0727_al-madirab",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0727",
+      "level": 2,
+      "name": {
+        "local": "القابل",
+        "en": "Al Qabil",
+        "slug": "al-qabil-om0727"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0727",
+        "level": 2,
+        "name": {
+          "local": "القابل",
+          "en": "Al Qabil",
+          "slug": "al-qabil-om0727"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.594",
+      "lon": "58.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0727_al-matrad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المعترض",
+      "en": "Al Matrad",
+      "slug": "al-matrad"
+    },
+    "code": {
+      "id": "OM0727_al-matrad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0727",
+      "level": 2,
+      "name": {
+        "local": "القابل",
+        "en": "Al Qabil",
+        "slug": "al-qabil-om0727"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0727",
+        "level": 2,
+        "name": {
+          "local": "القابل",
+          "en": "Al Qabil",
+          "slug": "al-qabil-om0727"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.728",
+      "lon": "58.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0727_al-naba",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "النبـأ",
+      "en": "Al Naba",
+      "slug": "al-naba"
+    },
+    "code": {
+      "id": "OM0727_al-naba",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0727",
+      "level": 2,
+      "name": {
+        "local": "القابل",
+        "en": "Al Qabil",
+        "slug": "al-qabil-om0727"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0727",
+        "level": 2,
+        "name": {
+          "local": "القابل",
+          "en": "Al Qabil",
+          "slug": "al-qabil-om0727"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.738",
+      "lon": "58.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0727_al-qabal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "القابل",
+      "en": "Al Qabal",
+      "slug": "al-qabal"
+    },
+    "code": {
+      "id": "OM0727_al-qabal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0727",
+      "level": 2,
+      "name": {
+        "local": "القابل",
+        "en": "Al Qabil",
+        "slug": "al-qabil-om0727"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0727",
+        "level": 2,
+        "name": {
+          "local": "القابل",
+          "en": "Al Qabil",
+          "slug": "al-qabil-om0727"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.572",
+      "lon": "58.692"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

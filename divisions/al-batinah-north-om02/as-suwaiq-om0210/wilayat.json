@@ -1,0 +1,47 @@
+{
+  "id": "OM0210",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "السـويق",
+    "en": "As Suwaiq",
+    "slug": "as-suwaiq-om0210"
+  },
+  "code": {
+    "id": "OM0210",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM02",
+    "level": 1,
+    "name": {
+      "local": "شمال الباطنة",
+      "en": "Al Batinah North",
+      "slug": "al-batinah-north-om02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.704",
+    "lon": "57.481"
+  },
+  "metadata": {},
+  "source": {}
+}

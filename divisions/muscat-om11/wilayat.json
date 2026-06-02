@@ -1,0 +1,237 @@
+[
+  {
+    "id": "OM1145",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "A Seeb",
+      "en": "A Seeb",
+      "slug": "a-seeb-om1145"
+    },
+    "code": {
+      "id": "OM1145",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM11",
+      "level": 1,
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.582",
+      "lon": "58.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1146",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Bausher",
+      "en": "Bausher",
+      "slug": "bausher-om1146"
+    },
+    "code": {
+      "id": "OM1146",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM11",
+      "level": 1,
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.406",
+      "lon": "58.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1147",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "مسـقط",
+      "en": "Muscat",
+      "slug": "muscat-om1147"
+    },
+    "code": {
+      "id": "OM1147",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM11",
+      "level": 1,
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.48",
+      "lon": "58.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "مطرح",
+      "en": "Muttrah",
+      "slug": "muttrah-om1148"
+    },
+    "code": {
+      "id": "OM1148",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM11",
+      "level": 1,
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.568",
+      "lon": "58.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1149",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Quriyat",
+      "en": "Quriyat",
+      "slug": "quriyat-om1149"
+    },
+    "code": {
+      "id": "OM1149",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM11",
+      "level": 1,
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.129",
+      "lon": "58.786"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

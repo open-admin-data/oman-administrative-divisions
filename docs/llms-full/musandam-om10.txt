@@ -1,0 +1,29 @@
+# Musandam — Oman Administrative Divisions
+
+> 4 wilayats, 0 villages
+> Code: OM10
+> Coordinates: 25.997, 56.298
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### Al Khasab
+
+Code: OM1041, Coordinates: 26.088, 56.306
+Villages: 0
+
+### Bukha
+
+Code: OM1042, Coordinates: 26.008, 56.23
+Villages: 0
+
+### Diba
+
+Code: OM1043, Coordinates: 25.762, 56.235
+Villages: 0
+
+### Madha
+
+Code: OM1044, Coordinates: 26.258, 56.331
+Villages: 0
+

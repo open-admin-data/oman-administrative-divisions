@@ -1,0 +1,542 @@
+[
+  {
+    "id": "OM0730_al-dakik",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الدكيك",
+      "en": "Al Dakik",
+      "slug": "al-dakik"
+    },
+    "code": {
+      "id": "OM0730_al-dakik",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.71",
+      "lon": "58.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_al-ihamadi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "اليحمدي",
+      "en": "Al Ihamadi",
+      "slug": "al-ihamadi"
+    },
+    "code": {
+      "id": "OM0730_al-ihamadi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.751",
+      "lon": "58.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_al-matrad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المعترض",
+      "en": "Al Matrad",
+      "slug": "al-matrad"
+    },
+    "code": {
+      "id": "OM0730_al-matrad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.663",
+      "lon": "58.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_al-najadi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "النجادي",
+      "en": "Al Najadi",
+      "slug": "al-najadi"
+    },
+    "code": {
+      "id": "OM0730_al-najadi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.698",
+      "lon": "58.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_al-nasib",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "النصيب",
+      "en": "Al Nasib",
+      "slug": "al-nasib"
+    },
+    "code": {
+      "id": "OM0730_al-nasib",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.718",
+      "lon": "58.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_al-safih",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصفيح",
+      "en": "Al Safih",
+      "slug": "al-safih"
+    },
+    "code": {
+      "id": "OM0730_al-safih",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.687",
+      "lon": "58.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_al-thabati",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الثابتي",
+      "en": "Al Thabati",
+      "slug": "al-thabati"
+    },
+    "code": {
+      "id": "OM0730_al-thabati",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.731",
+      "lon": "58.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_masarun",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مصرون",
+      "en": "Masarun",
+      "slug": "masarun"
+    },
+    "code": {
+      "id": "OM0730_masarun",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.648",
+      "lon": "58.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_qafifah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قفيفة",
+      "en": "Qafifah",
+      "slug": "qafifah"
+    },
+    "code": {
+      "id": "OM0730_qafifah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.845",
+      "lon": "58.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730_sayh-al-afiah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح العافية",
+      "en": "Sayh Al Afiah",
+      "slug": "sayh-al-afiah"
+    },
+    "code": {
+      "id": "OM0730_sayh-al-afiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0730",
+      "level": 2,
+      "name": {
+        "local": "ابـراء",
+        "en": "Ibra",
+        "slug": "ibra-om0730"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0730",
+        "level": 2,
+        "name": {
+          "local": "ابـراء",
+          "en": "Ibra",
+          "slug": "ibra-om0730"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.71",
+      "lon": "58.538"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

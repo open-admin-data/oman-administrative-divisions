@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "OM0726_abu-abali-al-sahal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ابو عبالي الساحل",
+      "en": "Abu Abali Al Sahal",
+      "slug": "abu-abali-al-sahal"
+    },
+    "code": {
+      "id": "OM0726_abu-abali-al-sahal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.77",
+      "lon": "57.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-afalaj",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الافلاج",
+      "en": "Al Afalaj",
+      "slug": "al-afalaj"
+    },
+    "code": {
+      "id": "OM0726_al-afalaj",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.386",
+      "lon": "58.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-ainin",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العينين",
+      "en": "Al Ainin",
+      "slug": "al-ainin"
+    },
+    "code": {
+      "id": "OM0726_al-ainin",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.572",
+      "lon": "58.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-alaya",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العلياء",
+      "en": "Al Alaya",
+      "slug": "al-alaya"
+    },
+    "code": {
+      "id": "OM0726_al-alaya",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.921",
+      "lon": "58.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-badiah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البديعة",
+      "en": "Al Badiah",
+      "slug": "al-badiah"
+    },
+    "code": {
+      "id": "OM0726_al-badiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.777",
+      "lon": "57.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-fatah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الفتح",
+      "en": "Al Fatah",
+      "slug": "al-fatah"
+    },
+    "code": {
+      "id": "OM0726_al-fatah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.615",
+      "lon": "58.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-jarada",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الجرداء",
+      "en": "Al Jarada",
+      "slug": "al-jarada"
+    },
+    "code": {
+      "id": "OM0726_al-jarada",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.035",
+      "lon": "58.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-khadara-west",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الخضراء غرب",
+      "en": "Al Khadara West",
+      "slug": "al-khadara-west"
+    },
+    "code": {
+      "id": "OM0726_al-khadara-west",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.797",
+      "lon": "58.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-khashabah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الخشبة",
+      "en": "Al Khashabah",
+      "slug": "al-khashabah"
+    },
+    "code": {
+      "id": "OM0726_al-khashabah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.656",
+      "lon": "58.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-madibi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المضيبي",
+      "en": "Al Madibi",
+      "slug": "al-madibi"
+    },
+    "code": {
+      "id": "OM0726_al-madibi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.576",
+      "lon": "58.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-maghsar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المغسر",
+      "en": "Al Maghsar",
+      "slug": "al-maghsar"
+    },
+    "code": {
+      "id": "OM0726_al-maghsar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.736",
+      "lon": "57.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-makhtar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المخترع",
+      "en": "Al Makhtar",
+      "slug": "al-makhtar"
+    },
+    "code": {
+      "id": "OM0726_al-makhtar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.671",
+      "lon": "57.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-maladah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الملدة",
+      "en": "Al Maladah",
+      "slug": "al-maladah"
+    },
+    "code": {
+      "id": "OM0726_al-maladah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.76",
+      "lon": "57.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-masinah-west",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المصينعة الغربية",
+      "en": "Al Masinah West",
+      "slug": "al-masinah-west"
+    },
+    "code": {
+      "id": "OM0726_al-masinah-west",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.706",
+      "lon": "57.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-qarat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "القرط",
+      "en": "Al Qarat",
+      "slug": "al-qarat"
+    },
+    "code": {
+      "id": "OM0726_al-qarat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.747",
+      "lon": "57.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-qarihat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "القريحات",
+      "en": "Al Qarihat",
+      "slug": "al-qarihat"
+    },
+    "code": {
+      "id": "OM0726_al-qarihat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.762",
+      "lon": "57.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-qarim",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "القريم",
+      "en": "Al Qarim",
+      "slug": "al-qarim"
+    },
+    "code": {
+      "id": "OM0726_al-qarim",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.784",
+      "lon": "57.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-rudah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الروضه",
+      "en": "Al Rudah",
+      "slug": "al-rudah"
+    },
+    "code": {
+      "id": "OM0726_al-rudah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.895",
+      "lon": "58.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-sawyarij",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصويريج",
+      "en": "Al Sawyarij",
+      "slug": "al-sawyarij"
+    },
+    "code": {
+      "id": "OM0726_al-sawyarij",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.84",
+      "lon": "58.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-sharaq",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الشارق",
+      "en": "Al Sharaq",
+      "slug": "al-sharaq"
+    },
+    "code": {
+      "id": "OM0726_al-sharaq",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.525",
+      "lon": "58.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-sharas",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الشرس",
+      "en": "Al Sharas",
+      "slug": "al-sharas"
+    },
+    "code": {
+      "id": "OM0726_al-sharas",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.791",
+      "lon": "57.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-shariah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الشريعة",
+      "en": "Al Shariah",
+      "slug": "al-shariah"
+    },
+    "code": {
+      "id": "OM0726_al-shariah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.808",
+      "lon": "58.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-shibah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الشعيبه",
+      "en": "Al Shibah",
+      "slug": "al-shibah"
+    },
+    "code": {
+      "id": "OM0726_al-shibah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.766",
+      "lon": "57.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-tarif-north",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الطريف الشمالية",
+      "en": "Al Tarif North",
+      "slug": "al-tarif-north"
+    },
+    "code": {
+      "id": "OM0726_al-tarif-north",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.755",
+      "lon": "57.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_al-zaharah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الزاهرة",
+      "en": "Al Zaharah",
+      "slug": "al-zaharah"
+    },
+    "code": {
+      "id": "OM0726_al-zaharah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.144",
+      "lon": "58.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_bad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بعد",
+      "en": "Bad",
+      "slug": "bad"
+    },
+    "code": {
+      "id": "OM0726_bad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.695",
+      "lon": "58.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_baraj-al-khamis",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "برج آل خميس",
+      "en": "Baraj Al Khamis",
+      "slug": "baraj-al-khamis"
+    },
+    "code": {
+      "id": "OM0726_baraj-al-khamis",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.762",
+      "lon": "57.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_lazaq",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "لـزق",
+      "en": "Lazaq",
+      "slug": "lazaq"
+    },
+    "code": {
+      "id": "OM0726_lazaq",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.717",
+      "lon": "58.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_maharah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "محاره",
+      "en": "Maharah",
+      "slug": "maharah"
+    },
+    "code": {
+      "id": "OM0726_maharah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.744",
+      "lon": "57.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_samad-new",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سمد الجديدة",
+      "en": "Samad New",
+      "slug": "samad-new"
+    },
+    "code": {
+      "id": "OM0726_samad-new",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.766",
+      "lon": "58.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_wadam-al-ghaf",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ودام الغاف",
+      "en": "Wadam Al Ghaf",
+      "slug": "wadam-al-ghaf"
+    },
+    "code": {
+      "id": "OM0726_wadam-al-ghaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.768",
+      "lon": "57.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0726_wadam-al-sahal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ودام الساحل",
+      "en": "Wadam Al Sahal",
+      "slug": "wadam-al-sahal"
+    },
+    "code": {
+      "id": "OM0726_wadam-al-sahal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0726",
+      "level": 2,
+      "name": {
+        "local": "المضيبي",
+        "en": "Al Mudhaibi",
+        "slug": "al-mudhaibi-om0726"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      },
+      {
+        "id": "OM0726",
+        "level": 2,
+        "name": {
+          "local": "المضيبي",
+          "en": "Al Mudhaibi",
+          "slug": "al-mudhaibi-om0726"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.809",
+      "lon": "57.549"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

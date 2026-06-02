@@ -1,0 +1,47 @@
+{
+  "id": "OM0211",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "لـوى",
+    "en": "Liwa",
+    "slug": "liwa-om0211"
+  },
+  "code": {
+    "id": "OM0211",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM02",
+    "level": 1,
+    "name": {
+      "local": "شمال الباطنة",
+      "en": "Al Batinah North",
+      "slug": "al-batinah-north-om02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.361",
+    "lon": "56.361"
+  },
+  "metadata": {},
+  "source": {}
+}

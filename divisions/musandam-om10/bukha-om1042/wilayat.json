@@ -1,0 +1,47 @@
+{
+  "id": "OM1042",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Bukha",
+    "en": "Bukha",
+    "slug": "bukha-om1042"
+  },
+  "code": {
+    "id": "OM1042",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM10",
+    "level": 1,
+    "name": {
+      "local": "مسندم",
+      "en": "Musandam",
+      "slug": "musandam-om10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM10",
+      "level": 1,
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "26.008",
+    "lon": "56.23"
+  },
+  "metadata": {},
+  "source": {}
+}

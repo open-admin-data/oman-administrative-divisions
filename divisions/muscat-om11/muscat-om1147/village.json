@@ -1,0 +1,380 @@
+[
+  {
+    "id": "OM1147_al-khairan",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الخيران",
+      "en": "Al Khairan",
+      "slug": "al-khairan"
+    },
+    "code": {
+      "id": "OM1147_al-khairan",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1147",
+      "level": 2,
+      "name": {
+        "local": "مسـقط",
+        "en": "Muscat",
+        "slug": "muscat-om1147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1147",
+        "level": 2,
+        "name": {
+          "local": "مسـقط",
+          "en": "Muscat",
+          "slug": "muscat-om1147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.512",
+      "lon": "58.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1147_al-rawayah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الراوية",
+      "en": "Al Rawayah",
+      "slug": "al-rawayah"
+    },
+    "code": {
+      "id": "OM1147_al-rawayah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1147",
+      "level": 2,
+      "name": {
+        "local": "مسـقط",
+        "en": "Muscat",
+        "slug": "muscat-om1147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1147",
+        "level": 2,
+        "name": {
+          "local": "مسـقط",
+          "en": "Muscat",
+          "slug": "muscat-om1147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.575",
+      "lon": "58.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1147_al-sifah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السيفة",
+      "en": "Al Sifah",
+      "slug": "al-sifah"
+    },
+    "code": {
+      "id": "OM1147_al-sifah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1147",
+      "level": 2,
+      "name": {
+        "local": "مسـقط",
+        "en": "Muscat",
+        "slug": "muscat-om1147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1147",
+        "level": 2,
+        "name": {
+          "local": "مسـقط",
+          "en": "Muscat",
+          "slug": "muscat-om1147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.61",
+      "lon": "58.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1147_mayabin",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ميابين",
+      "en": "Mayabin",
+      "slug": "mayabin"
+    },
+    "code": {
+      "id": "OM1147_mayabin",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1147",
+      "level": 2,
+      "name": {
+        "local": "مسـقط",
+        "en": "Muscat",
+        "slug": "muscat-om1147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1147",
+        "level": 2,
+        "name": {
+          "local": "مسـقط",
+          "en": "Muscat",
+          "slug": "muscat-om1147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.594",
+      "lon": "58.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1147_qantab",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قنتب",
+      "en": "Qantab",
+      "slug": "qantab"
+    },
+    "code": {
+      "id": "OM1147_qantab",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1147",
+      "level": 2,
+      "name": {
+        "local": "مسـقط",
+        "en": "Muscat",
+        "slug": "muscat-om1147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1147",
+        "level": 2,
+        "name": {
+          "local": "مسـقط",
+          "en": "Muscat",
+          "slug": "muscat-om1147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.591",
+      "lon": "58.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1147_sidab",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سـداب",
+      "en": "Sidab",
+      "slug": "sidab"
+    },
+    "code": {
+      "id": "OM1147_sidab",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1147",
+      "level": 2,
+      "name": {
+        "local": "مسـقط",
+        "en": "Muscat",
+        "slug": "muscat-om1147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1147",
+        "level": 2,
+        "name": {
+          "local": "مسـقط",
+          "en": "Muscat",
+          "slug": "muscat-om1147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.589",
+      "lon": "58.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1147_yiti",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "يتـي",
+      "en": "Yiti",
+      "slug": "yiti"
+    },
+    "code": {
+      "id": "OM1147_yiti",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1147",
+      "level": 2,
+      "name": {
+        "local": "مسـقط",
+        "en": "Muscat",
+        "slug": "muscat-om1147"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1147",
+        "level": 2,
+        "name": {
+          "local": "مسـقط",
+          "en": "Muscat",
+          "slug": "muscat-om1147"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.507",
+      "lon": "58.663"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

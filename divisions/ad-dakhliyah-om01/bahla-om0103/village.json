@@ -1,0 +1,974 @@
+[
+  {
+    "id": "OM0103_al-fajariah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الفجرية",
+      "en": "Al Fajariah",
+      "slug": "al-fajariah"
+    },
+    "code": {
+      "id": "OM0103_al-fajariah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.967",
+      "lon": "57.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_al-ghafat-al-markaz",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الغافات (المركز)",
+      "en": "Al Ghafat (Al Markaz)",
+      "slug": "al-ghafat-al-markaz"
+    },
+    "code": {
+      "id": "OM0103_al-ghafat-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.974",
+      "lon": "57.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_al-habi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحبي",
+      "en": "Al Habi",
+      "slug": "al-habi"
+    },
+    "code": {
+      "id": "OM0103_al-habi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.637",
+      "lon": "57.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_al-mamur",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المعمور",
+      "en": "Al Mamur",
+      "slug": "al-mamur"
+    },
+    "code": {
+      "id": "OM0103_al-mamur",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.996",
+      "lon": "57.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_al-mamurah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المعمورة",
+      "en": "Al Mamurah",
+      "slug": "al-mamurah"
+    },
+    "code": {
+      "id": "OM0103_al-mamurah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.987",
+      "lon": "57.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_al-wadi-al-ali",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الوادي الأعلى",
+      "en": "Al Wadi Al Ali",
+      "slug": "al-wadi-al-ali"
+    },
+    "code": {
+      "id": "OM0103_al-wadi-al-ali",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.945",
+      "lon": "57.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_aqabah-al-thiran",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "عقبة الثيران",
+      "en": "Aqabah Al Thiran",
+      "slug": "aqabah-al-thiran"
+    },
+    "code": {
+      "id": "OM0103_aqabah-al-thiran",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.962",
+      "lon": "57.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_awayafih",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "عويفيه",
+      "en": "Awayafih",
+      "slug": "awayafih"
+    },
+    "code": {
+      "id": "OM0103_awayafih",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.251",
+      "lon": "56.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_balad-sit---al-tawayan",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بلاد سيت - الطويان",
+      "en": "Balad Sit - Al Tawayan",
+      "slug": "balad-sit---al-tawayan"
+    },
+    "code": {
+      "id": "OM0103_balad-sit---al-tawayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.072",
+      "lon": "57.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_balad-sit---hayy-al-salam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بلاد سيت - حي السلام",
+      "en": "Balad Sit - Hayy Al Salam",
+      "slug": "balad-sit---hayy-al-salam"
+    },
+    "code": {
+      "id": "OM0103_balad-sit---hayy-al-salam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.065",
+      "lon": "57.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_basaya",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بسياء",
+      "en": "Basaya",
+      "slug": "basaya"
+    },
+    "code": {
+      "id": "OM0103_basaya",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.717",
+      "lon": "57.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_hayy-al-sad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي السعد",
+      "en": "Hayy Al Sad",
+      "slug": "hayy-al-sad"
+    },
+    "code": {
+      "id": "OM0103_hayy-al-sad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.025",
+      "lon": "57.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_jamah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "جماح",
+      "en": "Jamah",
+      "slug": "jamah"
+    },
+    "code": {
+      "id": "OM0103_jamah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.947",
+      "lon": "57.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_mawyahi-al-mar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مويهي المر",
+      "en": "Mawyahi Al Mar",
+      "slug": "mawyahi-al-mar"
+    },
+    "code": {
+      "id": "OM0103_mawyahi-al-mar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.95",
+      "lon": "57.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_qasibah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قصيبة",
+      "en": "Qasibah",
+      "slug": "qasibah"
+    },
+    "code": {
+      "id": "OM0103_qasibah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.834",
+      "lon": "58.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_sanat-al-markaz",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سنت (المركز)",
+      "en": "Sanat (Al Markaz)",
+      "slug": "sanat-al-markaz"
+    },
+    "code": {
+      "id": "OM0103_sanat-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.992",
+      "lon": "57.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_sayh-al-mashi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح المعاشي",
+      "en": "Sayh Al Mashi",
+      "slug": "sayh-al-mashi"
+    },
+    "code": {
+      "id": "OM0103_sayh-al-mashi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.048",
+      "lon": "56.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103_wadi-qurayyat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي قريات",
+      "en": "Wadi Qurayyat",
+      "slug": "wadi-qurayyat"
+    },
+    "code": {
+      "id": "OM0103_wadi-qurayyat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0103",
+      "level": 2,
+      "name": {
+        "local": "بـهـلاء",
+        "en": "Bahla",
+        "slug": "bahla-om0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0103",
+        "level": 2,
+        "name": {
+          "local": "بـهـلاء",
+          "en": "Bahla",
+          "slug": "bahla-om0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.832",
+      "lon": "57.193"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

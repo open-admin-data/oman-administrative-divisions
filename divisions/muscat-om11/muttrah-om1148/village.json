@@ -1,0 +1,542 @@
+[
+  {
+    "id": "OM1148_al-walajah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الولجة",
+      "en": "Al Walajah",
+      "slug": "al-walajah"
+    },
+    "code": {
+      "id": "OM1148_al-walajah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.591",
+      "lon": "58.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_al-washal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الوشل",
+      "en": "Al Washal",
+      "slug": "al-washal"
+    },
+    "code": {
+      "id": "OM1148_al-washal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.704",
+      "lon": "57.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_al-wutayyah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الوطيه",
+      "en": "Al Wutayyah",
+      "slug": "al-wutayyah"
+    },
+    "code": {
+      "id": "OM1148_al-wutayyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.602",
+      "lon": "58.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_al-zahiyah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الزاهيه",
+      "en": "Al Zahiyah",
+      "slug": "al-zahiyah"
+    },
+    "code": {
+      "id": "OM1148_al-zahiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.622",
+      "lon": "58.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_darsait-coast",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "دارسيت الساحل",
+      "en": "Darsait Coast",
+      "slug": "darsait-coast"
+    },
+    "code": {
+      "id": "OM1148_darsait-coast",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.628",
+      "lon": "58.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_halah-al-qarin",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حلة القرين",
+      "en": "Halah Al Qarin",
+      "slug": "halah-al-qarin"
+    },
+    "code": {
+      "id": "OM1148_halah-al-qarin",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.589",
+      "lon": "58.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_halah-al-saghah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حلة الصاغة",
+      "en": "Halah Al Saghah",
+      "slug": "halah-al-saghah"
+    },
+    "code": {
+      "id": "OM1148_halah-al-saghah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.623",
+      "lon": "58.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_ruwi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "روي",
+      "en": "Ruwi",
+      "slug": "ruwi"
+    },
+    "code": {
+      "id": "OM1148_ruwi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.602",
+      "lon": "58.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_wadi-adi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي عدي",
+      "en": "Wadi Adi",
+      "slug": "wadi-adi"
+    },
+    "code": {
+      "id": "OM1148_wadi-adi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.586",
+      "lon": "58.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1148_wadi-kabir",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الوادي الكبير",
+      "en": "Wadi Kabir",
+      "slug": "wadi-kabir"
+    },
+    "code": {
+      "id": "OM1148_wadi-kabir",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM1148",
+      "level": 2,
+      "name": {
+        "local": "مطرح",
+        "en": "Muttrah",
+        "slug": "muttrah-om1148"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM11",
+        "level": 1,
+        "name": {
+          "local": "مسقط",
+          "en": "Muscat",
+          "slug": "muscat-om11"
+        }
+      },
+      {
+        "id": "OM1148",
+        "level": 2,
+        "name": {
+          "local": "مطرح",
+          "en": "Muttrah",
+          "slug": "muttrah-om1148"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.581",
+      "lon": "58.564"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

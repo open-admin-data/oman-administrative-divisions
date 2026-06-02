@@ -1,0 +1,47 @@
+{
+  "id": "OM0315",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "A Rustaq",
+    "en": "A Rustaq",
+    "slug": "a-rustaq-om0315"
+  },
+  "code": {
+    "id": "OM0315",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM03",
+    "level": 1,
+    "name": {
+      "local": "جنوب الباطنة",
+      "en": "Al Batinah South",
+      "slug": "al-batinah-south-om03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.365",
+    "lon": "57.472"
+  },
+  "metadata": {},
+  "source": {}
+}

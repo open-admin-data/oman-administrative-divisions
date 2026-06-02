@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "OM0210_al-awayadat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العويدات",
+      "en": "Al Awayadat",
+      "slug": "al-awayadat"
+    },
+    "code": {
+      "id": "OM0210_al-awayadat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.911",
+      "lon": "57.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-badayah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البداية",
+      "en": "Al Badayah",
+      "slug": "al-badayah"
+    },
+    "code": {
+      "id": "OM0210_al-badayah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.912",
+      "lon": "57.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-bawarah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البوارح",
+      "en": "Al Bawarah",
+      "slug": "al-bawarah"
+    },
+    "code": {
+      "id": "OM0210_al-bawarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.888",
+      "lon": "57.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-fau",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الفاو",
+      "en": "Al Fau",
+      "slug": "al-fau"
+    },
+    "code": {
+      "id": "OM0210_al-fau",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.84",
+      "lon": "57.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-gharifah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الغريفه",
+      "en": "Al Gharifah",
+      "slug": "al-gharifah"
+    },
+    "code": {
+      "id": "OM0210_al-gharifah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.793",
+      "lon": "57.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-hajirah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحجيره",
+      "en": "Al Hajirah",
+      "slug": "al-hajirah"
+    },
+    "code": {
+      "id": "OM0210_al-hajirah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.925",
+      "lon": "57.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-hilin",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحيلين",
+      "en": "Al Hilin",
+      "slug": "al-hilin"
+    },
+    "code": {
+      "id": "OM0210_al-hilin",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.644",
+      "lon": "57.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-khadara",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الخضراء",
+      "en": "Al Khadara",
+      "slug": "al-khadara"
+    },
+    "code": {
+      "id": "OM0210_al-khadara",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.842",
+      "lon": "57.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-mabrah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المبرح",
+      "en": "Al Mabrah",
+      "slug": "al-mabrah"
+    },
+    "code": {
+      "id": "OM0210_al-mabrah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.659",
+      "lon": "57.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-qarhah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "القرحه",
+      "en": "Al Qarhah",
+      "slug": "al-qarhah"
+    },
+    "code": {
+      "id": "OM0210_al-qarhah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.853",
+      "lon": "57.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_al-sabikhi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصبيخي",
+      "en": "Al Sabikhi",
+      "slug": "al-sabikhi"
+    },
+    "code": {
+      "id": "OM0210_al-sabikhi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.841",
+      "lon": "57.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_am-sayh-north",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "أم سيح الشمالية",
+      "en": "Am Sayh North",
+      "slug": "am-sayh-north"
+    },
+    "code": {
+      "id": "OM0210_am-sayh-north",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.803",
+      "lon": "57.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_badiuh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بديعوه",
+      "en": "Badiuh",
+      "slug": "badiuh"
+    },
+    "code": {
+      "id": "OM0210_badiuh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.825",
+      "lon": "57.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_bataha-halal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بطحاء  هلال",
+      "en": "Bataha Halal",
+      "slug": "bataha-halal"
+    },
+    "code": {
+      "id": "OM0210_bataha-halal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.823",
+      "lon": "57.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_dayan-al-busid",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ضيان البوسعيد",
+      "en": "Dayan Al Busid",
+      "slug": "dayan-al-busid"
+    },
+    "code": {
+      "id": "OM0210_dayan-al-busid",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.901",
+      "lon": "57.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_dayan-al-jahawar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ضيان الجهاور",
+      "en": "Dayan Al Jahawar",
+      "slug": "dayan-al-jahawar"
+    },
+    "code": {
+      "id": "OM0210_dayan-al-jahawar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.88",
+      "lon": "57.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_ghalil-al-hanadis",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "غليل الهناديس",
+      "en": "Ghalil Al Hanadis",
+      "slug": "ghalil-al-hanadis"
+    },
+    "code": {
+      "id": "OM0210_ghalil-al-hanadis",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.71",
+      "lon": "58.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_halah-al-nahdah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حلة النهضة",
+      "en": "Halah Al Nahdah",
+      "slug": "halah-al-nahdah"
+    },
+    "code": {
+      "id": "OM0210_halah-al-nahdah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.868",
+      "lon": "57.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_khabah-al-khamis",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خبة أل خميس",
+      "en": "Khabah Al Khamis",
+      "slug": "khabah-al-khamis"
+    },
+    "code": {
+      "id": "OM0210_khabah-al-khamis",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.805",
+      "lon": "57.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_khabah-al-nawafal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خبة النوافل",
+      "en": "Khabah Al Nawafal",
+      "slug": "khabah-al-nawafal"
+    },
+    "code": {
+      "id": "OM0210_khabah-al-nawafal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.809",
+      "lon": "57.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_khadara-al-burashid",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خضراء ال بورشيد",
+      "en": "Khadara Al Burashid",
+      "slug": "khadara-al-burashid"
+    },
+    "code": {
+      "id": "OM0210_khadara-al-burashid",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.89",
+      "lon": "57.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_qarah-bani-kharus",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قارح بني خروص",
+      "en": "Qarah Bani Kharus",
+      "slug": "qarah-bani-kharus"
+    },
+    "code": {
+      "id": "OM0210_qarah-bani-kharus",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.904",
+      "lon": "57.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_sayh-al-rahamat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح الرحمات",
+      "en": "Sayh Al Rahamat",
+      "slug": "sayh-al-rahamat"
+    },
+    "code": {
+      "id": "OM0210_sayh-al-rahamat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.831",
+      "lon": "57.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_sur-al-halal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سور آل هلال",
+      "en": "Sur Al Halal",
+      "slug": "sur-al-halal"
+    },
+    "code": {
+      "id": "OM0210_sur-al-halal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.851",
+      "lon": "57.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210_sur-hayan",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سور هيان",
+      "en": "Sur Hayan",
+      "slug": "sur-hayan"
+    },
+    "code": {
+      "id": "OM0210_sur-hayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0210",
+      "level": 2,
+      "name": {
+        "local": "السـويق",
+        "en": "As Suwaiq",
+        "slug": "as-suwaiq-om0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0210",
+        "level": 2,
+        "name": {
+          "local": "السـويق",
+          "en": "As Suwaiq",
+          "slug": "as-suwaiq-om0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.874",
+      "lon": "57.344"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

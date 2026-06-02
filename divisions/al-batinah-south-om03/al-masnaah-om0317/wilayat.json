@@ -1,0 +1,47 @@
+{
+  "id": "OM0317",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Al Masnaah",
+    "en": "Al Masnaah",
+    "slug": "al-masnaah-om0317"
+  },
+  "code": {
+    "id": "OM0317",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM03",
+    "level": 1,
+    "name": {
+      "local": "جنوب الباطنة",
+      "en": "Al Batinah South",
+      "slug": "al-batinah-south-om03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.678",
+    "lon": "57.721"
+  },
+  "metadata": {},
+  "source": {}
+}

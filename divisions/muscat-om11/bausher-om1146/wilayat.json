@@ -1,0 +1,47 @@
+{
+  "id": "OM1146",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Bausher",
+    "en": "Bausher",
+    "slug": "bausher-om1146"
+  },
+  "code": {
+    "id": "OM1146",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM11",
+    "level": 1,
+    "name": {
+      "local": "مسقط",
+      "en": "Muscat",
+      "slug": "muscat-om11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM11",
+      "level": 1,
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.406",
+    "lon": "58.505"
+  },
+  "metadata": {},
+  "source": {}
+}

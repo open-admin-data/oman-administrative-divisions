@@ -1,0 +1,237 @@
+[
+  {
+    "id": "OM0726",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "المضيبي",
+      "en": "Al Mudhaibi",
+      "slug": "al-mudhaibi-om0726"
+    },
+    "code": {
+      "id": "OM0726",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.828",
+      "lon": "58.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0727",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "القابل",
+      "en": "Al Qabil",
+      "slug": "al-qabil-om0727"
+    },
+    "code": {
+      "id": "OM0727",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.178",
+      "lon": "59.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0728",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Al Wafi",
+      "en": "Al Wafi",
+      "slug": "al-wafi-om0728"
+    },
+    "code": {
+      "id": "OM0728",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.159",
+      "lon": "59.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0729",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Biddiya",
+      "en": "Biddiya",
+      "slug": "biddiya-om0729"
+    },
+    "code": {
+      "id": "OM0729",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.722",
+      "lon": "58.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0730",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "ابـراء",
+      "en": "Ibra",
+      "slug": "ibra-om0730"
+    },
+    "code": {
+      "id": "OM0730",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM07",
+        "level": 1,
+        "name": {
+          "local": "شمال الشرقية",
+          "en": "Ash Sharqiyah North",
+          "slug": "ash-sharqiyah-north-om07"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.519",
+      "lon": "58.495"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

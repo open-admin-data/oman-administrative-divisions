@@ -1,0 +1,378 @@
+[
+  {
+    "id": "OM0101",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "أدم",
+      "en": "Adam",
+      "slug": "adam-om0101"
+    },
+    "code": {
+      "id": "OM0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.706",
+      "lon": "57.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "الحـمراء",
+      "en": "Al Hamra",
+      "slug": "al-hamra-om0102"
+    },
+    "code": {
+      "id": "OM0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.912",
+      "lon": "56.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0103",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "بـهـلاء",
+      "en": "Bahla",
+      "slug": "bahla-om0103"
+    },
+    "code": {
+      "id": "OM0103",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.644",
+      "lon": "56.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0104",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Bid Bid",
+      "en": "Bid Bid",
+      "slug": "bid-bid-om0104"
+    },
+    "code": {
+      "id": "OM0104",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.136",
+      "lon": "58.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "ازكـي",
+      "en": "Izki",
+      "slug": "izki-om0105"
+    },
+    "code": {
+      "id": "OM0105",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.064",
+      "lon": "57.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0106",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "مـنح",
+      "en": "Manah",
+      "slug": "manah-om0106"
+    },
+    "code": {
+      "id": "OM0106",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.736",
+      "lon": "57.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "نـزوى",
+      "en": "Nizwa",
+      "slug": "nizwa-om0107"
+    },
+    "code": {
+      "id": "OM0107",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.029",
+      "lon": "57.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "سـمائل",
+      "en": "Samail",
+      "slug": "samail-om0108"
+    },
+    "code": {
+      "id": "OM0108",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.111",
+      "lon": "58.146"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

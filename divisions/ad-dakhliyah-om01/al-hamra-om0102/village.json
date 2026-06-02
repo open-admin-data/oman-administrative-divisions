@@ -1,0 +1,488 @@
+[
+  {
+    "id": "OM0102_al-qarih",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "القريه",
+      "en": "Al Qarih",
+      "slug": "al-qarih"
+    },
+    "code": {
+      "id": "OM0102_al-qarih",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.087",
+      "lon": "57.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102_al-rawyagh-al-ali",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الرويغ العالي",
+      "en": "Al Rawyagh Al Ali",
+      "slug": "al-rawyagh-al-ali"
+    },
+    "code": {
+      "id": "OM0102_al-rawyagh-al-ali",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.151",
+      "lon": "57.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102_al-salil",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السليل",
+      "en": "Al Salil",
+      "slug": "al-salil"
+    },
+    "code": {
+      "id": "OM0102_al-salil",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.123",
+      "lon": "57.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102_jabal-shamas",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "جبل شمس",
+      "en": "Jabal Shamas",
+      "slug": "jabal-shamas"
+    },
+    "code": {
+      "id": "OM0102_jabal-shamas",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.243",
+      "lon": "57.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102_makhtat-wadi-ghul-east",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مخطط وادي غول الشرقي",
+      "en": "Makhtat Wadi Ghul East",
+      "slug": "makhtat-wadi-ghul-east"
+    },
+    "code": {
+      "id": "OM0102_makhtat-wadi-ghul-east",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.095",
+      "lon": "57.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102_makhtat-wadi-ghul-west",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مخطط وادي غول الغربي",
+      "en": "Makhtat Wadi Ghul West",
+      "slug": "makhtat-wadi-ghul-west"
+    },
+    "code": {
+      "id": "OM0102_makhtat-wadi-ghul-west",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.104",
+      "lon": "57.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102_masafah-al-abaryayn---al-siban",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مسفاة العبريين - السيبان",
+      "en": "Masafah Al Abaryayn - Al Siban",
+      "slug": "masafah-al-abaryayn---al-siban"
+    },
+    "code": {
+      "id": "OM0102_masafah-al-abaryayn---al-siban",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.136",
+      "lon": "57.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102_tauwi-salim",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "طوي سليم",
+      "en": "Tauwi Salim",
+      "slug": "tauwi-salim"
+    },
+    "code": {
+      "id": "OM0102_tauwi-salim",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.119",
+      "lon": "57.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0102_wadi-ghul",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي غول",
+      "en": "Wadi Ghul",
+      "slug": "wadi-ghul"
+    },
+    "code": {
+      "id": "OM0102_wadi-ghul",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0102",
+      "level": 2,
+      "name": {
+        "local": "الحـمراء",
+        "en": "Al Hamra",
+        "slug": "al-hamra-om0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0102",
+        "level": 2,
+        "name": {
+          "local": "الحـمراء",
+          "en": "Al Hamra",
+          "slug": "al-hamra-om0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.091",
+      "lon": "57.294"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

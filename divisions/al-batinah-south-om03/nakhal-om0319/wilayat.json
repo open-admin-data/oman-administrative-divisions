@@ -1,0 +1,47 @@
+{
+  "id": "OM0319",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "نـخـل",
+    "en": "Nakhal",
+    "slug": "nakhal-om0319"
+  },
+  "code": {
+    "id": "OM0319",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM03",
+    "level": 1,
+    "name": {
+      "local": "جنوب الباطنة",
+      "en": "Al Batinah South",
+      "slug": "al-batinah-south-om03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.379",
+    "lon": "57.937"
+  },
+  "metadata": {},
+  "source": {}
+}

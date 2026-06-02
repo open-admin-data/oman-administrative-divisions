@@ -1,0 +1,596 @@
+[
+  {
+    "id": "OM0105_al-ghalil",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الغليل",
+      "en": "Al Ghalil",
+      "slug": "al-ghalil"
+    },
+    "code": {
+      "id": "OM0105_al-ghalil",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.936",
+      "lon": "57.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_al-qaritin---hadara",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "القريتين - حدرا",
+      "en": "Al Qaritin - Hadara",
+      "slug": "al-qaritin---hadara"
+    },
+    "code": {
+      "id": "OM0105_al-qaritin---hadara",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.9",
+      "lon": "57.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_al-tuq",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الطوق",
+      "en": "Al Tuq",
+      "slug": "al-tuq"
+    },
+    "code": {
+      "id": "OM0105_al-tuq",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.909",
+      "lon": "57.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_amati---al-ain",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "امطي - العين",
+      "en": "Amati - Al Ain",
+      "slug": "amati---al-ain"
+    },
+    "code": {
+      "id": "OM0105_amati---al-ain",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.992",
+      "lon": "57.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_harahalarahi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حارةالرحى",
+      "en": "Harahalarahi",
+      "slug": "harahalarahi"
+    },
+    "code": {
+      "id": "OM0105_harahalarahi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.948",
+      "lon": "57.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_heights-azaki",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مرتفعات ازكي",
+      "en": "Heights Azaki",
+      "slug": "heights-azaki"
+    },
+    "code": {
+      "id": "OM0105_heights-azaki",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.918",
+      "lon": "57.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_maghyawth",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مغيوث",
+      "en": "Maghyawth",
+      "slug": "maghyawth"
+    },
+    "code": {
+      "id": "OM0105_maghyawth",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.93",
+      "lon": "57.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_qalah-al-awamar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قلعة العوامر",
+      "en": "Qalah Al Awamar",
+      "slug": "qalah-al-awamar"
+    },
+    "code": {
+      "id": "OM0105_qalah-al-awamar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.824",
+      "lon": "57.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_shafmasakan-al-madarat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "شافع/مساكن المدرعات",
+      "en": "shaf/masakan Al Madarat",
+      "slug": "shafmasakan-al-madarat"
+    },
+    "code": {
+      "id": "OM0105_shafmasakan-al-madarat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.755",
+      "lon": "57.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_sima---al-alayah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيما - العلاية",
+      "en": "Sima - Al Alayah",
+      "slug": "sima---al-alayah"
+    },
+    "code": {
+      "id": "OM0105_sima---al-alayah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.967",
+      "lon": "57.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0105_sima---al-safalah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيما - السفالة",
+      "en": "Sima - Al Safalah",
+      "slug": "sima---al-safalah"
+    },
+    "code": {
+      "id": "OM0105_sima---al-safalah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0105",
+      "level": 2,
+      "name": {
+        "local": "ازكـي",
+        "en": "Izki",
+        "slug": "izki-om0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0105",
+        "level": 2,
+        "name": {
+          "local": "ازكـي",
+          "en": "Izki",
+          "slug": "izki-om0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.949",
+      "lon": "57.905"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "OM0214_al-afifah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العفيفة",
+      "en": "Al Afifah",
+      "slug": "al-afifah"
+    },
+    "code": {
+      "id": "OM0214_al-afifah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.439",
+      "lon": "56.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-awayanat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العوينات",
+      "en": "Al Awayanat",
+      "slug": "al-awayanat"
+    },
+    "code": {
+      "id": "OM0214_al-awayanat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.281",
+      "lon": "56.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-ghashabah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الغشبة",
+      "en": "Al Ghashabah",
+      "slug": "al-ghashabah"
+    },
+    "code": {
+      "id": "OM0214_al-ghashabah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.397",
+      "lon": "56.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-hamabar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الهمبار",
+      "en": "Al Hamabar",
+      "slug": "al-hamabar"
+    },
+    "code": {
+      "id": "OM0214_al-hamabar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.341",
+      "lon": "56.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-hazirah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحظيرة",
+      "en": "Al Hazirah",
+      "slug": "al-hazirah"
+    },
+    "code": {
+      "id": "OM0214_al-hazirah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.371",
+      "lon": "56.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-khad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الخد",
+      "en": "Al Khad",
+      "slug": "al-khad"
+    },
+    "code": {
+      "id": "OM0214_al-khad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.854",
+      "lon": "56.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-khawyariah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الخويرية",
+      "en": "Al Khawyariah",
+      "slug": "al-khawyariah"
+    },
+    "code": {
+      "id": "OM0214_al-khawyariah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.444",
+      "lon": "56.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-maltaqi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الملتقى",
+      "en": "Al Maltaqi",
+      "slug": "al-maltaqi"
+    },
+    "code": {
+      "id": "OM0214_al-maltaqi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.41",
+      "lon": "56.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-matarashah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المتعارشه",
+      "en": "Al Matarashah",
+      "slug": "al-matarashah"
+    },
+    "code": {
+      "id": "OM0214_al-matarashah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.081",
+      "lon": "56.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-sawyahrah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصويحره",
+      "en": "Al Sawyahrah",
+      "slug": "al-sawyahrah"
+    },
+    "code": {
+      "id": "OM0214_al-sawyahrah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.309",
+      "lon": "56.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-shabibat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الشبيبات",
+      "en": "Al Shabibat",
+      "slug": "al-shabibat"
+    },
+    "code": {
+      "id": "OM0214_al-shabibat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.072",
+      "lon": "56.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_al-tarif",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الطريف",
+      "en": "Al Tarif",
+      "slug": "al-tarif"
+    },
+    "code": {
+      "id": "OM0214_al-tarif",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.366",
+      "lon": "56.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_falaj-al-auhi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "فلج العوهي",
+      "en": "Falaj Al Auhi",
+      "slug": "falaj-al-auhi"
+    },
+    "code": {
+      "id": "OM0214_falaj-al-auhi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.398",
+      "lon": "56.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_falaj-al-qabayal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "فلج القبايل",
+      "en": "Falaj Al Qabayal",
+      "slug": "falaj-al-qabayal"
+    },
+    "code": {
+      "id": "OM0214_falaj-al-qabayal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.436",
+      "lon": "56.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_ghil-al-shabul",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "غيل الشبول",
+      "en": "Ghil Al Shabul",
+      "slug": "ghil-al-shabul"
+    },
+    "code": {
+      "id": "OM0214_ghil-al-shabul",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.4",
+      "lon": "57.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_harat-al-shikh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حارة الشيخ",
+      "en": "Harat Al Shikh",
+      "slug": "harat-al-shikh"
+    },
+    "code": {
+      "id": "OM0214_harat-al-shikh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.442",
+      "lon": "56.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_hibi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حيبي",
+      "en": "Hibi",
+      "slug": "hibi"
+    },
+    "code": {
+      "id": "OM0214_hibi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.911",
+      "lon": "56.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_majaz-al-kabari",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مجز الكبرى",
+      "en": "Majaz Al Kabari",
+      "slug": "majaz-al-kabari"
+    },
+    "code": {
+      "id": "OM0214_majaz-al-kabari",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.232",
+      "lon": "56.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_majis",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مجيس",
+      "en": "Majis",
+      "slug": "majis"
+    },
+    "code": {
+      "id": "OM0214_majis",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.453",
+      "lon": "56.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_mawyalh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مويلح",
+      "en": "Mawyalh",
+      "slug": "mawyalh"
+    },
+    "code": {
+      "id": "OM0214_mawyalh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.32",
+      "lon": "56.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_sayh-al-barir",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح البرير",
+      "en": "Sayh Al Barir",
+      "slug": "sayh-al-barir"
+    },
+    "code": {
+      "id": "OM0214_sayh-al-barir",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.978",
+      "lon": "56.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214_wadi-al-jazi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادى الجزى",
+      "en": "Wadi Al Jazi",
+      "slug": "wadi-al-jazi"
+    },
+    "code": {
+      "id": "OM0214_wadi-al-jazi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0214",
+      "level": 2,
+      "name": {
+        "local": "صــحار",
+        "en": "Sohar",
+        "slug": "sohar-om0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0214",
+        "level": 2,
+        "name": {
+          "local": "صــحار",
+          "en": "Sohar",
+          "slug": "sohar-om0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.225",
+      "lon": "56.333"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

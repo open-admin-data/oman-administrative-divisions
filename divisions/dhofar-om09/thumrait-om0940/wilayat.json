@@ -1,0 +1,47 @@
+{
+  "id": "OM0940",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "ثمريت",
+    "en": "Thumrait",
+    "slug": "thumrait-om0940"
+  },
+  "code": {
+    "id": "OM0940",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM09",
+    "level": 1,
+    "name": {
+      "local": "ظفار",
+      "en": "Dhofar",
+      "slug": "dhofar-om09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.061",
+    "lon": "53.623"
+  },
+  "metadata": {},
+  "source": {}
+}

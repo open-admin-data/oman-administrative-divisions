@@ -1,0 +1,47 @@
+{
+  "id": "OM0833",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "صـور",
+    "en": "Sur",
+    "slug": "sur-om0833"
+  },
+  "code": {
+    "id": "OM0833",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM08",
+    "level": 1,
+    "name": {
+      "local": "جنوب الشرقية",
+      "en": "Ash Sharqiyah South",
+      "slug": "ash-sharqiyah-south-om08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM08",
+      "level": 1,
+      "name": {
+        "local": "جنوب الشرقية",
+        "en": "Ash Sharqiyah South",
+        "slug": "ash-sharqiyah-south-om08"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "22.586",
+    "lon": "59.41"
+  },
+  "metadata": {},
+  "source": {}
+}

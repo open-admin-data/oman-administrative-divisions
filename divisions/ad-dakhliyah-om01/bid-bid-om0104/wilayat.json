@@ -1,0 +1,47 @@
+{
+  "id": "OM0104",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Bid Bid",
+    "en": "Bid Bid",
+    "slug": "bid-bid-om0104"
+  },
+  "code": {
+    "id": "OM0104",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM01",
+    "level": 1,
+    "name": {
+      "local": "الداخلية",
+      "en": "Ad Dakhliyah",
+      "slug": "ad-dakhliyah-om01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.136",
+    "lon": "58.435"
+  },
+  "metadata": {},
+  "source": {}
+}

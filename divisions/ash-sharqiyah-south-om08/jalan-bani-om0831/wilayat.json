@@ -1,0 +1,47 @@
+{
+  "id": "OM0831",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Jalan Bani",
+    "en": "Jalan Bani",
+    "slug": "jalan-bani-om0831"
+  },
+  "code": {
+    "id": "OM0831",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM08",
+    "level": 1,
+    "name": {
+      "local": "جنوب الشرقية",
+      "en": "Ash Sharqiyah South",
+      "slug": "ash-sharqiyah-south-om08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM08",
+      "level": 1,
+      "name": {
+        "local": "جنوب الشرقية",
+        "en": "Ash Sharqiyah South",
+        "slug": "ash-sharqiyah-south-om08"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "21.855",
+    "lon": "59.311"
+  },
+  "metadata": {},
+  "source": {}
+}

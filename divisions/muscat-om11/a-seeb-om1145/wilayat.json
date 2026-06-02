@@ -1,0 +1,47 @@
+{
+  "id": "OM1145",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "A Seeb",
+    "en": "A Seeb",
+    "slug": "a-seeb-om1145"
+  },
+  "code": {
+    "id": "OM1145",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM11",
+    "level": 1,
+    "name": {
+      "local": "مسقط",
+      "en": "Muscat",
+      "slug": "muscat-om11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM11",
+      "level": 1,
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.582",
+    "lon": "58.236"
+  },
+  "metadata": {},
+  "source": {}
+}

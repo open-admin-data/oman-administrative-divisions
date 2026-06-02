@@ -1,0 +1,34 @@
+{
+  "id": "OM06",
+  "level": 1,
+  "level_name": {
+    "local": "محافظة",
+    "en": "Governorate"
+  },
+  "name": {
+    "local": "الوسطى",
+    "en": "Al Wusta",
+    "slug": "al-wusta-om06"
+  },
+  "code": {
+    "id": "OM06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "wilayat": 1,
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "20.476",
+    "lon": "56.904"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/om/governorates/al-wusta-om06/",
+    "api": "https://openadmindata.org/api/om/"
+  }
+}

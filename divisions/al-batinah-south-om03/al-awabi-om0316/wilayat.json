@@ -1,0 +1,47 @@
+{
+  "id": "OM0316",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "العـوابي",
+    "en": "Al Awabi",
+    "slug": "al-awabi-om0316"
+  },
+  "code": {
+    "id": "OM0316",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM03",
+    "level": 1,
+    "name": {
+      "local": "جنوب الباطنة",
+      "en": "Al Batinah South",
+      "slug": "al-batinah-south-om03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.438",
+    "lon": "57.749"
+  },
+  "metadata": {},
+  "source": {}
+}

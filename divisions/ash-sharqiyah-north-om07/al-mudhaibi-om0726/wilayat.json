@@ -1,0 +1,47 @@
+{
+  "id": "OM0726",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "المضيبي",
+    "en": "Al Mudhaibi",
+    "slug": "al-mudhaibi-om0726"
+  },
+  "code": {
+    "id": "OM0726",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM07",
+    "level": 1,
+    "name": {
+      "local": "شمال الشرقية",
+      "en": "Ash Sharqiyah North",
+      "slug": "ash-sharqiyah-north-om07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "21.828",
+    "lon": "58.22"
+  },
+  "metadata": {},
+  "source": {}
+}

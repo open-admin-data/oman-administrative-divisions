@@ -1,0 +1,34 @@
+{
+  "id": "OM08",
+  "level": 1,
+  "level_name": {
+    "local": "محافظة",
+    "en": "Governorate"
+  },
+  "name": {
+    "local": "جنوب الشرقية",
+    "en": "Ash Sharqiyah South",
+    "slug": "ash-sharqiyah-south-om08"
+  },
+  "code": {
+    "id": "OM08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "wilayat": 3,
+    "village": 51
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "22.116",
+    "lon": "59.521"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/om/governorates/ash-sharqiyah-south-om08/",
+    "api": "https://openadmindata.org/api/om/"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "OM0103",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "بـهـلاء",
+    "en": "Bahla",
+    "slug": "bahla-om0103"
+  },
+  "code": {
+    "id": "OM0103",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM01",
+    "level": 1,
+    "name": {
+      "local": "الداخلية",
+      "en": "Ad Dakhliyah",
+      "slug": "ad-dakhliyah-om01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "22.644",
+    "lon": "56.997"
+  },
+  "metadata": {},
+  "source": {}
+}

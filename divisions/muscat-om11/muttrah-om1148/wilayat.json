@@ -1,0 +1,47 @@
+{
+  "id": "OM1148",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "مطرح",
+    "en": "Muttrah",
+    "slug": "muttrah-om1148"
+  },
+  "code": {
+    "id": "OM1148",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM11",
+    "level": 1,
+    "name": {
+      "local": "مسقط",
+      "en": "Muscat",
+      "slug": "muscat-om11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM11",
+      "level": 1,
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.568",
+    "lon": "58.502"
+  },
+  "metadata": {},
+  "source": {}
+}

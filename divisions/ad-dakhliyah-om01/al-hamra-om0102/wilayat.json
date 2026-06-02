@@ -1,0 +1,47 @@
+{
+  "id": "OM0102",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "الحـمراء",
+    "en": "Al Hamra",
+    "slug": "al-hamra-om0102"
+  },
+  "code": {
+    "id": "OM0102",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM01",
+    "level": 1,
+    "name": {
+      "local": "الداخلية",
+      "en": "Ad Dakhliyah",
+      "slug": "ad-dakhliyah-om01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "22.912",
+    "lon": "56.892"
+  },
+  "metadata": {},
+  "source": {}
+}

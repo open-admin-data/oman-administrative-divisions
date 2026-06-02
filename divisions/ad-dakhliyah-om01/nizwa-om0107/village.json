@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "OM0107_al-ain-ain-shajab",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العين (عين شجب)",
+      "en": "Al Ain (Ain Shajab)",
+      "slug": "al-ain-ain-shajab"
+    },
+    "code": {
+      "id": "OM0107_al-ain-ain-shajab",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.919",
+      "lon": "57.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_al-madah---al-mawyadin",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المدة - المويدين",
+      "en": "Al Madah - Al Mawyadin",
+      "slug": "al-madah---al-mawyadin"
+    },
+    "code": {
+      "id": "OM0107_al-madah---al-mawyadin",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.95",
+      "lon": "57.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_al-saqariah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصقرية",
+      "en": "Al Saqariah",
+      "slug": "al-saqariah"
+    },
+    "code": {
+      "id": "OM0107_al-saqariah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.94",
+      "lon": "57.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_barakah-al-muz---al-mantaqah-new",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بركة الموز - المنطقة الجديدة",
+      "en": "Barakah Al Muz - Al Mantaqah New",
+      "slug": "barakah-al-muz---al-mantaqah-new"
+    },
+    "code": {
+      "id": "OM0107_barakah-al-muz---al-mantaqah-new",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.917",
+      "lon": "57.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_barakah-al-muz--al-hil",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بركة الموز- الحيل",
+      "en": "Barakah Al Muz- Al Hil",
+      "slug": "barakah-al-muz--al-hil"
+    },
+    "code": {
+      "id": "OM0107_barakah-al-muz--al-hil",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.926",
+      "lon": "57.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_faraq-al-balad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "فـرق (البلاد)",
+      "en": "Faraq (Al Balad)",
+      "slug": "faraq-al-balad"
+    },
+    "code": {
+      "id": "OM0107_faraq-al-balad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.932",
+      "lon": "57.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_ghaf-al-shikh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "غاف الشيخ",
+      "en": "Ghaf Al Shikh",
+      "slug": "ghaf-al-shikh"
+    },
+    "code": {
+      "id": "OM0107_ghaf-al-shikh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.908",
+      "lon": "57.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_ghubrah-nizwa",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "غبرة نزوى",
+      "en": "Ghubrah Nizwa",
+      "slug": "ghubrah-nizwa"
+    },
+    "code": {
+      "id": "OM0107_ghubrah-nizwa",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.974",
+      "lon": "57.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_hayy-al-ain---al-shabiah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي العين - الشعبية",
+      "en": "Hayy Al Ain - Al Shabiah",
+      "slug": "hayy-al-ain---al-shabiah"
+    },
+    "code": {
+      "id": "OM0107_hayy-al-ain---al-shabiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.934",
+      "lon": "57.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_hayy-al-nama",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي النماء",
+      "en": "Hayy Al Nama",
+      "slug": "hayy-al-nama"
+    },
+    "code": {
+      "id": "OM0107_hayy-al-nama",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.875",
+      "lon": "57.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_hayy-al-tarath-north",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي التراث الشمالي",
+      "en": "Hayy Al Tarath North",
+      "slug": "hayy-al-tarath-north"
+    },
+    "code": {
+      "id": "OM0107_hayy-al-tarath-north",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.906",
+      "lon": "57.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_kamah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "كـمه",
+      "en": "Kamah",
+      "slug": "kamah"
+    },
+    "code": {
+      "id": "OM0107_kamah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.013",
+      "lon": "57.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_khadara-al-sarani-old",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خضراء الصراني القديمة",
+      "en": "Khadara Al Sarani Old",
+      "slug": "khadara-al-sarani-old"
+    },
+    "code": {
+      "id": "OM0107_khadara-al-sarani-old",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.963",
+      "lon": "57.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_maraf-daras",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مرفع دارس",
+      "en": "Maraf Daras",
+      "slug": "maraf-daras"
+    },
+    "code": {
+      "id": "OM0107_maraf-daras",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.966",
+      "lon": "57.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_radah-al-busid",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ردة البوسعيد",
+      "en": "Radah Al Busid",
+      "slug": "radah-al-busid"
+    },
+    "code": {
+      "id": "OM0107_radah-al-busid",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.858",
+      "lon": "57.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_sal---al-shamamir",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سعال - الشمامير",
+      "en": "Sal - Al Shamamir",
+      "slug": "sal---al-shamamir"
+    },
+    "code": {
+      "id": "OM0107_sal---al-shamamir",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.938",
+      "lon": "57.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_sal-al-manjab",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سعال-المنجب",
+      "en": "Sal-Al Manjab",
+      "slug": "sal-al-manjab"
+    },
+    "code": {
+      "id": "OM0107_sal-al-manjab",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.928",
+      "lon": "57.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_tanuf---tawayah-sif",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "تنوف - طوية سيف",
+      "en": "Tanuf - Tawayah Sif",
+      "slug": "tanuf---tawayah-sif"
+    },
+    "code": {
+      "id": "OM0107_tanuf---tawayah-sif",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.917",
+      "lon": "57.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_tanuf--new",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "تنوف -الجديدة",
+      "en": "Tanuf -New",
+      "slug": "tanuf--new"
+    },
+    "code": {
+      "id": "OM0107_tanuf--new",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.917",
+      "lon": "57.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_timasa-al-balad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "طيمساء البلاد",
+      "en": "Timasa Al Balad",
+      "slug": "timasa-al-balad"
+    },
+    "code": {
+      "id": "OM0107_timasa-al-balad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.851",
+      "lon": "57.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0107_wadi-samit",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي سميط",
+      "en": "Wadi Samit",
+      "slug": "wadi-samit"
+    },
+    "code": {
+      "id": "OM0107_wadi-samit",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0107",
+      "level": 2,
+      "name": {
+        "local": "نـزوى",
+        "en": "Nizwa",
+        "slug": "nizwa-om0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0107",
+        "level": 2,
+        "name": {
+          "local": "نـزوى",
+          "en": "Nizwa",
+          "slug": "nizwa-om0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.994",
+      "lon": "57.552"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

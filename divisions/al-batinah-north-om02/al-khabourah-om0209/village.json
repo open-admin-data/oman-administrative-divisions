@@ -1,0 +1,812 @@
+[
+  {
+    "id": "OM0209_abasah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "عباسة",
+      "en": "Abasah",
+      "slug": "abasah"
+    },
+    "code": {
+      "id": "OM0209_abasah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.966",
+      "lon": "57.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_al-barik",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البريك",
+      "en": "Al Barik",
+      "slug": "al-barik"
+    },
+    "code": {
+      "id": "OM0209_al-barik",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.933",
+      "lon": "57.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_al-ghizin",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الغيزين",
+      "en": "Al Ghizin",
+      "slug": "al-ghizin"
+    },
+    "code": {
+      "id": "OM0209_al-ghizin",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.816",
+      "lon": "56.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_al-hajari",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الهجاري",
+      "en": "Al Hajari",
+      "slug": "al-hajari"
+    },
+    "code": {
+      "id": "OM0209_al-hajari",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.034",
+      "lon": "56.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_al-qalah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "القلعه",
+      "en": "Al Qalah",
+      "slug": "al-qalah"
+    },
+    "code": {
+      "id": "OM0209_al-qalah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.818",
+      "lon": "56.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_al-radidah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الرديدة",
+      "en": "Al Radidah",
+      "slug": "al-radidah"
+    },
+    "code": {
+      "id": "OM0209_al-radidah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.991",
+      "lon": "57.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_al-sarahat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السرحات",
+      "en": "Al Sarahat",
+      "slug": "al-sarahat"
+    },
+    "code": {
+      "id": "OM0209_al-sarahat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.952",
+      "lon": "57.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_al-zawyahr",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الظويهر",
+      "en": "Al Zawyahr",
+      "slug": "al-zawyahr"
+    },
+    "code": {
+      "id": "OM0209_al-zawyahr",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.933",
+      "lon": "56.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_falaj-al-majajah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "فلج المجاجعه",
+      "en": "Falaj Al Majajah",
+      "slug": "falaj-al-majajah"
+    },
+    "code": {
+      "id": "OM0209_falaj-al-majajah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.7",
+      "lon": "56.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_falaj-bani-rabih",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "فلج بني ربيعه",
+      "en": "Falaj Bani Rabih",
+      "slug": "falaj-bani-rabih"
+    },
+    "code": {
+      "id": "OM0209_falaj-bani-rabih",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.84",
+      "lon": "57.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_khadara-al-makatim",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خضراء المكاتيم",
+      "en": "Khadara Al Makatim",
+      "slug": "khadara-al-makatim"
+    },
+    "code": {
+      "id": "OM0209_khadara-al-makatim",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.846",
+      "lon": "56.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_mihah-bani-kaywam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ميحة بني كيوم",
+      "en": "Mihah Bani Kaywam",
+      "slug": "mihah-bani-kaywam"
+    },
+    "code": {
+      "id": "OM0209_mihah-bani-kaywam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.688",
+      "lon": "57.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_qasabiah-al-bu-sid",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قصبية ال بو سعيد",
+      "en": "Qasabiah Al Bu Sid",
+      "slug": "qasabiah-al-bu-sid"
+    },
+    "code": {
+      "id": "OM0209_qasabiah-al-bu-sid",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.02",
+      "lon": "57.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_sana-bani-ghafar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "صنعاء بني غافر",
+      "en": "Sana Bani Ghafar",
+      "slug": "sana-bani-ghafar"
+    },
+    "code": {
+      "id": "OM0209_sana-bani-ghafar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.826",
+      "lon": "57.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0209_suraladawahanah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سورالدواحنه",
+      "en": "Suraladawahanah",
+      "slug": "suraladawahanah"
+    },
+    "code": {
+      "id": "OM0209_suraladawahanah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0209",
+      "level": 2,
+      "name": {
+        "local": "Al Khabourah",
+        "en": "Al Khabourah",
+        "slug": "al-khabourah-om0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0209",
+        "level": 2,
+        "name": {
+          "local": "Al Khabourah",
+          "en": "Al Khabourah",
+          "slug": "al-khabourah-om0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.98",
+      "lon": "57.09"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "OM0934",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Al Halaniyat Islands",
+      "en": "Al Halaniyat Islands",
+      "slug": "al-halaniyat-islands-om0934"
+    },
+    "code": {
+      "id": "OM0934",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.517",
+      "lon": "56.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0935",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Marbat",
+      "en": "Marbat",
+      "slug": "marbat-om0935"
+    },
+    "code": {
+      "id": "OM0935",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.37",
+      "lon": "54.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0936",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "مقشن",
+      "en": "Muqshin",
+      "slug": "muqshin-om0936"
+    },
+    "code": {
+      "id": "OM0936",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "19.458",
+      "lon": "54.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0937",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "صــلالـة",
+      "en": "Salalah",
+      "slug": "salalah-om0937"
+    },
+    "code": {
+      "id": "OM0937",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.047",
+      "lon": "53.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0938",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Sudh",
+      "en": "Sudh",
+      "slug": "sudh-om0938"
+    },
+    "code": {
+      "id": "OM0938",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.726",
+      "lon": "55.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0939",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "طاقة",
+      "en": "Taqah",
+      "slug": "taqah-om0939"
+    },
+    "code": {
+      "id": "OM0939",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.215",
+      "lon": "54.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0940",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "ثمريت",
+      "en": "Thumrait",
+      "slug": "thumrait-om0940"
+    },
+    "code": {
+      "id": "OM0940",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM09",
+        "level": 1,
+        "name": {
+          "local": "ظفار",
+          "en": "Dhofar",
+          "slug": "dhofar-om09"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.061",
+      "lon": "53.623"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

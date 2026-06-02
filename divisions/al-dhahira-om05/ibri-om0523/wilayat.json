@@ -1,0 +1,47 @@
+{
+  "id": "OM0523",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "عبـري",
+    "en": "Ibri",
+    "slug": "ibri-om0523"
+  },
+  "code": {
+    "id": "OM0523",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM05",
+    "level": 1,
+    "name": {
+      "local": "الظاهرة",
+      "en": "Al Dhahira",
+      "slug": "al-dhahira-om05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM05",
+      "level": 1,
+      "name": {
+        "local": "الظاهرة",
+        "en": "Al Dhahira",
+        "slug": "al-dhahira-om05"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "22.674",
+    "lon": "55.951"
+  },
+  "metadata": {},
+  "source": {}
+}

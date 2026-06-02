@@ -1,0 +1,34 @@
+{
+  "id": "OM02",
+  "level": 1,
+  "level_name": {
+    "local": "محافظة",
+    "en": "Governorate"
+  },
+  "name": {
+    "local": "شمال الباطنة",
+    "en": "Al Batinah North",
+    "slug": "al-batinah-north-om02"
+  },
+  "code": {
+    "id": "OM02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "wilayat": 6,
+    "village": 104
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.235",
+    "lon": "56.574"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/om/governorates/al-batinah-north-om02/",
+    "api": "https://openadmindata.org/api/om/"
+  }
+}

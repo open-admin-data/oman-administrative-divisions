@@ -1,0 +1,237 @@
+[
+  {
+    "id": "OM0315",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "A Rustaq",
+      "en": "A Rustaq",
+      "slug": "a-rustaq-om0315"
+    },
+    "code": {
+      "id": "OM0315",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.365",
+      "lon": "57.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0316",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "العـوابي",
+      "en": "Al Awabi",
+      "slug": "al-awabi-om0316"
+    },
+    "code": {
+      "id": "OM0316",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.438",
+      "lon": "57.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0317",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Al Masnaah",
+      "en": "Al Masnaah",
+      "slug": "al-masnaah-om0317"
+    },
+    "code": {
+      "id": "OM0317",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.678",
+      "lon": "57.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0318",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "بـركـاء",
+      "en": "Barka",
+      "slug": "barka-om0318"
+    },
+    "code": {
+      "id": "OM0318",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.653",
+      "lon": "57.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0319",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "نـخـل",
+      "en": "Nakhal",
+      "slug": "nakhal-om0319"
+    },
+    "code": {
+      "id": "OM0319",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM03",
+      "level": 1,
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.379",
+      "lon": "57.937"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

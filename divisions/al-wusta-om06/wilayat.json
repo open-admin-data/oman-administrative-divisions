@@ -1,0 +1,49 @@
+[
+  {
+    "id": "OM0625",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Al Wusta",
+      "en": "Al Wusta",
+      "slug": "al-wusta-om0625"
+    },
+    "code": {
+      "id": "OM0625",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM06",
+      "level": 1,
+      "name": {
+        "local": "الوسطى",
+        "en": "Al Wusta",
+        "slug": "al-wusta-om06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM06",
+        "level": 1,
+        "name": {
+          "local": "الوسطى",
+          "en": "Al Wusta",
+          "slug": "al-wusta-om06"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "20.476",
+      "lon": "56.904"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

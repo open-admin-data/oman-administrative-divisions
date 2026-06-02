@@ -1,0 +1,14 @@
+# Al Wusta — Oman Administrative Divisions
+
+> 1 wilayats, 0 villages
+> Code: OM06
+> Coordinates: 20.476, 56.904
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### Al Wusta
+
+Code: OM0625, Coordinates: 20.476, 56.904
+Villages: 0
+

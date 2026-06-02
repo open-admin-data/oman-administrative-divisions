@@ -1,0 +1,47 @@
+{
+  "id": "OM0730",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "ابـراء",
+    "en": "Ibra",
+    "slug": "ibra-om0730"
+  },
+  "code": {
+    "id": "OM0730",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM07",
+    "level": 1,
+    "name": {
+      "local": "شمال الشرقية",
+      "en": "Ash Sharqiyah North",
+      "slug": "ash-sharqiyah-north-om07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "22.519",
+    "lon": "58.495"
+  },
+  "metadata": {},
+  "source": {}
+}

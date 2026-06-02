@@ -1,0 +1,190 @@
+[
+  {
+    "id": "OM1041",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Al Khasab",
+      "en": "Al Khasab",
+      "slug": "al-khasab-om1041"
+    },
+    "code": {
+      "id": "OM1041",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM10",
+      "level": 1,
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM10",
+        "level": 1,
+        "name": {
+          "local": "مسندم",
+          "en": "Musandam",
+          "slug": "musandam-om10"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.088",
+      "lon": "56.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1042",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Bukha",
+      "en": "Bukha",
+      "slug": "bukha-om1042"
+    },
+    "code": {
+      "id": "OM1042",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM10",
+      "level": 1,
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM10",
+        "level": 1,
+        "name": {
+          "local": "مسندم",
+          "en": "Musandam",
+          "slug": "musandam-om10"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.008",
+      "lon": "56.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1043",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Diba",
+      "en": "Diba",
+      "slug": "diba-om1043"
+    },
+    "code": {
+      "id": "OM1043",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM10",
+      "level": 1,
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM10",
+        "level": 1,
+        "name": {
+          "local": "مسندم",
+          "en": "Musandam",
+          "slug": "musandam-om10"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.762",
+      "lon": "56.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM1044",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Madha",
+      "en": "Madha",
+      "slug": "madha-om1044"
+    },
+    "code": {
+      "id": "OM1044",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM10",
+      "level": 1,
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM10",
+        "level": 1,
+        "name": {
+          "local": "مسندم",
+          "en": "Musandam",
+          "slug": "musandam-om10"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.258",
+      "lon": "56.331"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

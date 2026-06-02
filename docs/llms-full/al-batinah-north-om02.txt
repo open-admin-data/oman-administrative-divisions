@@ -1,0 +1,455 @@
+# Al Batinah North — Oman Administrative Divisions
+
+> 6 wilayats, 104 villages
+> Code: OM02
+> Coordinates: 24.235, 56.574
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### Al Khabourah
+
+Code: OM0209, Coordinates: 23.734, 57.066
+Villages: 15
+
+#### عباسة (Abasah)
+
+Code: OM0209_abasah, Coordinates: 23.966, 57.123
+
+#### البريك (Al Barik)
+
+Code: OM0209_al-barik, Coordinates: 23.933, 57.121
+
+#### الغيزين (Al Ghizin)
+
+Code: OM0209_al-ghizin, Coordinates: 23.816, 56.985
+
+#### الهجاري (Al Hajari)
+
+Code: OM0209_al-hajari, Coordinates: 24.034, 56.992
+
+#### القلعه (Al Qalah)
+
+Code: OM0209_al-qalah, Coordinates: 23.818, 56.613
+
+#### الرديدة (Al Radidah)
+
+Code: OM0209_al-radidah, Coordinates: 23.991, 57.092
+
+#### السرحات (Al Sarahat)
+
+Code: OM0209_al-sarahat, Coordinates: 23.952, 57.052
+
+#### الظويهر (Al Zawyahr)
+
+Code: OM0209_al-zawyahr, Coordinates: 23.933, 56.717
+
+#### فلج المجاجعه (Falaj Al Majajah)
+
+Code: OM0209_falaj-al-majajah, Coordinates: 23.7, 56.909
+
+#### فلج بني ربيعه (Falaj Bani Rabih)
+
+Code: OM0209_falaj-bani-rabih, Coordinates: 23.84, 57.094
+
+#### خضراء المكاتيم (Khadara Al Makatim)
+
+Code: OM0209_khadara-al-makatim, Coordinates: 23.846, 56.566
+
+#### ميحة بني كيوم (Mihah Bani Kaywam)
+
+Code: OM0209_mihah-bani-kaywam, Coordinates: 23.688, 57.074
+
+#### قصبية ال بو سعيد (Qasabiah Al Bu Sid)
+
+Code: OM0209_qasabiah-al-bu-sid, Coordinates: 24.02, 57.057
+
+#### صنعاء بني غافر (Sana Bani Ghafar)
+
+Code: OM0209_sana-bani-ghafar, Coordinates: 23.826, 57.429
+
+#### سورالدواحنه (Suraladawahanah)
+
+Code: OM0209_suraladawahanah, Coordinates: 23.98, 57.09
+
+### السـويق (As Suwaiq)
+
+Code: OM0210, Coordinates: 23.704, 57.481
+Villages: 25
+
+#### العويدات (Al Awayadat)
+
+Code: OM0210_al-awayadat, Coordinates: 23.911, 57.239
+
+#### البداية (Al Badayah)
+
+Code: OM0210_al-badayah, Coordinates: 23.912, 57.181
+
+#### البوارح (Al Bawarah)
+
+Code: OM0210_al-bawarah, Coordinates: 23.888, 57.275
+
+#### الفاو (Al Fau)
+
+Code: OM0210_al-fau, Coordinates: 23.84, 57.463
+
+#### الغريفه (Al Gharifah)
+
+Code: OM0210_al-gharifah, Coordinates: 23.793, 57.511
+
+#### الحجيره (Al Hajirah)
+
+Code: OM0210_al-hajirah, Coordinates: 23.925, 57.161
+
+#### الحيلين (Al Hilin)
+
+Code: OM0210_al-hilin, Coordinates: 23.644, 57.128
+
+#### الخضراء (Al Khadara)
+
+Code: OM0210_al-khadara, Coordinates: 23.842, 57.305
+
+#### المبرح (Al Mabrah)
+
+Code: OM0210_al-mabrah, Coordinates: 23.659, 57.167
+
+#### القرحه (Al Qarhah)
+
+Code: OM0210_al-qarhah, Coordinates: 23.853, 57.418
+
+#### الصبيخي (Al Sabikhi)
+
+Code: OM0210_al-sabikhi, Coordinates: 23.841, 57.377
+
+#### أم سيح الشمالية (Am Sayh North)
+
+Code: OM0210_am-sayh-north, Coordinates: 23.803, 57.484
+
+#### بديعوه (Badiuh)
+
+Code: OM0210_badiuh, Coordinates: 23.825, 57.508
+
+#### بطحاء  هلال (Bataha Halal)
+
+Code: OM0210_bataha-halal, Coordinates: 23.823, 57.423
+
+#### ضيان البوسعيد (Dayan Al Busid)
+
+Code: OM0210_dayan-al-busid, Coordinates: 23.901, 57.231
+
+#### ضيان الجهاور (Dayan Al Jahawar)
+
+Code: OM0210_dayan-al-jahawar, Coordinates: 23.88, 57.247
+
+#### غليل الهناديس (Ghalil Al Hanadis)
+
+Code: OM0210_ghalil-al-hanadis, Coordinates: 22.71, 58.538
+
+#### حلة النهضة (Halah Al Nahdah)
+
+Code: OM0210_halah-al-nahdah, Coordinates: 23.868, 57.191
+
+#### خبة أل خميس (Khabah Al Khamis)
+
+Code: OM0210_khabah-al-khamis, Coordinates: 23.805, 57.461
+
+#### خبة النوافل (Khabah Al Nawafal)
+
+Code: OM0210_khabah-al-nawafal, Coordinates: 23.809, 57.467
+
+#### خضراء ال بورشيد (Khadara Al Burashid)
+
+Code: OM0210_khadara-al-burashid, Coordinates: 23.89, 57.299
+
+#### قارح بني خروص (Qarah Bani Kharus)
+
+Code: OM0210_qarah-bani-kharus, Coordinates: 23.904, 57.215
+
+#### سيح الرحمات (Sayh Al Rahamat)
+
+Code: OM0210_sayh-al-rahamat, Coordinates: 23.831, 57.319
+
+#### سور آل هلال (Sur Al Halal)
+
+Code: OM0210_sur-al-halal, Coordinates: 23.851, 57.353
+
+#### سور هيان (Sur Hayan)
+
+Code: OM0210_sur-hayan, Coordinates: 23.874, 57.344
+
+### لـوى (Liwa)
+
+Code: OM0211, Coordinates: 24.361, 56.361
+Villages: 9
+
+#### الزاهيه (Al Zahiyah)
+
+Code: OM0211_al-zahiyah, Coordinates: 24.544, 56.566
+
+#### عقدة الموانع (Aqadah Al Mawan)
+
+Code: OM0211_aqadah-al-mawan, Coordinates: 24.501, 56.576
+
+#### فـزح (Fazah)
+
+Code: OM0211_fazah, Coordinates: 24.506, 56.451
+
+#### غضفان (Ghadafan)
+
+Code: OM0211_ghadafan, Coordinates: 24.48, 56.592
+
+#### حلـة الشيخ (Halah Al Shikh)
+
+Code: OM0211_halah-al-shikh, Coordinates: 24.518, 56.563
+
+#### لوى الجديدة الشرق (Lauwi New East)
+
+Code: OM0211_lauwi-new-east, Coordinates: 24.53, 56.557
+
+#### لوى الجديدة الغرب (Lauwi New West)
+
+Code: OM0211_lauwi-new-west, Coordinates: 24.529, 56.556
+
+#### مدينة لوى النموذجية (Madinat Lauwi Al Namudhajiah)
+
+Code: OM0211_madinat-lauwi-al-namudhajiah, Coordinates: 24.55, 56.504
+
+#### رحــب (Rahab)
+
+Code: OM0211_rahab, Coordinates: 24.353, 56.368
+
+### صــحم (Saham)
+
+Code: OM0212, Coordinates: 24.093, 56.725
+Villages: 21
+
+#### أبو الظروس (Abu Al Zarus)
+
+Code: OM0212_abu-al-zarus, Coordinates: 24.196, 56.862
+
+#### العقير (Al Aqir)
+
+Code: OM0212_al-aqir, Coordinates: 23.783, 56.638
+
+#### الفليج (Al Falij)
+
+Code: OM0212_al-falij, Coordinates: 24.055, 56.787
+
+#### الحويل الجديدة (Al Hawyal New)
+
+Code: OM0212_al-hawyal-new, Coordinates: 24.141, 56.866
+
+#### الحويل القديمة (Al Hawyal Old)
+
+Code: OM0212_al-hawyal-old, Coordinates: 24.148, 56.872
+
+#### الخشدة (Al Khashadah)
+
+Code: OM0212_al-khashadah, Coordinates: 24.202, 56.859
+
+#### الليهبان (Al Lihaban)
+
+Code: OM0212_al-lihaban, Coordinates: 24.093, 56.929
+
+#### المرفع (Al Maraf)
+
+Code: OM0212_al-maraf, Coordinates: 24.182, 56.821
+
+#### الردة (Al Radah)
+
+Code: OM0212_al-radah, Coordinates: 24.086, 56.97
+
+#### الصحمي (Al Sahami)
+
+Code: OM0212_al-sahami, Coordinates: 24.131, 56.842
+
+#### ام الجعاريف (Am Al Jarif)
+
+Code: OM0212_am-al-jarif, Coordinates: 24.105, 56.949
+
+#### دقال (Daqal)
+
+Code: OM0212_daqal, Coordinates: 23.869, 56.908
+
+#### ديل آل عبدالسلام (Dil Al Abadalasalam)
+
+Code: OM0212_dil-al-abadalasalam, Coordinates: 24.073, 56.961
+
+#### حفيت (Hafit)
+
+Code: OM0212_hafit, Coordinates: 24.038, 56.982
+
+#### حلةالبرج (Halahalabraj)
+
+Code: OM0212_halahalabraj, Coordinates: 24.044, 57.002
+
+#### خور الحمام (Khur Al Hamam)
+
+Code: OM0212_khur-al-hamam, Coordinates: 24.151, 56.904
+
+#### خور الملح (Khur Al Malah)
+
+Code: OM0212_khur-al-malah, Coordinates: 24.038, 57.019
+
+#### مجز الصغرى (Majaz Al Saghari)
+
+Code: OM0212_majaz-al-saghari, Coordinates: 24.229, 56.833
+
+#### مخيليف (Makhilif)
+
+Code: OM0212_makhilif, Coordinates: 24.112, 56.914
+
+#### مقاعسة (Maqasah)
+
+Code: OM0212_maqasah, Coordinates: 24.057, 56.982
+
+#### شيده (Shidah)
+
+Code: OM0212_shidah, Coordinates: 24.002, 56.654
+
+### شـناص (Shinas)
+
+Code: OM0213, Coordinates: 24.755, 56.311
+Villages: 12
+
+#### ابو بقرة (Abu Baqarah)
+
+Code: OM0213_abu-baqarah, Coordinates: 24.867, 56.39
+
+#### العماني (Al Amani)
+
+Code: OM0213_al-amani, Coordinates: 24.746, 56.452
+
+#### الـعقر (Al Aqar)
+
+Code: OM0213_al-aqar, Coordinates: 24.8, 56.425
+
+#### الدوانيج (Al Dawanij)
+
+Code: OM0213_al-dawanij, Coordinates: 24.578, 56.54
+
+#### الحله الجنوبيه (Al Halah South)
+
+Code: OM0213_al-halah-south, Coordinates: 24.731, 56.471
+
+#### النعمى (Al Nami)
+
+Code: OM0213_al-nami, Coordinates: 24.611, 56.529
+
+#### السيفيه (Al Sifih)
+
+Code: OM0213_al-sifih, Coordinates: 24.774, 56.449
+
+#### اســود (Asud)
+
+Code: OM0213_asud, Coordinates: 24.869, 56.32
+
+#### حميراء (Hamira)
+
+Code: OM0213_hamira, Coordinates: 24.672, 56.476
+
+#### خضراوين (Khadarawayan)
+
+Code: OM0213_khadarawayan, Coordinates: 24.858, 56.394
+
+#### سور العبري (Sur Al Ibri)
+
+Code: OM0213_sur-al-ibri, Coordinates: 25.81, 55.978
+
+#### طريف حجي (Tarif Haji)
+
+Code: OM0213_tarif-haji, Coordinates: 24.672, 56.476
+
+### صــحار (Sohar)
+
+Code: OM0214, Coordinates: 24.288, 56.535
+Villages: 22
+
+#### العفيفة (Al Afifah)
+
+Code: OM0214_al-afifah, Coordinates: 24.439, 56.622
+
+#### العوينات (Al Awayanat)
+
+Code: OM0214_al-awayanat, Coordinates: 24.281, 56.791
+
+#### الغشبة (Al Ghashabah)
+
+Code: OM0214_al-ghashabah, Coordinates: 24.397, 56.696
+
+#### الهمبار (Al Hamabar)
+
+Code: OM0214_al-hamabar, Coordinates: 24.341, 56.74
+
+#### الحظيرة (Al Hazirah)
+
+Code: OM0214_al-hazirah, Coordinates: 24.371, 56.739
+
+#### الخد (Al Khad)
+
+Code: OM0214_al-khad, Coordinates: 23.854, 56.556
+
+#### الخويرية (Al Khawyariah)
+
+Code: OM0214_al-khawyariah, Coordinates: 24.444, 56.635
+
+#### الملتقى (Al Maltaqi)
+
+Code: OM0214_al-maltaqi, Coordinates: 24.41, 56.656
+
+#### المتعارشه (Al Matarashah)
+
+Code: OM0214_al-matarashah, Coordinates: 24.081, 56.426
+
+#### الصويحره (Al Sawyahrah)
+
+Code: OM0214_al-sawyahrah, Coordinates: 24.309, 56.774
+
+#### الشبيبات (Al Shabibat)
+
+Code: OM0214_al-shabibat, Coordinates: 24.072, 56.566
+
+#### الطريف (Al Tarif)
+
+Code: OM0214_al-tarif, Coordinates: 24.366, 56.715
+
+#### فلج العوهي (Falaj Al Auhi)
+
+Code: OM0214_falaj-al-auhi, Coordinates: 24.398, 56.686
+
+#### فلج القبايل (Falaj Al Qabayal)
+
+Code: OM0214_falaj-al-qabayal, Coordinates: 24.436, 56.614
+
+#### غيل الشبول (Ghil Al Shabul)
+
+Code: OM0214_ghil-al-shabul, Coordinates: 23.4, 57.814
+
+#### حارة الشيخ (Harat Al Shikh)
+
+Code: OM0214_harat-al-shikh, Coordinates: 24.442, 56.64
+
+#### حيبي (Hibi)
+
+Code: OM0214_hibi, Coordinates: 23.911, 56.553
+
+#### مجز الكبرى (Majaz Al Kabari)
+
+Code: OM0214_majaz-al-kabari, Coordinates: 24.232, 56.832
+
+#### مجيس (Majis)
+
+Code: OM0214_majis, Coordinates: 24.453, 56.655
+
+#### مويلح (Mawyalh)
+
+Code: OM0214_mawyalh, Coordinates: 24.32, 56.67
+
+#### سيح البرير (Sayh Al Barir)
+
+Code: OM0214_sayh-al-barir, Coordinates: 23.978, 56.505
+
+#### وادى الجزى (Wadi Al Jazi)
+
+Code: OM0214_wadi-al-jazi, Coordinates: 24.225, 56.333
+

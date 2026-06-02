@@ -1,0 +1,228 @@
+# Ash Sharqiyah South — Oman Administrative Divisions
+
+> 3 wilayats, 51 villages
+> Code: OM08
+> Coordinates: 22.116, 59.521
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### Jalan Bani
+
+Code: OM0831, Coordinates: 21.855, 59.311
+Villages: 32
+
+#### ابو فشيغة (Abu Fashighah)
+
+Code: OM0831_abu-fashighah, Coordinates: 22.086, 59.682
+
+#### الاشخره (Al Ashakhrah)
+
+Code: OM0831_al-ashakhrah, Coordinates: 21.859, 59.561
+
+#### البندر الجديد (Al Bandar New)
+
+Code: OM0831_al-bandar-new, Coordinates: 22.018, 59.336
+
+#### الدفـه (Al Dafah)
+
+Code: OM0831_al-dafah, Coordinates: 22.016, 59.325
+
+#### الحـده (Al Hadah)
+
+Code: OM0831_al-hadah, Coordinates: 22.132, 59.726
+
+#### اللبيدعه (Al Labidah)
+
+Code: OM0831_al-labidah, Coordinates: 21.747, 59.316
+
+#### الليتاق (Al Litaq)
+
+Code: OM0831_al-litaq, Coordinates: 22.027, 59.356
+
+#### المحيول (Al Mahyawl)
+
+Code: OM0831_al-mahyawl, Coordinates: 22.089, 59.279
+
+#### المريبي (Al Maribi)
+
+Code: OM0831_al-maribi, Coordinates: 22.082, 59.26
+
+#### المرتفع ( الاشخرة ) (Al Martaf ( Al Ashakharah ))
+
+Code: OM0831_al-martaf-al-ashakharah, Coordinates: 21.851, 59.567
+
+#### الرويس (Al Rawyas)
+
+Code: OM0831_al-rawyas, Coordinates: 22.181, 59.764
+
+#### السويح (Al Sawyah)
+
+Code: OM0831_al-sawyah, Coordinates: 22.09, 59.689
+
+#### السيح الشرقي (Al Sayh East)
+
+Code: OM0831_al-sayh-east, Coordinates: 22.089, 59.277
+
+#### الشعبية (Al Shabiah)
+
+Code: OM0831_al-shabiah, Coordinates: 22.037, 59.332
+
+#### الشعبية القديمه (Al Shabiah Old)
+
+Code: OM0831_al-shabiah-old, Coordinates: 22.078, 59.293
+
+#### الطحايم (Al Tahayam)
+
+Code: OM0831_al-tahayam, Coordinates: 21.611, 58.873
+
+#### اصيله (Asilah)
+
+Code: OM0831_asilah, Coordinates: 23.633, 58.212
+
+#### فلج المشايخ (Falaj Al Mashayakh)
+
+Code: OM0831_falaj-al-mashayakh, Coordinates: 22.135, 59.168
+
+#### حارة السوق (Harat Al Souq)
+
+Code: OM0831_harat-al-souq, Coordinates: 22.072, 59.286
+
+#### جحلـه (Jahlah)
+
+Code: OM0831_jahlah, Coordinates: 22.037, 59.332
+
+#### جـوابي (Jawabi)
+
+Code: OM0831_jawabi, Coordinates: 22.027, 59.356
+
+#### جويره (Jawyarh)
+
+Code: OM0831_jawyarh, Coordinates: 21.066, 58.852
+
+#### خـويمه (Khawyamh)
+
+Code: OM0831_khawyamh, Coordinates: 22.018, 59.345
+
+#### قــرون (Qarun)
+
+Code: OM0831_qarun, Coordinates: 21.45, 59.299
+
+#### سيح العلا (Sayh Al Ala)
+
+Code: OM0831_sayh-al-ala, Coordinates: 22.038, 59.338
+
+#### سيح الرمث (Sayh Al Ramath)
+
+Code: OM0831_sayh-al-ramath, Coordinates: 21.995, 59.306
+
+#### سيح الصادر (Sayh Al Sadar)
+
+Code: OM0831_sayh-al-sadar, Coordinates: 22.023, 59.349
+
+#### سيح الزبيري (Sayh Al Zabiri)
+
+Code: OM0831_sayh-al-zabiri, Coordinates: 22.023, 59.337
+
+#### سيح قريحه (Sayh Qarihah)
+
+Code: OM0831_sayh-qarihah, Coordinates: 22.027, 59.335
+
+#### سيح سنده (Sayh Sandah)
+
+Code: OM0831_sayh-sandah, Coordinates: 22.026, 59.336
+
+#### شعبة العود (Shabah Al Aud)
+
+Code: OM0831_shabah-al-aud, Coordinates: 22.11, 59.287
+
+#### وادي سال (Wadi Sal)
+
+Code: OM0831_wadi-sal, Coordinates: 22.113, 59.608
+
+### مصـيره (Masirah)
+
+Code: OM0832, Coordinates: 20.429, 58.796
+Villages: 1
+
+#### راس حلف (Ras Halaf)
+
+Code: OM0832_ras-halaf, Coordinates: 20.66, 58.876
+
+### صـور (Sur)
+
+Code: OM0833, Coordinates: 22.586, 59.41
+Villages: 18
+
+#### ابو قلع (Abu Qal)
+
+Code: OM0833_abu-qal, Coordinates: 22.523, 59.488
+
+#### العيجه (Al Aijah)
+
+Code: OM0833_al-aijah, Coordinates: 22.565, 59.545
+
+#### العيص (Al Ais)
+
+Code: OM0833_al-ais, Coordinates: 22.586, 59.41
+
+#### البر (Al Bar)
+
+Code: OM0833_al-bar, Coordinates: 22.606, 59.47
+
+#### الفليج (Al Falij)
+
+Code: OM0833_al-falij, Coordinates: 22.45, 59.377
+
+#### الجزير (Al Jazir)
+
+Code: OM0833_al-jazir, Coordinates: 22.535, 59.482
+
+#### الرصاغ (Al Rasagh)
+
+Code: OM0833_al-rasagh, Coordinates: 22.588, 59.5
+
+#### الرشه (Al Rashah)
+
+Code: OM0833_al-rashah, Coordinates: 22.564, 59.497
+
+#### الشرية (Al Shariah)
+
+Code: OM0833_al-shariah, Coordinates: 23.584, 58.431
+
+#### حارةالكهرباء (Harahalakharba)
+
+Code: OM0833_harahalakharba, Coordinates: 22.575, 59.51
+
+#### حواجر (Hawajar)
+
+Code: OM0833_hawajar, Coordinates: 22.591, 59.495
+
+#### قعب (Qab)
+
+Code: OM0833_qab, Coordinates: 22.641, 59.274
+
+#### قلهات (Qalahat)
+
+Code: OM0833_qalahat, Coordinates: 22.7, 59.371
+
+#### قرن بو عباس (Qaran Bu Abas)
+
+Code: OM0833_qaran-bu-abas, Coordinates: 22.555, 59.473
+
+#### رأس الحد (Ras Al Had)
+
+Code: OM0833_ras-al-had, Coordinates: 22.518, 59.791
+
+#### رعينيه (Rinih)
+
+Code: OM0833_rinih, Coordinates: 22.577, 59.521
+
+#### سيح المطار (Sayh Al Matar)
+
+Code: OM0833_sayh-al-matar, Coordinates: 22.535, 59.482
+
+#### طيـوي (Tayauwi)
+
+Code: OM0833_tayauwi, Coordinates: 22.831, 59.253
+

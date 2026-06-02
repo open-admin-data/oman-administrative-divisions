@@ -1,0 +1,284 @@
+[
+  {
+    "id": "OM0209",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "Al Khabourah",
+      "en": "Al Khabourah",
+      "slug": "al-khabourah-om0209"
+    },
+    "code": {
+      "id": "OM0209",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.734",
+      "lon": "57.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0210",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "السـويق",
+      "en": "As Suwaiq",
+      "slug": "as-suwaiq-om0210"
+    },
+    "code": {
+      "id": "OM0210",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 25
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.704",
+      "lon": "57.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0211",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "لـوى",
+      "en": "Liwa",
+      "slug": "liwa-om0211"
+    },
+    "code": {
+      "id": "OM0211",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.361",
+      "lon": "56.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "صــحم",
+      "en": "Saham",
+      "slug": "saham-om0212"
+    },
+    "code": {
+      "id": "OM0212",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.093",
+      "lon": "56.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "شـناص",
+      "en": "Shinas",
+      "slug": "shinas-om0213"
+    },
+    "code": {
+      "id": "OM0213",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.755",
+      "lon": "56.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0214",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "صــحار",
+      "en": "Sohar",
+      "slug": "sohar-om0214"
+    },
+    "code": {
+      "id": "OM0214",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.288",
+      "lon": "56.535"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

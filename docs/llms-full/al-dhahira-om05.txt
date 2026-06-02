@@ -1,0 +1,128 @@
+# Al Dhahira — Oman Administrative Divisions
+
+> 3 wilayats, 26 villages
+> Code: OM05
+> Coordinates: 23.005, 55.988
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### ضـنـك (Dhank)
+
+Code: OM0522, Coordinates: 23.451, 55.851
+Villages: 0
+
+### عبـري (Ibri)
+
+Code: OM0523, Coordinates: 22.674, 55.951
+Villages: 26
+
+#### العينين (Al Ainin)
+
+Code: OM0523_al-ainin, Coordinates: 23.302, 56.559
+
+#### العارض (Al Arad)
+
+Code: OM0523_al-arad, Coordinates: 23.44, 56.632
+
+#### العراقي (Al Araqi)
+
+Code: OM0523_al-araqi, Coordinates: 23.28, 56.545
+
+#### الدريز (Al Dariz)
+
+Code: OM0523_al-dariz, Coordinates: 23.324, 56.615
+
+#### الحيل (Al Hail)
+
+Code: OM0523_al-hail, Coordinates: 17.207, 54.139
+
+#### الهجر (Al Hajar)
+
+Code: OM0523_al-hajar, Coordinates: 23.278, 56.94
+
+#### الهيال (Al Hayal)
+
+Code: OM0523_al-hayal, Coordinates: 23.437, 56.745
+
+#### المعمور (Al Mamur)
+
+Code: OM0523_al-mamur, Coordinates: 23.421, 56.246
+
+#### المرتفع (Al Martaf)
+
+Code: OM0523_al-martaf, Coordinates: 23.23, 56.517
+
+#### المازم (Al Mazam)
+
+Code: OM0523_al-mazam, Coordinates: 23.397, 56.281
+
+#### النجيد (Al Najid)
+
+Code: OM0523_al-najid, Coordinates: 23.466, 56.798
+
+#### السليف (Al Salif)
+
+Code: OM0523_al-salif, Coordinates: 23.212, 56.517
+
+#### الظاهر (Al Zahar)
+
+Code: OM0523_al-zahar, Coordinates: 23.644, 56.626
+
+#### عملا (Amala)
+
+Code: OM0523_amala, Coordinates: 23.128, 56.89
+
+#### بلاد الشهوم (Balad Al Shahum)
+
+Code: OM0523_balad-al-shahum, Coordinates: 23.396, 56.991
+
+#### بـات (Bat)
+
+Code: OM0523_bat, Coordinates: 23.255, 56.754
+
+#### حي العقبة (Hayy Al Aqabah)
+
+Code: OM0523_hayy-al-aqabah, Coordinates: 23.39, 57.425
+
+#### حي النهضة (Hayy Al Nahdah)
+
+Code: OM0523_hayy-al-nahdah, Coordinates: 23.207, 56.479
+
+#### كهنـات (Kahanat)
+
+Code: OM0523_kahanat, Coordinates: 23.556, 56.782
+
+#### كاواس (Kawas)
+
+Code: OM0523_kawas, Coordinates: 23.243, 56.514
+
+#### مجزي - البلاد (Majazi - Al Balad)
+
+Code: OM0523_majazi---al-balad, Coordinates: 23.628, 56.956
+
+#### مقنيات (Maqnayat)
+
+Code: OM0523_maqnayat, Coordinates: 23.384, 56.853
+
+#### مسكن (Maskan)
+
+Code: OM0523_maskan, Coordinates: 23.497, 56.832
+
+#### تنعم (Tanam)
+
+Code: OM0523_tanam, Coordinates: 23.148, 56.477
+
+#### وادي العين (Wadi Al Ain)
+
+Code: OM0523_wadi-al-ain, Coordinates: 23.223, 56.989
+
+#### ظاهرالفوارس (Zaharalafawaras)
+
+Code: OM0523_zaharalafawaras, Coordinates: 23.65, 56.645
+
+### ينقل (Yanqul)
+
+Code: OM0524, Coordinates: 23.674, 56.551
+Villages: 0
+

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "OM0106_al-balad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البلاد",
+      "en": "Al Balad",
+      "slug": "al-balad"
+    },
+    "code": {
+      "id": "OM0106_al-balad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0106",
+      "level": 2,
+      "name": {
+        "local": "مـنح",
+        "en": "Manah",
+        "slug": "manah-om0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0106",
+        "level": 2,
+        "name": {
+          "local": "مـنح",
+          "en": "Manah",
+          "slug": "manah-om0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.79",
+      "lon": "57.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0106_az",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "عــز",
+      "en": "Az",
+      "slug": "az"
+    },
+    "code": {
+      "id": "OM0106_az",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0106",
+      "level": 2,
+      "name": {
+        "local": "مـنح",
+        "en": "Manah",
+        "slug": "manah-om0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0106",
+        "level": 2,
+        "name": {
+          "local": "مـنح",
+          "en": "Manah",
+          "slug": "manah-om0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.994",
+      "lon": "58.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0106_hayy-al-jam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي الجامع",
+      "en": "Hayy Al Jam",
+      "slug": "hayy-al-jam"
+    },
+    "code": {
+      "id": "OM0106_hayy-al-jam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0106",
+      "level": 2,
+      "name": {
+        "local": "مـنح",
+        "en": "Manah",
+        "slug": "manah-om0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0106",
+        "level": 2,
+        "name": {
+          "local": "مـنح",
+          "en": "Manah",
+          "slug": "manah-om0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.794",
+      "lon": "57.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0106_mamad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "معمد",
+      "en": "Ma'mad",
+      "slug": "mamad"
+    },
+    "code": {
+      "id": "OM0106_mamad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0106",
+      "level": 2,
+      "name": {
+        "local": "مـنح",
+        "en": "Manah",
+        "slug": "manah-om0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0106",
+        "level": 2,
+        "name": {
+          "local": "مـنح",
+          "en": "Manah",
+          "slug": "manah-om0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.801",
+      "lon": "57.572"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

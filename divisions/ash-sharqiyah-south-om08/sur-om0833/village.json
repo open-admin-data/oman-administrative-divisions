@@ -1,0 +1,974 @@
+[
+  {
+    "id": "OM0833_abu-qal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ابو قلع",
+      "en": "Abu Qal",
+      "slug": "abu-qal"
+    },
+    "code": {
+      "id": "OM0833_abu-qal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.523",
+      "lon": "59.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_al-aijah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العيجه",
+      "en": "Al Aijah",
+      "slug": "al-aijah"
+    },
+    "code": {
+      "id": "OM0833_al-aijah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.565",
+      "lon": "59.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_al-ais",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العيص",
+      "en": "Al Ais",
+      "slug": "al-ais"
+    },
+    "code": {
+      "id": "OM0833_al-ais",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.586",
+      "lon": "59.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_al-bar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البر",
+      "en": "Al Bar",
+      "slug": "al-bar"
+    },
+    "code": {
+      "id": "OM0833_al-bar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.606",
+      "lon": "59.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_al-falij",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الفليج",
+      "en": "Al Falij",
+      "slug": "al-falij"
+    },
+    "code": {
+      "id": "OM0833_al-falij",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.45",
+      "lon": "59.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_al-jazir",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الجزير",
+      "en": "Al Jazir",
+      "slug": "al-jazir"
+    },
+    "code": {
+      "id": "OM0833_al-jazir",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.535",
+      "lon": "59.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_al-rasagh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الرصاغ",
+      "en": "Al Rasagh",
+      "slug": "al-rasagh"
+    },
+    "code": {
+      "id": "OM0833_al-rasagh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.588",
+      "lon": "59.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_al-rashah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الرشه",
+      "en": "Al Rashah",
+      "slug": "al-rashah"
+    },
+    "code": {
+      "id": "OM0833_al-rashah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.564",
+      "lon": "59.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_al-shariah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الشرية",
+      "en": "Al Shariah",
+      "slug": "al-shariah"
+    },
+    "code": {
+      "id": "OM0833_al-shariah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.584",
+      "lon": "58.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_harahalakharba",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حارةالكهرباء",
+      "en": "Harahalakharba",
+      "slug": "harahalakharba"
+    },
+    "code": {
+      "id": "OM0833_harahalakharba",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.575",
+      "lon": "59.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_hawajar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حواجر",
+      "en": "Hawajar",
+      "slug": "hawajar"
+    },
+    "code": {
+      "id": "OM0833_hawajar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.591",
+      "lon": "59.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_qab",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قعب",
+      "en": "Qab",
+      "slug": "qab"
+    },
+    "code": {
+      "id": "OM0833_qab",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.641",
+      "lon": "59.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_qalahat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قلهات",
+      "en": "Qalahat",
+      "slug": "qalahat"
+    },
+    "code": {
+      "id": "OM0833_qalahat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.7",
+      "lon": "59.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_qaran-bu-abas",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قرن بو عباس",
+      "en": "Qaran Bu Abas",
+      "slug": "qaran-bu-abas"
+    },
+    "code": {
+      "id": "OM0833_qaran-bu-abas",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.555",
+      "lon": "59.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_ras-al-had",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "رأس الحد",
+      "en": "Ras Al Had",
+      "slug": "ras-al-had"
+    },
+    "code": {
+      "id": "OM0833_ras-al-had",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.518",
+      "lon": "59.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_rinih",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "رعينيه",
+      "en": "Rinih",
+      "slug": "rinih"
+    },
+    "code": {
+      "id": "OM0833_rinih",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.577",
+      "lon": "59.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_sayh-al-matar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح المطار",
+      "en": "Sayh Al Matar",
+      "slug": "sayh-al-matar"
+    },
+    "code": {
+      "id": "OM0833_sayh-al-matar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.535",
+      "lon": "59.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0833_tayauwi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "طيـوي",
+      "en": "Tayauwi",
+      "slug": "tayauwi"
+    },
+    "code": {
+      "id": "OM0833_tayauwi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0833",
+      "level": 2,
+      "name": {
+        "local": "صـور",
+        "en": "Sur",
+        "slug": "sur-om0833"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0833",
+        "level": 2,
+        "name": {
+          "local": "صـور",
+          "en": "Sur",
+          "slug": "sur-om0833"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.831",
+      "lon": "59.253"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

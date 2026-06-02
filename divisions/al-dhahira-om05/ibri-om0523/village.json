@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "OM0523_al-ainin",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العينين",
+      "en": "Al Ainin",
+      "slug": "al-ainin"
+    },
+    "code": {
+      "id": "OM0523_al-ainin",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.302",
+      "lon": "56.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-arad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العارض",
+      "en": "Al Arad",
+      "slug": "al-arad"
+    },
+    "code": {
+      "id": "OM0523_al-arad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.44",
+      "lon": "56.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-araqi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العراقي",
+      "en": "Al Araqi",
+      "slug": "al-araqi"
+    },
+    "code": {
+      "id": "OM0523_al-araqi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.28",
+      "lon": "56.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-dariz",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الدريز",
+      "en": "Al Dariz",
+      "slug": "al-dariz"
+    },
+    "code": {
+      "id": "OM0523_al-dariz",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.324",
+      "lon": "56.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-hail",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحيل",
+      "en": "Al Hail",
+      "slug": "al-hail"
+    },
+    "code": {
+      "id": "OM0523_al-hail",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.207",
+      "lon": "54.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-hajar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الهجر",
+      "en": "Al Hajar",
+      "slug": "al-hajar"
+    },
+    "code": {
+      "id": "OM0523_al-hajar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.278",
+      "lon": "56.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-hayal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الهيال",
+      "en": "Al Hayal",
+      "slug": "al-hayal"
+    },
+    "code": {
+      "id": "OM0523_al-hayal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.437",
+      "lon": "56.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-mamur",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المعمور",
+      "en": "Al Mamur",
+      "slug": "al-mamur"
+    },
+    "code": {
+      "id": "OM0523_al-mamur",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.421",
+      "lon": "56.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-martaf",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المرتفع",
+      "en": "Al Martaf",
+      "slug": "al-martaf"
+    },
+    "code": {
+      "id": "OM0523_al-martaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.23",
+      "lon": "56.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-mazam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المازم",
+      "en": "Al Mazam",
+      "slug": "al-mazam"
+    },
+    "code": {
+      "id": "OM0523_al-mazam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.397",
+      "lon": "56.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-najid",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "النجيد",
+      "en": "Al Najid",
+      "slug": "al-najid"
+    },
+    "code": {
+      "id": "OM0523_al-najid",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.466",
+      "lon": "56.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-salif",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السليف",
+      "en": "Al Salif",
+      "slug": "al-salif"
+    },
+    "code": {
+      "id": "OM0523_al-salif",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.212",
+      "lon": "56.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_al-zahar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الظاهر",
+      "en": "Al Zahar",
+      "slug": "al-zahar"
+    },
+    "code": {
+      "id": "OM0523_al-zahar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.644",
+      "lon": "56.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_amala",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "عملا",
+      "en": "Amala",
+      "slug": "amala"
+    },
+    "code": {
+      "id": "OM0523_amala",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.128",
+      "lon": "56.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_balad-al-shahum",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بلاد الشهوم",
+      "en": "Balad Al Shahum",
+      "slug": "balad-al-shahum"
+    },
+    "code": {
+      "id": "OM0523_balad-al-shahum",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.396",
+      "lon": "56.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_bat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "بـات",
+      "en": "Bat",
+      "slug": "bat"
+    },
+    "code": {
+      "id": "OM0523_bat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.255",
+      "lon": "56.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_hayy-al-aqabah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي العقبة",
+      "en": "Hayy Al Aqabah",
+      "slug": "hayy-al-aqabah"
+    },
+    "code": {
+      "id": "OM0523_hayy-al-aqabah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.39",
+      "lon": "57.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_hayy-al-nahdah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي النهضة",
+      "en": "Hayy Al Nahdah",
+      "slug": "hayy-al-nahdah"
+    },
+    "code": {
+      "id": "OM0523_hayy-al-nahdah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.207",
+      "lon": "56.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_kahanat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "كهنـات",
+      "en": "Kahanat",
+      "slug": "kahanat"
+    },
+    "code": {
+      "id": "OM0523_kahanat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.556",
+      "lon": "56.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_kawas",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "كاواس",
+      "en": "Kawas",
+      "slug": "kawas"
+    },
+    "code": {
+      "id": "OM0523_kawas",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.243",
+      "lon": "56.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_majazi---al-balad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مجزي - البلاد",
+      "en": "Majazi - Al Balad",
+      "slug": "majazi---al-balad"
+    },
+    "code": {
+      "id": "OM0523_majazi---al-balad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.628",
+      "lon": "56.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_maqnayat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مقنيات",
+      "en": "Maqnayat",
+      "slug": "maqnayat"
+    },
+    "code": {
+      "id": "OM0523_maqnayat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.384",
+      "lon": "56.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_maskan",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مسكن",
+      "en": "Maskan",
+      "slug": "maskan"
+    },
+    "code": {
+      "id": "OM0523_maskan",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.497",
+      "lon": "56.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_tanam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "تنعم",
+      "en": "Tanam",
+      "slug": "tanam"
+    },
+    "code": {
+      "id": "OM0523_tanam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.148",
+      "lon": "56.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_wadi-al-ain",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي العين",
+      "en": "Wadi Al Ain",
+      "slug": "wadi-al-ain"
+    },
+    "code": {
+      "id": "OM0523_wadi-al-ain",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.223",
+      "lon": "56.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523_zaharalafawaras",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ظاهرالفوارس",
+      "en": "Zaharalafawaras",
+      "slug": "zaharalafawaras"
+    },
+    "code": {
+      "id": "OM0523_zaharalafawaras",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0523",
+      "level": 2,
+      "name": {
+        "local": "عبـري",
+        "en": "Ibri",
+        "slug": "ibri-om0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      },
+      {
+        "id": "OM0523",
+        "level": 2,
+        "name": {
+          "local": "عبـري",
+          "en": "Ibri",
+          "slug": "ibri-om0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.65",
+      "lon": "56.645"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

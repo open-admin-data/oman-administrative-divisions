@@ -1,0 +1,272 @@
+[
+  {
+    "id": "OM0316_al-awabi-west",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العوابي الغربية",
+      "en": "Al Awabi West",
+      "slug": "al-awabi-west"
+    },
+    "code": {
+      "id": "OM0316_al-awabi-west",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0316",
+      "level": 2,
+      "name": {
+        "local": "العـوابي",
+        "en": "Al Awabi",
+        "slug": "al-awabi-om0316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0316",
+        "level": 2,
+        "name": {
+          "local": "العـوابي",
+          "en": "Al Awabi",
+          "slug": "al-awabi-om0316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.356",
+      "lon": "57.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0316_al-hajar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الهجار",
+      "en": "Al Hajar",
+      "slug": "al-hajar"
+    },
+    "code": {
+      "id": "OM0316_al-hajar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0316",
+      "level": 2,
+      "name": {
+        "local": "العـوابي",
+        "en": "Al Awabi",
+        "slug": "al-awabi-om0316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0316",
+        "level": 2,
+        "name": {
+          "local": "العـوابي",
+          "en": "Al Awabi",
+          "slug": "al-awabi-om0316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.19",
+      "lon": "57.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0316_al-rami",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الرامي",
+      "en": "Al Rami",
+      "slug": "al-rami"
+    },
+    "code": {
+      "id": "OM0316_al-rami",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0316",
+      "level": 2,
+      "name": {
+        "local": "العـوابي",
+        "en": "Al Awabi",
+        "slug": "al-awabi-om0316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0316",
+        "level": 2,
+        "name": {
+          "local": "العـوابي",
+          "en": "Al Awabi",
+          "slug": "al-awabi-om0316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.302",
+      "lon": "57.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0316_satal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سـتال",
+      "en": "Satal",
+      "slug": "satal"
+    },
+    "code": {
+      "id": "OM0316_satal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0316",
+      "level": 2,
+      "name": {
+        "local": "العـوابي",
+        "en": "Al Awabi",
+        "slug": "al-awabi-om0316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0316",
+        "level": 2,
+        "name": {
+          "local": "العـوابي",
+          "en": "Al Awabi",
+          "slug": "al-awabi-om0316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.21",
+      "lon": "57.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0316_thaqab",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ثقب",
+      "en": "Thaqab",
+      "slug": "thaqab"
+    },
+    "code": {
+      "id": "OM0316_thaqab",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0316",
+      "level": 2,
+      "name": {
+        "local": "العـوابي",
+        "en": "Al Awabi",
+        "slug": "al-awabi-om0316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM03",
+        "level": 1,
+        "name": {
+          "local": "جنوب الباطنة",
+          "en": "Al Batinah South",
+          "slug": "al-batinah-south-om03"
+        }
+      },
+      {
+        "id": "OM0316",
+        "level": 2,
+        "name": {
+          "local": "العـوابي",
+          "en": "Al Awabi",
+          "slug": "al-awabi-om0316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.19",
+      "lon": "57.565"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

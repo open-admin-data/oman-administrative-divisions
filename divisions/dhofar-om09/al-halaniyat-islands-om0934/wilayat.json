@@ -1,0 +1,47 @@
+{
+  "id": "OM0934",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Al Halaniyat Islands",
+    "en": "Al Halaniyat Islands",
+    "slug": "al-halaniyat-islands-om0934"
+  },
+  "code": {
+    "id": "OM0934",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM09",
+    "level": 1,
+    "name": {
+      "local": "ظفار",
+      "en": "Dhofar",
+      "slug": "dhofar-om09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.517",
+    "lon": "56.015"
+  },
+  "metadata": {},
+  "source": {}
+}

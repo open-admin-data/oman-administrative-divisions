@@ -1,0 +1,47 @@
+{
+  "id": "OM0939",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "طاقة",
+    "en": "Taqah",
+    "slug": "taqah-om0939"
+  },
+  "code": {
+    "id": "OM0939",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM09",
+    "level": 1,
+    "name": {
+      "local": "ظفار",
+      "en": "Dhofar",
+      "slug": "dhofar-om09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.215",
+    "lon": "54.375"
+  },
+  "metadata": {},
+  "source": {}
+}

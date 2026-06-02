@@ -1,0 +1,47 @@
+{
+  "id": "OM0101",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "أدم",
+    "en": "Adam",
+    "slug": "adam-om0101"
+  },
+  "code": {
+    "id": "OM0101",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM01",
+    "level": 1,
+    "name": {
+      "local": "الداخلية",
+      "en": "Ad Dakhliyah",
+      "slug": "ad-dakhliyah-om01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM01",
+      "level": 1,
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "21.706",
+    "lon": "57.536"
+  },
+  "metadata": {},
+  "source": {}
+}

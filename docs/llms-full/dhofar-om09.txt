@@ -1,0 +1,44 @@
+# Dhofar — Oman Administrative Divisions
+
+> 7 wilayats, 0 villages
+> Code: OM09
+> Coordinates: 18.86, 54.557
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### Al Halaniyat Islands
+
+Code: OM0934, Coordinates: 17.517, 56.015
+Villages: 0
+
+### Marbat
+
+Code: OM0935, Coordinates: 17.37, 54.728
+Villages: 0
+
+### مقشن (Muqshin)
+
+Code: OM0936, Coordinates: 19.458, 54.87
+Villages: 0
+
+### صــلالـة (Salalah)
+
+Code: OM0937, Coordinates: 17.047, 53.467
+Villages: 0
+
+### Sudh
+
+Code: OM0938, Coordinates: 17.726, 55.027
+Villages: 0
+
+### طاقة (Taqah)
+
+Code: OM0939, Coordinates: 17.215, 54.375
+Villages: 0
+
+### ثمريت (Thumrait)
+
+Code: OM0940, Coordinates: 18.061, 53.623
+Villages: 0
+

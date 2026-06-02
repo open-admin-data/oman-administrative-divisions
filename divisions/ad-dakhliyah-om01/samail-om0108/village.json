@@ -1,0 +1,758 @@
+[
+  {
+    "id": "OM0108_al-ghubrah-safalah-samail",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الغبرة (سفالة سمائل)",
+      "en": "Al Ghubrah (Safalah Samail)",
+      "slug": "al-ghubrah-safalah-samail"
+    },
+    "code": {
+      "id": "OM0108_al-ghubrah-safalah-samail",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.308",
+      "lon": "58.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_al-jilah---al-tawyakhat",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الجيلة - الطويخات",
+      "en": "Al Jilah - Al Tawyakhat",
+      "slug": "al-jilah---al-tawyakhat"
+    },
+    "code": {
+      "id": "OM0108_al-jilah---al-tawyakhat",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.35",
+      "lon": "58.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_al-jilah--al-makhtatat-new",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الجيلة -المخططات الجديدة",
+      "en": "Al Jilah -Al Makhtatat New",
+      "slug": "al-jilah--al-makhtatat-new"
+    },
+    "code": {
+      "id": "OM0108_al-jilah--al-makhtatat-new",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.358",
+      "lon": "57.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_al-khubar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الخوبار",
+      "en": "Al Khubar",
+      "slug": "al-khubar"
+    },
+    "code": {
+      "id": "OM0108_al-khubar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.307",
+      "lon": "58.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_al-madarah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المدرة",
+      "en": "Al Madarah",
+      "slug": "al-madarah"
+    },
+    "code": {
+      "id": "OM0108_al-madarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.305",
+      "lon": "57.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_al-sawyarij",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصويريج",
+      "en": "Al Sawyarij",
+      "slug": "al-sawyarij"
+    },
+    "code": {
+      "id": "OM0108_al-sawyarij",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.283",
+      "lon": "57.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_hasas",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "هصاص",
+      "en": "Hasas",
+      "slug": "hasas"
+    },
+    "code": {
+      "id": "OM0108_hasas",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.314",
+      "lon": "58.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_qaran-al-jariah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قرن الجارية",
+      "en": "Qaran Al Jariah",
+      "slug": "qaran-al-jariah"
+    },
+    "code": {
+      "id": "OM0108_qaran-al-jariah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.302",
+      "lon": "57.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_sarur",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سـرور",
+      "en": "Sarur",
+      "slug": "sarur"
+    },
+    "code": {
+      "id": "OM0108_sarur",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.352",
+      "lon": "58.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_sija",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيجاء",
+      "en": "Sija",
+      "slug": "sija"
+    },
+    "code": {
+      "id": "OM0108_sija",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.214",
+      "lon": "57.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_sumarah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "صومرة",
+      "en": "Sumarah",
+      "slug": "sumarah"
+    },
+    "code": {
+      "id": "OM0108_sumarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.082",
+      "lon": "58.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_wadi-al-aq---al-dasar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي العق - الدسر",
+      "en": "Wadi Al Aq - Al Dasar",
+      "slug": "wadi-al-aq---al-dasar"
+    },
+    "code": {
+      "id": "OM0108_wadi-al-aq---al-dasar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.257",
+      "lon": "58.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_wadi-bani-rawahah---wasad",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي بني رواحة - وصـاد",
+      "en": "Wadi Bani Rawahah - Wasad",
+      "slug": "wadi-bani-rawahah---wasad"
+    },
+    "code": {
+      "id": "OM0108_wadi-bani-rawahah---wasad",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.191",
+      "lon": "57.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0108_wadi-mahram---mahram",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي محرم - محرم",
+      "en": "Wadi Mahram - Mahram",
+      "slug": "wadi-mahram---mahram"
+    },
+    "code": {
+      "id": "OM0108_wadi-mahram---mahram",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0108",
+      "level": 2,
+      "name": {
+        "local": "سـمائل",
+        "en": "Samail",
+        "slug": "samail-om0108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0108",
+        "level": 2,
+        "name": {
+          "local": "سـمائل",
+          "en": "Samail",
+          "slug": "samail-om0108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.023",
+      "lon": "57.984"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

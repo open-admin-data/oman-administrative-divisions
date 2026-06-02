@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "OM0212_abu-al-zarus",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "أبو الظروس",
+      "en": "Abu Al Zarus",
+      "slug": "abu-al-zarus"
+    },
+    "code": {
+      "id": "OM0212_abu-al-zarus",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.196",
+      "lon": "56.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-aqir",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العقير",
+      "en": "Al Aqir",
+      "slug": "al-aqir"
+    },
+    "code": {
+      "id": "OM0212_al-aqir",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.783",
+      "lon": "56.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-falij",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الفليج",
+      "en": "Al Falij",
+      "slug": "al-falij"
+    },
+    "code": {
+      "id": "OM0212_al-falij",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.055",
+      "lon": "56.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-hawyal-new",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحويل الجديدة",
+      "en": "Al Hawyal New",
+      "slug": "al-hawyal-new"
+    },
+    "code": {
+      "id": "OM0212_al-hawyal-new",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.141",
+      "lon": "56.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-hawyal-old",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحويل القديمة",
+      "en": "Al Hawyal Old",
+      "slug": "al-hawyal-old"
+    },
+    "code": {
+      "id": "OM0212_al-hawyal-old",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.148",
+      "lon": "56.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-khashadah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الخشدة",
+      "en": "Al Khashadah",
+      "slug": "al-khashadah"
+    },
+    "code": {
+      "id": "OM0212_al-khashadah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.202",
+      "lon": "56.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-lihaban",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الليهبان",
+      "en": "Al Lihaban",
+      "slug": "al-lihaban"
+    },
+    "code": {
+      "id": "OM0212_al-lihaban",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.093",
+      "lon": "56.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-maraf",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المرفع",
+      "en": "Al Maraf",
+      "slug": "al-maraf"
+    },
+    "code": {
+      "id": "OM0212_al-maraf",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.182",
+      "lon": "56.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-radah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الردة",
+      "en": "Al Radah",
+      "slug": "al-radah"
+    },
+    "code": {
+      "id": "OM0212_al-radah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.086",
+      "lon": "56.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_al-sahami",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصحمي",
+      "en": "Al Sahami",
+      "slug": "al-sahami"
+    },
+    "code": {
+      "id": "OM0212_al-sahami",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.131",
+      "lon": "56.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_am-al-jarif",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ام الجعاريف",
+      "en": "Am Al Jarif",
+      "slug": "am-al-jarif"
+    },
+    "code": {
+      "id": "OM0212_am-al-jarif",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.105",
+      "lon": "56.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_daqal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "دقال",
+      "en": "Daqal",
+      "slug": "daqal"
+    },
+    "code": {
+      "id": "OM0212_daqal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.869",
+      "lon": "56.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_dil-al-abadalasalam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ديل آل عبدالسلام",
+      "en": "Dil Al Abadalasalam",
+      "slug": "dil-al-abadalasalam"
+    },
+    "code": {
+      "id": "OM0212_dil-al-abadalasalam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.073",
+      "lon": "56.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_hafit",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حفيت",
+      "en": "Hafit",
+      "slug": "hafit"
+    },
+    "code": {
+      "id": "OM0212_hafit",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.038",
+      "lon": "56.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_halahalabraj",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حلةالبرج",
+      "en": "Halahalabraj",
+      "slug": "halahalabraj"
+    },
+    "code": {
+      "id": "OM0212_halahalabraj",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.044",
+      "lon": "57.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_khur-al-hamam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خور الحمام",
+      "en": "Khur Al Hamam",
+      "slug": "khur-al-hamam"
+    },
+    "code": {
+      "id": "OM0212_khur-al-hamam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.151",
+      "lon": "56.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_khur-al-malah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خور الملح",
+      "en": "Khur Al Malah",
+      "slug": "khur-al-malah"
+    },
+    "code": {
+      "id": "OM0212_khur-al-malah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.038",
+      "lon": "57.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_majaz-al-saghari",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مجز الصغرى",
+      "en": "Majaz Al Saghari",
+      "slug": "majaz-al-saghari"
+    },
+    "code": {
+      "id": "OM0212_majaz-al-saghari",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.229",
+      "lon": "56.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_makhilif",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مخيليف",
+      "en": "Makhilif",
+      "slug": "makhilif"
+    },
+    "code": {
+      "id": "OM0212_makhilif",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.112",
+      "lon": "56.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_maqasah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "مقاعسة",
+      "en": "Maqasah",
+      "slug": "maqasah"
+    },
+    "code": {
+      "id": "OM0212_maqasah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.057",
+      "lon": "56.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0212_shidah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "شيده",
+      "en": "Shidah",
+      "slug": "shidah"
+    },
+    "code": {
+      "id": "OM0212_shidah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0212",
+      "level": 2,
+      "name": {
+        "local": "صــحم",
+        "en": "Saham",
+        "slug": "saham-om0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0212",
+        "level": 2,
+        "name": {
+          "local": "صــحم",
+          "en": "Saham",
+          "slug": "saham-om0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.002",
+      "lon": "56.654"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

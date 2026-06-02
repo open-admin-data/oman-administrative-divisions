@@ -1,0 +1,47 @@
+{
+  "id": "OM0212",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "صــحم",
+    "en": "Saham",
+    "slug": "saham-om0212"
+  },
+  "code": {
+    "id": "OM0212",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM02",
+    "level": 1,
+    "name": {
+      "local": "شمال الباطنة",
+      "en": "Al Batinah North",
+      "slug": "al-batinah-north-om02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.093",
+    "lon": "56.725"
+  },
+  "metadata": {},
+  "source": {}
+}

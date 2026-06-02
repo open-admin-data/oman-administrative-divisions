@@ -1,0 +1,397 @@
+# Ad Dakhliyah — Oman Administrative Divisions
+
+> 8 wilayats, 87 villages
+> Code: OM01
+> Coordinates: 22.388, 57.224
+> Last updated: 2026-06-02. License: CC-BY-4.0.
+
+## Wilayats
+
+### أدم (Adam)
+
+Code: OM0101, Coordinates: 21.706, 57.536
+Villages: 10
+
+#### العلاية (Al Alayah)
+
+Code: OM0101_al-alayah, Coordinates: 22.396, 57.518
+
+#### البشائر الشمالية(القري ش) (Al Bashar North(al Qari Sh))
+
+Code: OM0101_al-bashar-northal-qari-sh, Coordinates: 22.523, 57.585
+
+#### الغابة (Al Ghabah)
+
+Code: OM0101_al-ghabah, Coordinates: 21.383, 57.255
+
+#### الغيظرانة - المركز (Al Ghizaranah - Al Markaz)
+
+Code: OM0101_al-ghizaranah---al-markaz, Coordinates: 21.799, 57.907
+
+#### السليل (Al Salil)
+
+Code: OM0101_al-salil, Coordinates: 22.394, 57.529
+
+#### الصامتي (Al Samati)
+
+Code: OM0101_al-samati, Coordinates: 22.426, 57.431
+
+#### الزاهية (Al Zahiah)
+
+Code: OM0101_al-zahiah, Coordinates: 22.394, 57.529
+
+#### حي الساكبية (Hayy Al Sakabiah)
+
+Code: OM0101_hayy-al-sakabiah, Coordinates: 22.384, 57.546
+
+#### راس الجبل (Ras Al Jabal)
+
+Code: OM0101_ras-al-jabal, Coordinates: 22.413, 57.154
+
+#### وادي حلفين الرحاب (Wadi Halafin al Rahab)
+
+Code: OM0101_wadi-halafin-al-rahab, Coordinates: 22.284, 57.656
+
+### الحـمراء (Al Hamra)
+
+Code: OM0102, Coordinates: 22.912, 56.892
+Villages: 9
+
+#### القريه (Al Qarih)
+
+Code: OM0102_al-qarih, Coordinates: 23.087, 57.316
+
+#### الرويغ العالي (Al Rawyagh Al Ali)
+
+Code: OM0102_al-rawyagh-al-ali, Coordinates: 23.151, 57.19
+
+#### السليل (Al Salil)
+
+Code: OM0102_al-salil, Coordinates: 23.123, 57.29
+
+#### جبل شمس (Jabal Shamas)
+
+Code: OM0102_jabal-shamas, Coordinates: 23.243, 57.148
+
+#### مخطط وادي غول الشرقي (Makhtat Wadi Ghul East)
+
+Code: OM0102_makhtat-wadi-ghul-east, Coordinates: 23.095, 57.286
+
+#### مخطط وادي غول الغربي (Makhtat Wadi Ghul West)
+
+Code: OM0102_makhtat-wadi-ghul-west, Coordinates: 23.104, 57.274
+
+#### مسفاة العبريين - السيبان (Masafah Al Abaryayn - Al Siban)
+
+Code: OM0102_masafah-al-abaryayn---al-siban, Coordinates: 23.136, 57.303
+
+#### طوي سليم (Tauwi Salim)
+
+Code: OM0102_tauwi-salim, Coordinates: 23.119, 57.294
+
+#### وادي غول (Wadi Ghul)
+
+Code: OM0102_wadi-ghul, Coordinates: 23.091, 57.294
+
+### بـهـلاء (Bahla)
+
+Code: OM0103, Coordinates: 22.644, 56.997
+Villages: 18
+
+#### الفجرية (Al Fajariah)
+
+Code: OM0103_al-fajariah, Coordinates: 22.967, 57.295
+
+#### الغافات (المركز) (Al Ghafat (Al Markaz))
+
+Code: OM0103_al-ghafat-al-markaz, Coordinates: 22.974, 57.16
+
+#### الحبي (Al Habi)
+
+Code: OM0103_al-habi, Coordinates: 22.637, 57.344
+
+#### المعمور (Al Mamur)
+
+Code: OM0103_al-mamur, Coordinates: 22.996, 57.312
+
+#### المعمورة (Al Mamurah)
+
+Code: OM0103_al-mamurah, Coordinates: 22.987, 57.322
+
+#### الوادي الأعلى (Al Wadi Al Ali)
+
+Code: OM0103_al-wadi-al-ali, Coordinates: 22.945, 57.26
+
+#### عقبة الثيران (Aqabah Al Thiran)
+
+Code: OM0103_aqabah-al-thiran, Coordinates: 22.962, 57.286
+
+#### عويفيه (Awayafih)
+
+Code: OM0103_awayafih, Coordinates: 22.251, 56.981
+
+#### بلاد سيت - الطويان (Balad Sit - Al Tawayan)
+
+Code: OM0103_balad-sit---al-tawayan, Coordinates: 23.072, 57.272
+
+#### بلاد سيت - حي السلام (Balad Sit - Hayy Al Salam)
+
+Code: OM0103_balad-sit---hayy-al-salam, Coordinates: 23.065, 57.276
+
+#### بسياء (Basaya)
+
+Code: OM0103_basaya, Coordinates: 22.717, 57.241
+
+#### حي السعد (Hayy Al Sad)
+
+Code: OM0103_hayy-al-sad, Coordinates: 23.025, 57.343
+
+#### جماح (Jamah)
+
+Code: OM0103_jamah, Coordinates: 22.947, 57.272
+
+#### مويهي المر (Mawyahi Al Mar)
+
+Code: OM0103_mawyahi-al-mar, Coordinates: 22.95, 57.258
+
+#### قصيبة (Qasibah)
+
+Code: OM0103_qasibah, Coordinates: 22.834, 58.167
+
+#### سنت (المركز) (Sanat (Al Markaz))
+
+Code: OM0103_sanat-al-markaz, Coordinates: 22.992, 57.323
+
+#### سيح المعاشي (Sayh Al Mashi)
+
+Code: OM0103_sayh-al-mashi, Coordinates: 23.048, 56.921
+
+#### وادي قريات (Wadi Qurayyat)
+
+Code: OM0103_wadi-qurayyat, Coordinates: 22.832, 57.193
+
+### Bid Bid
+
+Code: OM0104, Coordinates: 23.136, 58.435
+Villages: 0
+
+### ازكـي (Izki)
+
+Code: OM0105, Coordinates: 23.064, 57.829
+Villages: 11
+
+#### الغليل (Al Ghalil)
+
+Code: OM0105_al-ghalil, Coordinates: 22.936, 57.753
+
+#### القريتين - حدرا (Al Qaritin - Hadara)
+
+Code: OM0105_al-qaritin---hadara, Coordinates: 22.9, 57.937
+
+#### الطوق (Al Tuq)
+
+Code: OM0105_al-tuq, Coordinates: 22.909, 57.736
+
+#### امطي - العين (Amati - Al Ain)
+
+Code: OM0105_amati---al-ain, Coordinates: 22.992, 57.779
+
+#### حارةالرحى (Harahalarahi)
+
+Code: OM0105_harahalarahi, Coordinates: 22.948, 57.763
+
+#### مرتفعات ازكي (Heights Azaki)
+
+Code: OM0105_heights-azaki, Coordinates: 22.918, 57.75
+
+#### مغيوث (Maghyawth)
+
+Code: OM0105_maghyawth, Coordinates: 22.93, 57.782
+
+#### قلعة العوامر (Qalah Al Awamar)
+
+Code: OM0105_qalah-al-awamar, Coordinates: 22.824, 57.757
+
+#### شافع/مساكن المدرعات (shaf/masakan Al Madarat)
+
+Code: OM0105_shafmasakan-al-madarat, Coordinates: 22.755, 57.732
+
+#### سيما - العلاية (Sima - Al Alayah)
+
+Code: OM0105_sima---al-alayah, Coordinates: 22.967, 57.908
+
+#### سيما - السفالة (Sima - Al Safalah)
+
+Code: OM0105_sima---al-safalah, Coordinates: 22.949, 57.905
+
+### مـنح (Manah)
+
+Code: OM0106, Coordinates: 22.736, 57.642
+Villages: 4
+
+#### البلاد (Al Balad)
+
+Code: OM0106_al-balad, Coordinates: 22.79, 57.61
+
+#### عــز (Az)
+
+Code: OM0106_az, Coordinates: 22.994, 58.471
+
+#### حي الجامع (Hayy Al Jam)
+
+Code: OM0106_hayy-al-jam, Coordinates: 22.794, 57.62
+
+#### معمد (Ma&#39;mad)
+
+Code: OM0106_mamad, Coordinates: 22.801, 57.572
+
+### نـزوى (Nizwa)
+
+Code: OM0107, Coordinates: 23.029, 57.532
+Villages: 21
+
+#### العين (عين شجب) (Al Ain (Ain Shajab))
+
+Code: OM0107_al-ain-ain-shajab, Coordinates: 22.919, 57.519
+
+#### المدة - المويدين (Al Madah - Al Mawyadin)
+
+Code: OM0107_al-madah---al-mawyadin, Coordinates: 22.95, 57.526
+
+#### الصقرية (Al Saqariah)
+
+Code: OM0107_al-saqariah, Coordinates: 22.94, 57.524
+
+#### بركة الموز - المنطقة الجديدة (Barakah Al Muz - Al Mantaqah New)
+
+Code: OM0107_barakah-al-muz---al-mantaqah-new, Coordinates: 22.917, 57.672
+
+#### بركة الموز- الحيل (Barakah Al Muz- Al Hil)
+
+Code: OM0107_barakah-al-muz--al-hil, Coordinates: 22.926, 57.687
+
+#### فـرق (البلاد) (Faraq (Al Balad))
+
+Code: OM0107_faraq-al-balad, Coordinates: 22.932, 57.529
+
+#### غاف الشيخ (Ghaf Al Shikh)
+
+Code: OM0107_ghaf-al-shikh, Coordinates: 22.908, 57.524
+
+#### غبرة نزوى (Ghubrah Nizwa)
+
+Code: OM0107_ghubrah-nizwa, Coordinates: 22.974, 57.552
+
+#### حي العين - الشعبية (Hayy Al Ain - Al Shabiah)
+
+Code: OM0107_hayy-al-ain---al-shabiah, Coordinates: 22.934, 57.518
+
+#### حي النماء (Hayy Al Nama)
+
+Code: OM0107_hayy-al-nama, Coordinates: 22.875, 57.543
+
+#### حي التراث الشمالي (Hayy Al Tarath North)
+
+Code: OM0107_hayy-al-tarath-north, Coordinates: 22.906, 57.566
+
+#### كـمه (Kamah)
+
+Code: OM0107_kamah, Coordinates: 23.013, 57.533
+
+#### خضراء الصراني القديمة (Khadara Al Sarani Old)
+
+Code: OM0107_khadara-al-sarani-old, Coordinates: 22.963, 57.535
+
+#### مرفع دارس (Maraf Daras)
+
+Code: OM0107_maraf-daras, Coordinates: 22.966, 57.547
+
+#### ردة البوسعيد (Radah Al Busid)
+
+Code: OM0107_radah-al-busid, Coordinates: 22.858, 57.514
+
+#### سعال - الشمامير (Sal - Al Shamamir)
+
+Code: OM0107_sal---al-shamamir, Coordinates: 22.938, 57.538
+
+#### سعال-المنجب (Sal-Al Manjab)
+
+Code: OM0107_sal-al-manjab, Coordinates: 22.928, 57.543
+
+#### تنوف - طوية سيف (Tanuf - Tawayah Sif)
+
+Code: OM0107_tanuf---tawayah-sif, Coordinates: 22.917, 57.536
+
+#### تنوف -الجديدة (Tanuf -New)
+
+Code: OM0107_tanuf--new, Coordinates: 22.917, 57.536
+
+#### طيمساء البلاد (Timasa Al Balad)
+
+Code: OM0107_timasa-al-balad, Coordinates: 22.851, 57.474
+
+#### وادي سميط (Wadi Samit)
+
+Code: OM0107_wadi-samit, Coordinates: 22.994, 57.552
+
+### سـمائل (Samail)
+
+Code: OM0108, Coordinates: 23.111, 58.146
+Villages: 14
+
+#### الغبرة (سفالة سمائل) (Al Ghubrah (Safalah Samail))
+
+Code: OM0108_al-ghubrah-safalah-samail, Coordinates: 23.308, 58.021
+
+#### الجيلة - الطويخات (Al Jilah - Al Tawyakhat)
+
+Code: OM0108_al-jilah---al-tawyakhat, Coordinates: 23.35, 58.008
+
+#### الجيلة -المخططات الجديدة (Al Jilah -Al Makhtatat New)
+
+Code: OM0108_al-jilah--al-makhtatat-new, Coordinates: 23.358, 57.993
+
+#### الخوبار (Al Khubar)
+
+Code: OM0108_al-khubar, Coordinates: 23.307, 58.041
+
+#### المدرة (Al Madarah)
+
+Code: OM0108_al-madarah, Coordinates: 23.305, 57.953
+
+#### الصويريج (Al Sawyarij)
+
+Code: OM0108_al-sawyarij, Coordinates: 23.283, 57.942
+
+#### هصاص (Hasas)
+
+Code: OM0108_hasas, Coordinates: 23.314, 58.058
+
+#### قرن الجارية (Qaran Al Jariah)
+
+Code: OM0108_qaran-al-jariah, Coordinates: 23.302, 57.943
+
+#### سـرور (Sarur)
+
+Code: OM0108_sarur, Coordinates: 23.352, 58.105
+
+#### سيجاء (Sija)
+
+Code: OM0108_sija, Coordinates: 23.214, 57.882
+
+#### صومرة (Sumarah)
+
+Code: OM0108_sumarah, Coordinates: 23.082, 58.129
+
+#### وادي العق - الدسر (Wadi Al Aq - Al Dasar)
+
+Code: OM0108_wadi-al-aq---al-dasar, Coordinates: 23.257, 58.104
+
+#### وادي بني رواحة - وصـاد (Wadi Bani Rawahah - Wasad)
+
+Code: OM0108_wadi-bani-rawahah---wasad, Coordinates: 23.191, 57.874
+
+#### وادي محرم - محرم (Wadi Mahram - Mahram)
+
+Code: OM0108_wadi-mahram---mahram, Coordinates: 23.023, 57.984
+

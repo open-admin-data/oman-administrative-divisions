@@ -1,0 +1,47 @@
+{
+  "id": "OM0935",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Marbat",
+    "en": "Marbat",
+    "slug": "marbat-om0935"
+  },
+  "code": {
+    "id": "OM0935",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM09",
+    "level": 1,
+    "name": {
+      "local": "ظفار",
+      "en": "Dhofar",
+      "slug": "dhofar-om09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM09",
+      "level": 1,
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.37",
+    "lon": "54.728"
+  },
+  "metadata": {},
+  "source": {}
+}

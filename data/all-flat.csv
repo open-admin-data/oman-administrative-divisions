@@ -1,0 +1,62 @@
+# Data from Open Admin Data (https://openadmindata.org/om/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/oman-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.governorate,children_count.wilayat,children_count.village,zip_codes,geo.lat,geo.lon,source_url
+OM01,1,محافظة,Governorate,الداخلية,Ad Dakhliyah,ad-dakhliyah-om01,OM01,,,,,,8,87,,22.388,57.224,https://openadmindata.org/om/governorates/ad-dakhliyah-om01/
+OM0101,2,ولاية,Wilayat,أدم,Adam,adam-om0101,OM0101,,OM01,الداخلية,Ad Dakhliyah,,,10,,21.706,57.536,
+OM0102,2,ولاية,Wilayat,الحـمراء,Al Hamra,al-hamra-om0102,OM0102,,OM01,الداخلية,Ad Dakhliyah,,,9,,22.912,56.892,
+OM0103,2,ولاية,Wilayat,بـهـلاء,Bahla,bahla-om0103,OM0103,,OM01,الداخلية,Ad Dakhliyah,,,18,,22.644,56.997,
+OM0104,2,ولاية,Wilayat,Bid Bid,Bid Bid,bid-bid-om0104,OM0104,,OM01,الداخلية,Ad Dakhliyah,,,0,,23.136,58.435,
+OM0105,2,ولاية,Wilayat,ازكـي,Izki,izki-om0105,OM0105,,OM01,الداخلية,Ad Dakhliyah,,,11,,23.064,57.829,
+OM0106,2,ولاية,Wilayat,مـنح,Manah,manah-om0106,OM0106,,OM01,الداخلية,Ad Dakhliyah,,,4,,22.736,57.642,
+OM0107,2,ولاية,Wilayat,نـزوى,Nizwa,nizwa-om0107,OM0107,,OM01,الداخلية,Ad Dakhliyah,,,21,,23.029,57.532,
+OM0108,2,ولاية,Wilayat,سـمائل,Samail,samail-om0108,OM0108,,OM01,الداخلية,Ad Dakhliyah,,,14,,23.111,58.146,
+OM02,1,محافظة,Governorate,شمال الباطنة,Al Batinah North,al-batinah-north-om02,OM02,,,,,,6,104,,24.235,56.574,https://openadmindata.org/om/governorates/al-batinah-north-om02/
+OM0209,2,ولاية,Wilayat,Al Khabourah,Al Khabourah,al-khabourah-om0209,OM0209,,OM02,شمال الباطنة,Al Batinah North,,,15,,23.734,57.066,
+OM0210,2,ولاية,Wilayat,السـويق,As Suwaiq,as-suwaiq-om0210,OM0210,,OM02,شمال الباطنة,Al Batinah North,,,25,,23.704,57.481,
+OM0211,2,ولاية,Wilayat,لـوى,Liwa,liwa-om0211,OM0211,,OM02,شمال الباطنة,Al Batinah North,,,9,,24.361,56.361,
+OM0212,2,ولاية,Wilayat,صــحم,Saham,saham-om0212,OM0212,,OM02,شمال الباطنة,Al Batinah North,,,21,,24.093,56.725,
+OM0213,2,ولاية,Wilayat,شـناص,Shinas,shinas-om0213,OM0213,,OM02,شمال الباطنة,Al Batinah North,,,12,,24.755,56.311,
+OM0214,2,ولاية,Wilayat,صــحار,Sohar,sohar-om0214,OM0214,,OM02,شمال الباطنة,Al Batinah North,,,22,,24.288,56.535,
+OM03,1,محافظة,Governorate,جنوب الباطنة,Al Batinah South,al-batinah-south-om03,OM03,,,,,,5,30,,23.483,57.649,https://openadmindata.org/om/governorates/al-batinah-south-om03/
+OM0315,2,ولاية,Wilayat,A Rustaq,A Rustaq,a-rustaq-om0315,OM0315,,OM03,جنوب الباطنة,Al Batinah South,,,0,,23.365,57.472,
+OM0316,2,ولاية,Wilayat,العـوابي,Al Awabi,al-awabi-om0316,OM0316,,OM03,جنوب الباطنة,Al Batinah South,,,5,,23.438,57.749,
+OM0317,2,ولاية,Wilayat,Al Masnaah,Al Masnaah,al-masnaah-om0317,OM0317,,OM03,جنوب الباطنة,Al Batinah South,,,0,,23.678,57.721,
+OM0318,2,ولاية,Wilayat,بـركـاء,Barka,barka-om0318,OM0318,,OM03,جنوب الباطنة,Al Batinah South,,,17,,23.653,57.96,
+OM0319,2,ولاية,Wilayat,نـخـل,Nakhal,nakhal-om0319,OM0319,,OM03,جنوب الباطنة,Al Batinah South,,,8,,23.379,57.937,
+OM04,1,محافظة,Governorate,البريمي,Al Buraymi,al-buraymi-om04,OM04,,,,,,2,0,,24.292,56.045,https://openadmindata.org/om/governorates/al-buraymi-om04/
+OM0420,2,ولاية,Wilayat,البريمي,Al Buraimi,al-buraimi-om0420,OM0420,,OM04,البريمي,Al Buraymi,,,0,,23.973,55.81,
+OM0421,2,ولاية,Wilayat,Mahdha,Mahdha,mahdha-om0421,OM0421,,OM04,البريمي,Al Buraymi,,,0,,24.504,56.007,
+OM05,1,محافظة,Governorate,الظاهرة,Al Dhahira,al-dhahira-om05,OM05,,,,,,3,26,,23.005,55.988,https://openadmindata.org/om/governorates/al-dhahira-om05/
+OM0522,2,ولاية,Wilayat,ضـنـك,Dhank,dhank-om0522,OM0522,,OM05,الظاهرة,Al Dhahira,,,0,,23.451,55.851,
+OM0523,2,ولاية,Wilayat,عبـري,Ibri,ibri-om0523,OM0523,,OM05,الظاهرة,Al Dhahira,,,26,,22.674,55.951,
+OM0524,2,ولاية,Wilayat,ينقل,Yanqul,yanqul-om0524,OM0524,,OM05,الظاهرة,Al Dhahira,,,0,,23.674,56.551,
+OM06,1,محافظة,Governorate,الوسطى,Al Wusta,al-wusta-om06,OM06,,,,,,1,0,,20.476,56.904,https://openadmindata.org/om/governorates/al-wusta-om06/
+OM0625,2,ولاية,Wilayat,Al Wusta,Al Wusta,al-wusta-om0625,OM0625,,OM06,الوسطى,Al Wusta,,,0,,20.476,56.904,
+OM07,1,محافظة,Governorate,شمال الشرقية,Ash Sharqiyah North,ash-sharqiyah-north-om07,OM07,,,,,,5,46,,21.722,58.547,https://openadmindata.org/om/governorates/ash-sharqiyah-north-om07/
+OM0726,2,ولاية,Wilayat,المضيبي,Al Mudhaibi,al-mudhaibi-om0726,OM0726,,OM07,شمال الشرقية,Ash Sharqiyah North,,,32,,21.828,58.22,
+OM0727,2,ولاية,Wilayat,القابل,Al Qabil,al-qabil-om0727,OM0727,,OM07,شمال الشرقية,Ash Sharqiyah North,,,4,,22.178,59.236,
+OM0728,2,ولاية,Wilayat,Al Wafi,Al Wafi,al-wafi-om0728,OM0728,,OM07,شمال الشرقية,Ash Sharqiyah North,,,0,,22.159,59.368,
+OM0729,2,ولاية,Wilayat,Biddiya,Biddiya,biddiya-om0729,OM0729,,OM07,شمال الشرقية,Ash Sharqiyah North,,,0,,21.722,58.697,
+OM0730,2,ولاية,Wilayat,ابـراء,Ibra,ibra-om0730,OM0730,,OM07,شمال الشرقية,Ash Sharqiyah North,,,10,,22.519,58.495,
+OM08,1,محافظة,Governorate,جنوب الشرقية,Ash Sharqiyah South,ash-sharqiyah-south-om08,OM08,,,,,,3,51,,22.116,59.521,https://openadmindata.org/om/governorates/ash-sharqiyah-south-om08/
+OM0831,2,ولاية,Wilayat,Jalan Bani,Jalan Bani,jalan-bani-om0831,OM0831,,OM08,جنوب الشرقية,Ash Sharqiyah South,,,32,,21.855,59.311,
+OM0832,2,ولاية,Wilayat,مصـيره,Masirah,masirah-om0832,OM0832,,OM08,جنوب الشرقية,Ash Sharqiyah South,,,1,,20.429,58.796,
+OM0833,2,ولاية,Wilayat,صـور,Sur,sur-om0833,OM0833,,OM08,جنوب الشرقية,Ash Sharqiyah South,,,18,,22.586,59.41,
+OM09,1,محافظة,Governorate,ظفار,Dhofar,dhofar-om09,OM09,,,,,,7,0,,18.86,54.557,https://openadmindata.org/om/governorates/dhofar-om09/
+OM0934,2,ولاية,Wilayat,Al Halaniyat Islands,Al Halaniyat Islands,al-halaniyat-islands-om0934,OM0934,,OM09,ظفار,Dhofar,,,0,,17.517,56.015,
+OM0935,2,ولاية,Wilayat,Marbat,Marbat,marbat-om0935,OM0935,,OM09,ظفار,Dhofar,,,0,,17.37,54.728,
+OM0936,2,ولاية,Wilayat,مقشن,Muqshin,muqshin-om0936,OM0936,,OM09,ظفار,Dhofar,,,0,,19.458,54.87,
+OM0937,2,ولاية,Wilayat,صــلالـة,Salalah,salalah-om0937,OM0937,,OM09,ظفار,Dhofar,,,0,,17.047,53.467,
+OM0938,2,ولاية,Wilayat,Sudh,Sudh,sudh-om0938,OM0938,,OM09,ظفار,Dhofar,,,0,,17.726,55.027,
+OM0939,2,ولاية,Wilayat,طاقة,Taqah,taqah-om0939,OM0939,,OM09,ظفار,Dhofar,,,0,,17.215,54.375,
+OM0940,2,ولاية,Wilayat,ثمريت,Thumrait,thumrait-om0940,OM0940,,OM09,ظفار,Dhofar,,,0,,18.061,53.623,
+OM10,1,محافظة,Governorate,مسندم,Musandam,musandam-om10,OM10,,,,,,4,0,,25.997,56.298,https://openadmindata.org/om/governorates/musandam-om10/
+OM1041,2,ولاية,Wilayat,Al Khasab,Al Khasab,al-khasab-om1041,OM1041,,OM10,مسندم,Musandam,,,0,,26.088,56.306,
+OM1042,2,ولاية,Wilayat,Bukha,Bukha,bukha-om1042,OM1042,,OM10,مسندم,Musandam,,,0,,26.008,56.23,
+OM1043,2,ولاية,Wilayat,Diba,Diba,diba-om1043,OM1043,,OM10,مسندم,Musandam,,,0,,25.762,56.235,
+OM1044,2,ولاية,Wilayat,Madha,Madha,madha-om1044,OM1044,,OM10,مسندم,Musandam,,,0,,26.258,56.331,
+OM11,1,محافظة,Governorate,مسقط,Muscat,muscat-om11,OM11,,,,,,5,17,,23.25,58.76,https://openadmindata.org/om/governorates/muscat-om11/
+OM1145,2,ولاية,Wilayat,A Seeb,A Seeb,a-seeb-om1145,OM1145,,OM11,مسقط,Muscat,,,0,,23.582,58.236,
+OM1146,2,ولاية,Wilayat,Bausher,Bausher,bausher-om1146,OM1146,,OM11,مسقط,Muscat,,,0,,23.406,58.505,
+OM1147,2,ولاية,Wilayat,مسـقط,Muscat,muscat-om1147,OM1147,,OM11,مسقط,Muscat,,,7,,23.48,58.663,
+OM1148,2,ولاية,Wilayat,مطرح,Muttrah,muttrah-om1148,OM1148,,OM11,مسقط,Muscat,,,10,,23.568,58.502,
+OM1149,2,ولاية,Wilayat,Quriyat,Quriyat,quriyat-om1149,OM1149,,OM11,مسقط,Muscat,,,0,,23.129,58.786,

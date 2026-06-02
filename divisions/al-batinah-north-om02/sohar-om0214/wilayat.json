@@ -1,0 +1,47 @@
+{
+  "id": "OM0214",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "صــحار",
+    "en": "Sohar",
+    "slug": "sohar-om0214"
+  },
+  "code": {
+    "id": "OM0214",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM02",
+    "level": 1,
+    "name": {
+      "local": "شمال الباطنة",
+      "en": "Al Batinah North",
+      "slug": "al-batinah-north-om02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.288",
+    "lon": "56.535"
+  },
+  "metadata": {},
+  "source": {}
+}

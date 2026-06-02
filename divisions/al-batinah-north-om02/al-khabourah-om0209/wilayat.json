@@ -1,0 +1,47 @@
+{
+  "id": "OM0209",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Al Khabourah",
+    "en": "Al Khabourah",
+    "slug": "al-khabourah-om0209"
+  },
+  "code": {
+    "id": "OM0209",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM02",
+    "level": 1,
+    "name": {
+      "local": "شمال الباطنة",
+      "en": "Al Batinah North",
+      "slug": "al-batinah-north-om02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM02",
+      "level": 1,
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.734",
+    "lon": "57.066"
+  },
+  "metadata": {},
+  "source": {}
+}

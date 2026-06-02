@@ -1,0 +1,376 @@
+[
+  {
+    "id": "OM01",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "الداخلية",
+      "en": "Ad Dakhliyah",
+      "slug": "ad-dakhliyah-om01"
+    },
+    "code": {
+      "id": "OM01",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 8,
+      "village": 87
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.388",
+      "lon": "57.224"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/ad-dakhliyah-om01/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM02",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "شمال الباطنة",
+      "en": "Al Batinah North",
+      "slug": "al-batinah-north-om02"
+    },
+    "code": {
+      "id": "OM02",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 6,
+      "village": 104
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.235",
+      "lon": "56.574"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/al-batinah-north-om02/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM03",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "جنوب الباطنة",
+      "en": "Al Batinah South",
+      "slug": "al-batinah-south-om03"
+    },
+    "code": {
+      "id": "OM03",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 5,
+      "village": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.483",
+      "lon": "57.649"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/al-batinah-south-om03/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM04",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "البريمي",
+      "en": "Al Buraymi",
+      "slug": "al-buraymi-om04"
+    },
+    "code": {
+      "id": "OM04",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 2,
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.292",
+      "lon": "56.045"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/al-buraymi-om04/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM05",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "الظاهرة",
+      "en": "Al Dhahira",
+      "slug": "al-dhahira-om05"
+    },
+    "code": {
+      "id": "OM05",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 3,
+      "village": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.005",
+      "lon": "55.988"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/al-dhahira-om05/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM06",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "الوسطى",
+      "en": "Al Wusta",
+      "slug": "al-wusta-om06"
+    },
+    "code": {
+      "id": "OM06",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 1,
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "20.476",
+      "lon": "56.904"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/al-wusta-om06/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM07",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "شمال الشرقية",
+      "en": "Ash Sharqiyah North",
+      "slug": "ash-sharqiyah-north-om07"
+    },
+    "code": {
+      "id": "OM07",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 5,
+      "village": 46
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.722",
+      "lon": "58.547"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/ash-sharqiyah-north-om07/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM08",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "جنوب الشرقية",
+      "en": "Ash Sharqiyah South",
+      "slug": "ash-sharqiyah-south-om08"
+    },
+    "code": {
+      "id": "OM08",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 3,
+      "village": 51
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.116",
+      "lon": "59.521"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/ash-sharqiyah-south-om08/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM09",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "ظفار",
+      "en": "Dhofar",
+      "slug": "dhofar-om09"
+    },
+    "code": {
+      "id": "OM09",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 7,
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.86",
+      "lon": "54.557"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/dhofar-om09/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM10",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "مسندم",
+      "en": "Musandam",
+      "slug": "musandam-om10"
+    },
+    "code": {
+      "id": "OM10",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 4,
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.997",
+      "lon": "56.298"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/musandam-om10/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  },
+  {
+    "id": "OM11",
+    "level": 1,
+    "level_name": {
+      "local": "محافظة",
+      "en": "Governorate"
+    },
+    "name": {
+      "local": "مسقط",
+      "en": "Muscat",
+      "slug": "muscat-om11"
+    },
+    "code": {
+      "id": "OM11",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "wilayat": 5,
+      "village": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.25",
+      "lon": "58.76"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/om/governorates/muscat-om11/",
+      "api": "https://openadmindata.org/api/om/"
+    }
+  }
+]

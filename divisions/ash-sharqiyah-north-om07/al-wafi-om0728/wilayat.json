@@ -1,0 +1,47 @@
+{
+  "id": "OM0728",
+  "level": 2,
+  "level_name": {
+    "local": "ولاية",
+    "en": "Wilayat"
+  },
+  "name": {
+    "local": "Al Wafi",
+    "en": "Al Wafi",
+    "slug": "al-wafi-om0728"
+  },
+  "code": {
+    "id": "OM0728",
+    "iso": null
+  },
+  "parent": {
+    "id": "OM07",
+    "level": 1,
+    "name": {
+      "local": "شمال الشرقية",
+      "en": "Ash Sharqiyah North",
+      "slug": "ash-sharqiyah-north-om07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "OM07",
+      "level": 1,
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      }
+    }
+  ],
+  "children_count": {
+    "village": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "22.159",
+    "lon": "59.368"
+  },
+  "metadata": {},
+  "source": {}
+}

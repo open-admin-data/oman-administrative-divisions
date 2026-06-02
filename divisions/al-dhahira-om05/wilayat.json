@@ -1,0 +1,143 @@
+[
+  {
+    "id": "OM0522",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "ضـنـك",
+      "en": "Dhank",
+      "slug": "dhank-om0522"
+    },
+    "code": {
+      "id": "OM0522",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM05",
+      "level": 1,
+      "name": {
+        "local": "الظاهرة",
+        "en": "Al Dhahira",
+        "slug": "al-dhahira-om05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.451",
+      "lon": "55.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0523",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "عبـري",
+      "en": "Ibri",
+      "slug": "ibri-om0523"
+    },
+    "code": {
+      "id": "OM0523",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM05",
+      "level": 1,
+      "name": {
+        "local": "الظاهرة",
+        "en": "Al Dhahira",
+        "slug": "al-dhahira-om05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.674",
+      "lon": "55.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0524",
+    "level": 2,
+    "level_name": {
+      "local": "ولاية",
+      "en": "Wilayat"
+    },
+    "name": {
+      "local": "ينقل",
+      "en": "Yanqul",
+      "slug": "yanqul-om0524"
+    },
+    "code": {
+      "id": "OM0524",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM05",
+      "level": 1,
+      "name": {
+        "local": "الظاهرة",
+        "en": "Al Dhahira",
+        "slug": "al-dhahira-om05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM05",
+        "level": 1,
+        "name": {
+          "local": "الظاهرة",
+          "en": "Al Dhahira",
+          "slug": "al-dhahira-om05"
+        }
+      }
+    ],
+    "children_count": {
+      "village": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.674",
+      "lon": "56.551"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

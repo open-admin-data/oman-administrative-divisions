@@ -1,0 +1,650 @@
+[
+  {
+    "id": "OM0213_abu-baqarah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ابو بقرة",
+      "en": "Abu Baqarah",
+      "slug": "abu-baqarah"
+    },
+    "code": {
+      "id": "OM0213_abu-baqarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.867",
+      "lon": "56.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_al-amani",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العماني",
+      "en": "Al Amani",
+      "slug": "al-amani"
+    },
+    "code": {
+      "id": "OM0213_al-amani",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.746",
+      "lon": "56.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_al-aqar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الـعقر",
+      "en": "Al Aqar",
+      "slug": "al-aqar"
+    },
+    "code": {
+      "id": "OM0213_al-aqar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.8",
+      "lon": "56.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_al-dawanij",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الدوانيج",
+      "en": "Al Dawanij",
+      "slug": "al-dawanij"
+    },
+    "code": {
+      "id": "OM0213_al-dawanij",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.578",
+      "lon": "56.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_al-halah-south",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحله الجنوبيه",
+      "en": "Al Halah South",
+      "slug": "al-halah-south"
+    },
+    "code": {
+      "id": "OM0213_al-halah-south",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.731",
+      "lon": "56.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_al-nami",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "النعمى",
+      "en": "Al Nami",
+      "slug": "al-nami"
+    },
+    "code": {
+      "id": "OM0213_al-nami",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.611",
+      "lon": "56.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_al-sifih",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السيفيه",
+      "en": "Al Sifih",
+      "slug": "al-sifih"
+    },
+    "code": {
+      "id": "OM0213_al-sifih",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.774",
+      "lon": "56.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_asud",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "اســود",
+      "en": "Asud",
+      "slug": "asud"
+    },
+    "code": {
+      "id": "OM0213_asud",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.869",
+      "lon": "56.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_hamira",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حميراء",
+      "en": "Hamira",
+      "slug": "hamira"
+    },
+    "code": {
+      "id": "OM0213_hamira",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.672",
+      "lon": "56.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_khadarawayan",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خضراوين",
+      "en": "Khadarawayan",
+      "slug": "khadarawayan"
+    },
+    "code": {
+      "id": "OM0213_khadarawayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.858",
+      "lon": "56.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_sur-al-ibri",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سور العبري",
+      "en": "Sur Al Ibri",
+      "slug": "sur-al-ibri"
+    },
+    "code": {
+      "id": "OM0213_sur-al-ibri",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.81",
+      "lon": "55.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0213_tarif-haji",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "طريف حجي",
+      "en": "Tarif Haji",
+      "slug": "tarif-haji"
+    },
+    "code": {
+      "id": "OM0213_tarif-haji",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0213",
+      "level": 2,
+      "name": {
+        "local": "شـناص",
+        "en": "Shinas",
+        "slug": "shinas-om0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM02",
+        "level": 1,
+        "name": {
+          "local": "شمال الباطنة",
+          "en": "Al Batinah North",
+          "slug": "al-batinah-north-om02"
+        }
+      },
+      {
+        "id": "OM0213",
+        "level": 2,
+        "name": {
+          "local": "شـناص",
+          "en": "Shinas",
+          "slug": "shinas-om0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.672",
+      "lon": "56.476"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

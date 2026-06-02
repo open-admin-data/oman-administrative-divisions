@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "OM0831_abu-fashighah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "ابو فشيغة",
+      "en": "Abu Fashighah",
+      "slug": "abu-fashighah"
+    },
+    "code": {
+      "id": "OM0831_abu-fashighah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.086",
+      "lon": "59.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-ashakhrah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الاشخره",
+      "en": "Al Ashakhrah",
+      "slug": "al-ashakhrah"
+    },
+    "code": {
+      "id": "OM0831_al-ashakhrah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.859",
+      "lon": "59.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-bandar-new",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البندر الجديد",
+      "en": "Al Bandar New",
+      "slug": "al-bandar-new"
+    },
+    "code": {
+      "id": "OM0831_al-bandar-new",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.018",
+      "lon": "59.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-dafah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الدفـه",
+      "en": "Al Dafah",
+      "slug": "al-dafah"
+    },
+    "code": {
+      "id": "OM0831_al-dafah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.016",
+      "lon": "59.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-hadah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الحـده",
+      "en": "Al Hadah",
+      "slug": "al-hadah"
+    },
+    "code": {
+      "id": "OM0831_al-hadah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.132",
+      "lon": "59.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-labidah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "اللبيدعه",
+      "en": "Al Labidah",
+      "slug": "al-labidah"
+    },
+    "code": {
+      "id": "OM0831_al-labidah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.747",
+      "lon": "59.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-litaq",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الليتاق",
+      "en": "Al Litaq",
+      "slug": "al-litaq"
+    },
+    "code": {
+      "id": "OM0831_al-litaq",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.027",
+      "lon": "59.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-mahyawl",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المحيول",
+      "en": "Al Mahyawl",
+      "slug": "al-mahyawl"
+    },
+    "code": {
+      "id": "OM0831_al-mahyawl",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.089",
+      "lon": "59.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-maribi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المريبي",
+      "en": "Al Maribi",
+      "slug": "al-maribi"
+    },
+    "code": {
+      "id": "OM0831_al-maribi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.082",
+      "lon": "59.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-martaf-al-ashakharah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "المرتفع ( الاشخرة )",
+      "en": "Al Martaf ( Al Ashakharah )",
+      "slug": "al-martaf-al-ashakharah"
+    },
+    "code": {
+      "id": "OM0831_al-martaf-al-ashakharah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.851",
+      "lon": "59.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-rawyas",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الرويس",
+      "en": "Al Rawyas",
+      "slug": "al-rawyas"
+    },
+    "code": {
+      "id": "OM0831_al-rawyas",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.181",
+      "lon": "59.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-sawyah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السويح",
+      "en": "Al Sawyah",
+      "slug": "al-sawyah"
+    },
+    "code": {
+      "id": "OM0831_al-sawyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.09",
+      "lon": "59.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-sayh-east",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السيح الشرقي",
+      "en": "Al Sayh East",
+      "slug": "al-sayh-east"
+    },
+    "code": {
+      "id": "OM0831_al-sayh-east",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.089",
+      "lon": "59.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-shabiah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الشعبية",
+      "en": "Al Shabiah",
+      "slug": "al-shabiah"
+    },
+    "code": {
+      "id": "OM0831_al-shabiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.037",
+      "lon": "59.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-shabiah-old",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الشعبية القديمه",
+      "en": "Al Shabiah Old",
+      "slug": "al-shabiah-old"
+    },
+    "code": {
+      "id": "OM0831_al-shabiah-old",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.078",
+      "lon": "59.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_al-tahayam",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الطحايم",
+      "en": "Al Tahayam",
+      "slug": "al-tahayam"
+    },
+    "code": {
+      "id": "OM0831_al-tahayam",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.611",
+      "lon": "58.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_asilah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "اصيله",
+      "en": "Asilah",
+      "slug": "asilah"
+    },
+    "code": {
+      "id": "OM0831_asilah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.633",
+      "lon": "58.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_falaj-al-mashayakh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "فلج المشايخ",
+      "en": "Falaj Al Mashayakh",
+      "slug": "falaj-al-mashayakh"
+    },
+    "code": {
+      "id": "OM0831_falaj-al-mashayakh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.135",
+      "lon": "59.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_harat-al-souq",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حارة السوق",
+      "en": "Harat Al Souq",
+      "slug": "harat-al-souq"
+    },
+    "code": {
+      "id": "OM0831_harat-al-souq",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.072",
+      "lon": "59.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_jahlah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "جحلـه",
+      "en": "Jahlah",
+      "slug": "jahlah"
+    },
+    "code": {
+      "id": "OM0831_jahlah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.037",
+      "lon": "59.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_jawabi",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "جـوابي",
+      "en": "Jawabi",
+      "slug": "jawabi"
+    },
+    "code": {
+      "id": "OM0831_jawabi",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.027",
+      "lon": "59.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_jawyarh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "جويره",
+      "en": "Jawyarh",
+      "slug": "jawyarh"
+    },
+    "code": {
+      "id": "OM0831_jawyarh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.066",
+      "lon": "58.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_khawyamh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "خـويمه",
+      "en": "Khawyamh",
+      "slug": "khawyamh"
+    },
+    "code": {
+      "id": "OM0831_khawyamh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.018",
+      "lon": "59.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_qarun",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "قــرون",
+      "en": "Qarun",
+      "slug": "qarun"
+    },
+    "code": {
+      "id": "OM0831_qarun",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.45",
+      "lon": "59.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_sayh-al-ala",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح العلا",
+      "en": "Sayh Al Ala",
+      "slug": "sayh-al-ala"
+    },
+    "code": {
+      "id": "OM0831_sayh-al-ala",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.038",
+      "lon": "59.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_sayh-al-ramath",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح الرمث",
+      "en": "Sayh Al Ramath",
+      "slug": "sayh-al-ramath"
+    },
+    "code": {
+      "id": "OM0831_sayh-al-ramath",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.995",
+      "lon": "59.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_sayh-al-sadar",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح الصادر",
+      "en": "Sayh Al Sadar",
+      "slug": "sayh-al-sadar"
+    },
+    "code": {
+      "id": "OM0831_sayh-al-sadar",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.023",
+      "lon": "59.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_sayh-al-zabiri",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح الزبيري",
+      "en": "Sayh Al Zabiri",
+      "slug": "sayh-al-zabiri"
+    },
+    "code": {
+      "id": "OM0831_sayh-al-zabiri",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.023",
+      "lon": "59.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_sayh-qarihah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح قريحه",
+      "en": "Sayh Qarihah",
+      "slug": "sayh-qarihah"
+    },
+    "code": {
+      "id": "OM0831_sayh-qarihah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.027",
+      "lon": "59.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_sayh-sandah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "سيح سنده",
+      "en": "Sayh Sandah",
+      "slug": "sayh-sandah"
+    },
+    "code": {
+      "id": "OM0831_sayh-sandah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.026",
+      "lon": "59.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_shabah-al-aud",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "شعبة العود",
+      "en": "Shabah Al Aud",
+      "slug": "shabah-al-aud"
+    },
+    "code": {
+      "id": "OM0831_shabah-al-aud",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.11",
+      "lon": "59.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0831_wadi-sal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي سال",
+      "en": "Wadi Sal",
+      "slug": "wadi-sal"
+    },
+    "code": {
+      "id": "OM0831_wadi-sal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0831",
+      "level": 2,
+      "name": {
+        "local": "Jalan Bani",
+        "en": "Jalan Bani",
+        "slug": "jalan-bani-om0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM08",
+        "level": 1,
+        "name": {
+          "local": "جنوب الشرقية",
+          "en": "Ash Sharqiyah South",
+          "slug": "ash-sharqiyah-south-om08"
+        }
+      },
+      {
+        "id": "OM0831",
+        "level": 2,
+        "name": {
+          "local": "Jalan Bani",
+          "en": "Jalan Bani",
+          "slug": "jalan-bani-om0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.113",
+      "lon": "59.608"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

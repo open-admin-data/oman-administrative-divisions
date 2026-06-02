@@ -1,0 +1,542 @@
+[
+  {
+    "id": "OM0101_al-alayah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "العلاية",
+      "en": "Al Alayah",
+      "slug": "al-alayah"
+    },
+    "code": {
+      "id": "OM0101_al-alayah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.396",
+      "lon": "57.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_al-bashar-northal-qari-sh",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "البشائر الشمالية(القري ش)",
+      "en": "Al Bashar North(al Qari Sh)",
+      "slug": "al-bashar-northal-qari-sh"
+    },
+    "code": {
+      "id": "OM0101_al-bashar-northal-qari-sh",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.523",
+      "lon": "57.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_al-ghabah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الغابة",
+      "en": "Al Ghabah",
+      "slug": "al-ghabah"
+    },
+    "code": {
+      "id": "OM0101_al-ghabah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.383",
+      "lon": "57.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_al-ghizaranah---al-markaz",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الغيظرانة - المركز",
+      "en": "Al Ghizaranah - Al Markaz",
+      "slug": "al-ghizaranah---al-markaz"
+    },
+    "code": {
+      "id": "OM0101_al-ghizaranah---al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.799",
+      "lon": "57.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_al-salil",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "السليل",
+      "en": "Al Salil",
+      "slug": "al-salil"
+    },
+    "code": {
+      "id": "OM0101_al-salil",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.394",
+      "lon": "57.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_al-samati",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الصامتي",
+      "en": "Al Samati",
+      "slug": "al-samati"
+    },
+    "code": {
+      "id": "OM0101_al-samati",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.426",
+      "lon": "57.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_al-zahiah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "الزاهية",
+      "en": "Al Zahiah",
+      "slug": "al-zahiah"
+    },
+    "code": {
+      "id": "OM0101_al-zahiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.394",
+      "lon": "57.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_hayy-al-sakabiah",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "حي الساكبية",
+      "en": "Hayy Al Sakabiah",
+      "slug": "hayy-al-sakabiah"
+    },
+    "code": {
+      "id": "OM0101_hayy-al-sakabiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.384",
+      "lon": "57.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_ras-al-jabal",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "راس الجبل",
+      "en": "Ras Al Jabal",
+      "slug": "ras-al-jabal"
+    },
+    "code": {
+      "id": "OM0101_ras-al-jabal",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.413",
+      "lon": "57.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "OM0101_wadi-halafin-al-rahab",
+    "level": 3,
+    "level_name": {
+      "local": "قرية",
+      "en": "Village"
+    },
+    "name": {
+      "local": "وادي حلفين الرحاب",
+      "en": "Wadi Halafin al Rahab",
+      "slug": "wadi-halafin-al-rahab"
+    },
+    "code": {
+      "id": "OM0101_wadi-halafin-al-rahab",
+      "iso": null
+    },
+    "parent": {
+      "id": "OM0101",
+      "level": 2,
+      "name": {
+        "local": "أدم",
+        "en": "Adam",
+        "slug": "adam-om0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "OM01",
+        "level": 1,
+        "name": {
+          "local": "الداخلية",
+          "en": "Ad Dakhliyah",
+          "slug": "ad-dakhliyah-om01"
+        }
+      },
+      {
+        "id": "OM0101",
+        "level": 2,
+        "name": {
+          "local": "أدم",
+          "en": "Adam",
+          "slug": "adam-om0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "22.284",
+      "lon": "57.656"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

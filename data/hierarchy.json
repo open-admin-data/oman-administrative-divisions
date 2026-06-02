@@ -1,0 +1,5153 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/om/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/oman-administrative-divisions",
+  "data": [
+    {
+      "id": "OM01",
+      "name": {
+        "local": "الداخلية",
+        "en": "Ad Dakhliyah",
+        "slug": "ad-dakhliyah-om01"
+      },
+      "code": {
+        "id": "OM01",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0101",
+          "name": {
+            "local": "أدم",
+            "en": "Adam",
+            "slug": "adam-om0101"
+          },
+          "code": {
+            "id": "OM0101",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0101_al-salil",
+              "name": {
+                "local": "السليل",
+                "en": "Al Salil",
+                "slug": "al-salil"
+              },
+              "code": {
+                "id": "OM0101_al-salil",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_al-bashar-northal-qari-sh",
+              "name": {
+                "local": "البشائر الشمالية(القري ش)",
+                "en": "Al Bashar North(al Qari Sh)",
+                "slug": "al-bashar-northal-qari-sh"
+              },
+              "code": {
+                "id": "OM0101_al-bashar-northal-qari-sh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_al-alayah",
+              "name": {
+                "local": "العلاية",
+                "en": "Al Alayah",
+                "slug": "al-alayah"
+              },
+              "code": {
+                "id": "OM0101_al-alayah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_al-zahiah",
+              "name": {
+                "local": "الزاهية",
+                "en": "Al Zahiah",
+                "slug": "al-zahiah"
+              },
+              "code": {
+                "id": "OM0101_al-zahiah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_hayy-al-sakabiah",
+              "name": {
+                "local": "حي الساكبية",
+                "en": "Hayy Al Sakabiah",
+                "slug": "hayy-al-sakabiah"
+              },
+              "code": {
+                "id": "OM0101_hayy-al-sakabiah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_al-samati",
+              "name": {
+                "local": "الصامتي",
+                "en": "Al Samati",
+                "slug": "al-samati"
+              },
+              "code": {
+                "id": "OM0101_al-samati",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_al-ghabah",
+              "name": {
+                "local": "الغابة",
+                "en": "Al Ghabah",
+                "slug": "al-ghabah"
+              },
+              "code": {
+                "id": "OM0101_al-ghabah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_al-ghizaranah---al-markaz",
+              "name": {
+                "local": "الغيظرانة - المركز",
+                "en": "Al Ghizaranah - Al Markaz",
+                "slug": "al-ghizaranah---al-markaz"
+              },
+              "code": {
+                "id": "OM0101_al-ghizaranah---al-markaz",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_ras-al-jabal",
+              "name": {
+                "local": "راس الجبل",
+                "en": "Ras Al Jabal",
+                "slug": "ras-al-jabal"
+              },
+              "code": {
+                "id": "OM0101_ras-al-jabal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0101_wadi-halafin-al-rahab",
+              "name": {
+                "local": "وادي حلفين الرحاب",
+                "en": "Wadi Halafin al Rahab",
+                "slug": "wadi-halafin-al-rahab"
+              },
+              "code": {
+                "id": "OM0101_wadi-halafin-al-rahab",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0102",
+          "name": {
+            "local": "الحـمراء",
+            "en": "Al Hamra",
+            "slug": "al-hamra-om0102"
+          },
+          "code": {
+            "id": "OM0102",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0102_wadi-ghul",
+              "name": {
+                "local": "وادي غول",
+                "en": "Wadi Ghul",
+                "slug": "wadi-ghul"
+              },
+              "code": {
+                "id": "OM0102_wadi-ghul",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0102_makhtat-wadi-ghul-east",
+              "name": {
+                "local": "مخطط وادي غول الشرقي",
+                "en": "Makhtat Wadi Ghul East",
+                "slug": "makhtat-wadi-ghul-east"
+              },
+              "code": {
+                "id": "OM0102_makhtat-wadi-ghul-east",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0102_makhtat-wadi-ghul-west",
+              "name": {
+                "local": "مخطط وادي غول الغربي",
+                "en": "Makhtat Wadi Ghul West",
+                "slug": "makhtat-wadi-ghul-west"
+              },
+              "code": {
+                "id": "OM0102_makhtat-wadi-ghul-west",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0102_tauwi-salim",
+              "name": {
+                "local": "طوي سليم",
+                "en": "Tauwi Salim",
+                "slug": "tauwi-salim"
+              },
+              "code": {
+                "id": "OM0102_tauwi-salim",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0102_al-salil",
+              "name": {
+                "local": "السليل",
+                "en": "Al Salil",
+                "slug": "al-salil"
+              },
+              "code": {
+                "id": "OM0102_al-salil",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0102_al-qarih",
+              "name": {
+                "local": "القريه",
+                "en": "Al Qarih",
+                "slug": "al-qarih"
+              },
+              "code": {
+                "id": "OM0102_al-qarih",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0102_jabal-shamas",
+              "name": {
+                "local": "جبل شمس",
+                "en": "Jabal Shamas",
+                "slug": "jabal-shamas"
+              },
+              "code": {
+                "id": "OM0102_jabal-shamas",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0102_masafah-al-abaryayn---al-siban",
+              "name": {
+                "local": "مسفاة العبريين - السيبان",
+                "en": "Masafah Al Abaryayn - Al Siban",
+                "slug": "masafah-al-abaryayn---al-siban"
+              },
+              "code": {
+                "id": "OM0102_masafah-al-abaryayn---al-siban",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0102_al-rawyagh-al-ali",
+              "name": {
+                "local": "الرويغ العالي",
+                "en": "Al Rawyagh Al Ali",
+                "slug": "al-rawyagh-al-ali"
+              },
+              "code": {
+                "id": "OM0102_al-rawyagh-al-ali",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0103",
+          "name": {
+            "local": "بـهـلاء",
+            "en": "Bahla",
+            "slug": "bahla-om0103"
+          },
+          "code": {
+            "id": "OM0103",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0103_awayafih",
+              "name": {
+                "local": "عويفيه",
+                "en": "Awayafih",
+                "slug": "awayafih"
+              },
+              "code": {
+                "id": "OM0103_awayafih",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_basaya",
+              "name": {
+                "local": "بسياء",
+                "en": "Basaya",
+                "slug": "basaya"
+              },
+              "code": {
+                "id": "OM0103_basaya",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_sanat-al-markaz",
+              "name": {
+                "local": "سنت (المركز)",
+                "en": "Sanat (Al Markaz)",
+                "slug": "sanat-al-markaz"
+              },
+              "code": {
+                "id": "OM0103_sanat-al-markaz",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_al-habi",
+              "name": {
+                "local": "الحبي",
+                "en": "Al Habi",
+                "slug": "al-habi"
+              },
+              "code": {
+                "id": "OM0103_al-habi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_jamah",
+              "name": {
+                "local": "جماح",
+                "en": "Jamah",
+                "slug": "jamah"
+              },
+              "code": {
+                "id": "OM0103_jamah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_al-mamurah",
+              "name": {
+                "local": "المعمورة",
+                "en": "Al Mamurah",
+                "slug": "al-mamurah"
+              },
+              "code": {
+                "id": "OM0103_al-mamurah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_aqabah-al-thiran",
+              "name": {
+                "local": "عقبة الثيران",
+                "en": "Aqabah Al Thiran",
+                "slug": "aqabah-al-thiran"
+              },
+              "code": {
+                "id": "OM0103_aqabah-al-thiran",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_hayy-al-sad",
+              "name": {
+                "local": "حي السعد",
+                "en": "Hayy Al Sad",
+                "slug": "hayy-al-sad"
+              },
+              "code": {
+                "id": "OM0103_hayy-al-sad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_al-ghafat-al-markaz",
+              "name": {
+                "local": "الغافات (المركز)",
+                "en": "Al Ghafat (Al Markaz)",
+                "slug": "al-ghafat-al-markaz"
+              },
+              "code": {
+                "id": "OM0103_al-ghafat-al-markaz",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_mawyahi-al-mar",
+              "name": {
+                "local": "مويهي المر",
+                "en": "Mawyahi Al Mar",
+                "slug": "mawyahi-al-mar"
+              },
+              "code": {
+                "id": "OM0103_mawyahi-al-mar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_qasibah",
+              "name": {
+                "local": "قصيبة",
+                "en": "Qasibah",
+                "slug": "qasibah"
+              },
+              "code": {
+                "id": "OM0103_qasibah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_sayh-al-mashi",
+              "name": {
+                "local": "سيح المعاشي",
+                "en": "Sayh Al Mashi",
+                "slug": "sayh-al-mashi"
+              },
+              "code": {
+                "id": "OM0103_sayh-al-mashi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_al-fajariah",
+              "name": {
+                "local": "الفجرية",
+                "en": "Al Fajariah",
+                "slug": "al-fajariah"
+              },
+              "code": {
+                "id": "OM0103_al-fajariah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_balad-sit---hayy-al-salam",
+              "name": {
+                "local": "بلاد سيت - حي السلام",
+                "en": "Balad Sit - Hayy Al Salam",
+                "slug": "balad-sit---hayy-al-salam"
+              },
+              "code": {
+                "id": "OM0103_balad-sit---hayy-al-salam",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_wadi-qurayyat",
+              "name": {
+                "local": "وادي قريات",
+                "en": "Wadi Qurayyat",
+                "slug": "wadi-qurayyat"
+              },
+              "code": {
+                "id": "OM0103_wadi-qurayyat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_al-wadi-al-ali",
+              "name": {
+                "local": "الوادي الأعلى",
+                "en": "Al Wadi Al Ali",
+                "slug": "al-wadi-al-ali"
+              },
+              "code": {
+                "id": "OM0103_al-wadi-al-ali",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_al-mamur",
+              "name": {
+                "local": "المعمور",
+                "en": "Al Mamur",
+                "slug": "al-mamur"
+              },
+              "code": {
+                "id": "OM0103_al-mamur",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0103_balad-sit---al-tawayan",
+              "name": {
+                "local": "بلاد سيت - الطويان",
+                "en": "Balad Sit - Al Tawayan",
+                "slug": "balad-sit---al-tawayan"
+              },
+              "code": {
+                "id": "OM0103_balad-sit---al-tawayan",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0104",
+          "name": {
+            "local": "Bid Bid",
+            "en": "Bid Bid",
+            "slug": "bid-bid-om0104"
+          },
+          "code": {
+            "id": "OM0104",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0105",
+          "name": {
+            "local": "ازكـي",
+            "en": "Izki",
+            "slug": "izki-om0105"
+          },
+          "code": {
+            "id": "OM0105",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0105_amati---al-ain",
+              "name": {
+                "local": "امطي - العين",
+                "en": "Amati - Al Ain",
+                "slug": "amati---al-ain"
+              },
+              "code": {
+                "id": "OM0105_amati---al-ain",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_qalah-al-awamar",
+              "name": {
+                "local": "قلعة العوامر",
+                "en": "Qalah Al Awamar",
+                "slug": "qalah-al-awamar"
+              },
+              "code": {
+                "id": "OM0105_qalah-al-awamar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_sima---al-alayah",
+              "name": {
+                "local": "سيما - العلاية",
+                "en": "Sima - Al Alayah",
+                "slug": "sima---al-alayah"
+              },
+              "code": {
+                "id": "OM0105_sima---al-alayah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_harahalarahi",
+              "name": {
+                "local": "حارةالرحى",
+                "en": "Harahalarahi",
+                "slug": "harahalarahi"
+              },
+              "code": {
+                "id": "OM0105_harahalarahi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_sima---al-safalah",
+              "name": {
+                "local": "سيما - السفالة",
+                "en": "Sima - Al Safalah",
+                "slug": "sima---al-safalah"
+              },
+              "code": {
+                "id": "OM0105_sima---al-safalah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_al-ghalil",
+              "name": {
+                "local": "الغليل",
+                "en": "Al Ghalil",
+                "slug": "al-ghalil"
+              },
+              "code": {
+                "id": "OM0105_al-ghalil",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_al-qaritin---hadara",
+              "name": {
+                "local": "القريتين - حدرا",
+                "en": "Al Qaritin - Hadara",
+                "slug": "al-qaritin---hadara"
+              },
+              "code": {
+                "id": "OM0105_al-qaritin---hadara",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_maghyawth",
+              "name": {
+                "local": "مغيوث",
+                "en": "Maghyawth",
+                "slug": "maghyawth"
+              },
+              "code": {
+                "id": "OM0105_maghyawth",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_heights-azaki",
+              "name": {
+                "local": "مرتفعات ازكي",
+                "en": "Heights Azaki",
+                "slug": "heights-azaki"
+              },
+              "code": {
+                "id": "OM0105_heights-azaki",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_shafmasakan-al-madarat",
+              "name": {
+                "local": "شافع/مساكن المدرعات",
+                "en": "shaf/masakan Al Madarat",
+                "slug": "shafmasakan-al-madarat"
+              },
+              "code": {
+                "id": "OM0105_shafmasakan-al-madarat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0105_al-tuq",
+              "name": {
+                "local": "الطوق",
+                "en": "Al Tuq",
+                "slug": "al-tuq"
+              },
+              "code": {
+                "id": "OM0105_al-tuq",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0106",
+          "name": {
+            "local": "مـنح",
+            "en": "Manah",
+            "slug": "manah-om0106"
+          },
+          "code": {
+            "id": "OM0106",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0106_al-balad",
+              "name": {
+                "local": "البلاد",
+                "en": "Al Balad",
+                "slug": "al-balad"
+              },
+              "code": {
+                "id": "OM0106_al-balad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0106_hayy-al-jam",
+              "name": {
+                "local": "حي الجامع",
+                "en": "Hayy Al Jam",
+                "slug": "hayy-al-jam"
+              },
+              "code": {
+                "id": "OM0106_hayy-al-jam",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0106_az",
+              "name": {
+                "local": "عــز",
+                "en": "Az",
+                "slug": "az"
+              },
+              "code": {
+                "id": "OM0106_az",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0106_mamad",
+              "name": {
+                "local": "معمد",
+                "en": "Ma'mad",
+                "slug": "mamad"
+              },
+              "code": {
+                "id": "OM0106_mamad",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0107",
+          "name": {
+            "local": "نـزوى",
+            "en": "Nizwa",
+            "slug": "nizwa-om0107"
+          },
+          "code": {
+            "id": "OM0107",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0107_ghubrah-nizwa",
+              "name": {
+                "local": "غبرة نزوى",
+                "en": "Ghubrah Nizwa",
+                "slug": "ghubrah-nizwa"
+              },
+              "code": {
+                "id": "OM0107_ghubrah-nizwa",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_faraq-al-balad",
+              "name": {
+                "local": "فـرق (البلاد)",
+                "en": "Faraq (Al Balad)",
+                "slug": "faraq-al-balad"
+              },
+              "code": {
+                "id": "OM0107_faraq-al-balad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_wadi-samit",
+              "name": {
+                "local": "وادي سميط",
+                "en": "Wadi Samit",
+                "slug": "wadi-samit"
+              },
+              "code": {
+                "id": "OM0107_wadi-samit",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_al-ain-ain-shajab",
+              "name": {
+                "local": "العين (عين شجب)",
+                "en": "Al Ain (Ain Shajab)",
+                "slug": "al-ain-ain-shajab"
+              },
+              "code": {
+                "id": "OM0107_al-ain-ain-shajab",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_sal---al-shamamir",
+              "name": {
+                "local": "سعال - الشمامير",
+                "en": "Sal - Al Shamamir",
+                "slug": "sal---al-shamamir"
+              },
+              "code": {
+                "id": "OM0107_sal---al-shamamir",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_hayy-al-nama",
+              "name": {
+                "local": "حي النماء",
+                "en": "Hayy Al Nama",
+                "slug": "hayy-al-nama"
+              },
+              "code": {
+                "id": "OM0107_hayy-al-nama",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_hayy-al-ain---al-shabiah",
+              "name": {
+                "local": "حي العين - الشعبية",
+                "en": "Hayy Al Ain - Al Shabiah",
+                "slug": "hayy-al-ain---al-shabiah"
+              },
+              "code": {
+                "id": "OM0107_hayy-al-ain---al-shabiah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_barakah-al-muz---al-mantaqah-new",
+              "name": {
+                "local": "بركة الموز - المنطقة الجديدة",
+                "en": "Barakah Al Muz - Al Mantaqah New",
+                "slug": "barakah-al-muz---al-mantaqah-new"
+              },
+              "code": {
+                "id": "OM0107_barakah-al-muz---al-mantaqah-new",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_hayy-al-tarath-north",
+              "name": {
+                "local": "حي التراث الشمالي",
+                "en": "Hayy Al Tarath North",
+                "slug": "hayy-al-tarath-north"
+              },
+              "code": {
+                "id": "OM0107_hayy-al-tarath-north",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_maraf-daras",
+              "name": {
+                "local": "مرفع دارس",
+                "en": "Maraf Daras",
+                "slug": "maraf-daras"
+              },
+              "code": {
+                "id": "OM0107_maraf-daras",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_radah-al-busid",
+              "name": {
+                "local": "ردة البوسعيد",
+                "en": "Radah Al Busid",
+                "slug": "radah-al-busid"
+              },
+              "code": {
+                "id": "OM0107_radah-al-busid",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_kamah",
+              "name": {
+                "local": "كـمه",
+                "en": "Kamah",
+                "slug": "kamah"
+              },
+              "code": {
+                "id": "OM0107_kamah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_timasa-al-balad",
+              "name": {
+                "local": "طيمساء البلاد",
+                "en": "Timasa Al Balad",
+                "slug": "timasa-al-balad"
+              },
+              "code": {
+                "id": "OM0107_timasa-al-balad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_ghaf-al-shikh",
+              "name": {
+                "local": "غاف الشيخ",
+                "en": "Ghaf Al Shikh",
+                "slug": "ghaf-al-shikh"
+              },
+              "code": {
+                "id": "OM0107_ghaf-al-shikh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_al-madah---al-mawyadin",
+              "name": {
+                "local": "المدة - المويدين",
+                "en": "Al Madah - Al Mawyadin",
+                "slug": "al-madah---al-mawyadin"
+              },
+              "code": {
+                "id": "OM0107_al-madah---al-mawyadin",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_sal-al-manjab",
+              "name": {
+                "local": "سعال-المنجب",
+                "en": "Sal-Al Manjab",
+                "slug": "sal-al-manjab"
+              },
+              "code": {
+                "id": "OM0107_sal-al-manjab",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_al-saqariah",
+              "name": {
+                "local": "الصقرية",
+                "en": "Al Saqariah",
+                "slug": "al-saqariah"
+              },
+              "code": {
+                "id": "OM0107_al-saqariah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_barakah-al-muz--al-hil",
+              "name": {
+                "local": "بركة الموز- الحيل",
+                "en": "Barakah Al Muz- Al Hil",
+                "slug": "barakah-al-muz--al-hil"
+              },
+              "code": {
+                "id": "OM0107_barakah-al-muz--al-hil",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_tanuf---tawayah-sif",
+              "name": {
+                "local": "تنوف - طوية سيف",
+                "en": "Tanuf - Tawayah Sif",
+                "slug": "tanuf---tawayah-sif"
+              },
+              "code": {
+                "id": "OM0107_tanuf---tawayah-sif",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_khadara-al-sarani-old",
+              "name": {
+                "local": "خضراء الصراني القديمة",
+                "en": "Khadara Al Sarani Old",
+                "slug": "khadara-al-sarani-old"
+              },
+              "code": {
+                "id": "OM0107_khadara-al-sarani-old",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0107_tanuf--new",
+              "name": {
+                "local": "تنوف -الجديدة",
+                "en": "Tanuf -New",
+                "slug": "tanuf--new"
+              },
+              "code": {
+                "id": "OM0107_tanuf--new",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0108",
+          "name": {
+            "local": "سـمائل",
+            "en": "Samail",
+            "slug": "samail-om0108"
+          },
+          "code": {
+            "id": "OM0108",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0108_al-jilah---al-tawyakhat",
+              "name": {
+                "local": "الجيلة - الطويخات",
+                "en": "Al Jilah - Al Tawyakhat",
+                "slug": "al-jilah---al-tawyakhat"
+              },
+              "code": {
+                "id": "OM0108_al-jilah---al-tawyakhat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_sumarah",
+              "name": {
+                "local": "صومرة",
+                "en": "Sumarah",
+                "slug": "sumarah"
+              },
+              "code": {
+                "id": "OM0108_sumarah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_hasas",
+              "name": {
+                "local": "هصاص",
+                "en": "Hasas",
+                "slug": "hasas"
+              },
+              "code": {
+                "id": "OM0108_hasas",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_sarur",
+              "name": {
+                "local": "سـرور",
+                "en": "Sarur",
+                "slug": "sarur"
+              },
+              "code": {
+                "id": "OM0108_sarur",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_al-khubar",
+              "name": {
+                "local": "الخوبار",
+                "en": "Al Khubar",
+                "slug": "al-khubar"
+              },
+              "code": {
+                "id": "OM0108_al-khubar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_wadi-al-aq---al-dasar",
+              "name": {
+                "local": "وادي العق - الدسر",
+                "en": "Wadi Al Aq - Al Dasar",
+                "slug": "wadi-al-aq---al-dasar"
+              },
+              "code": {
+                "id": "OM0108_wadi-al-aq---al-dasar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_al-jilah--al-makhtatat-new",
+              "name": {
+                "local": "الجيلة -المخططات الجديدة",
+                "en": "Al Jilah -Al Makhtatat New",
+                "slug": "al-jilah--al-makhtatat-new"
+              },
+              "code": {
+                "id": "OM0108_al-jilah--al-makhtatat-new",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_al-madarah",
+              "name": {
+                "local": "المدرة",
+                "en": "Al Madarah",
+                "slug": "al-madarah"
+              },
+              "code": {
+                "id": "OM0108_al-madarah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_al-sawyarij",
+              "name": {
+                "local": "الصويريج",
+                "en": "Al Sawyarij",
+                "slug": "al-sawyarij"
+              },
+              "code": {
+                "id": "OM0108_al-sawyarij",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_qaran-al-jariah",
+              "name": {
+                "local": "قرن الجارية",
+                "en": "Qaran Al Jariah",
+                "slug": "qaran-al-jariah"
+              },
+              "code": {
+                "id": "OM0108_qaran-al-jariah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_wadi-mahram---mahram",
+              "name": {
+                "local": "وادي محرم - محرم",
+                "en": "Wadi Mahram - Mahram",
+                "slug": "wadi-mahram---mahram"
+              },
+              "code": {
+                "id": "OM0108_wadi-mahram---mahram",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_wadi-bani-rawahah---wasad",
+              "name": {
+                "local": "وادي بني رواحة - وصـاد",
+                "en": "Wadi Bani Rawahah - Wasad",
+                "slug": "wadi-bani-rawahah---wasad"
+              },
+              "code": {
+                "id": "OM0108_wadi-bani-rawahah---wasad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_al-ghubrah-safalah-samail",
+              "name": {
+                "local": "الغبرة (سفالة سمائل)",
+                "en": "Al Ghubrah (Safalah Samail)",
+                "slug": "al-ghubrah-safalah-samail"
+              },
+              "code": {
+                "id": "OM0108_al-ghubrah-safalah-samail",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0108_sija",
+              "name": {
+                "local": "سيجاء",
+                "en": "Sija",
+                "slug": "sija"
+              },
+              "code": {
+                "id": "OM0108_sija",
+                "iso": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OM02",
+      "name": {
+        "local": "شمال الباطنة",
+        "en": "Al Batinah North",
+        "slug": "al-batinah-north-om02"
+      },
+      "code": {
+        "id": "OM02",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0209",
+          "name": {
+            "local": "Al Khabourah",
+            "en": "Al Khabourah",
+            "slug": "al-khabourah-om0209"
+          },
+          "code": {
+            "id": "OM0209",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0209_al-ghizin",
+              "name": {
+                "local": "الغيزين",
+                "en": "Al Ghizin",
+                "slug": "al-ghizin"
+              },
+              "code": {
+                "id": "OM0209_al-ghizin",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_al-sarahat",
+              "name": {
+                "local": "السرحات",
+                "en": "Al Sarahat",
+                "slug": "al-sarahat"
+              },
+              "code": {
+                "id": "OM0209_al-sarahat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_suraladawahanah",
+              "name": {
+                "local": "سورالدواحنه",
+                "en": "Suraladawahanah",
+                "slug": "suraladawahanah"
+              },
+              "code": {
+                "id": "OM0209_suraladawahanah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_al-barik",
+              "name": {
+                "local": "البريك",
+                "en": "Al Barik",
+                "slug": "al-barik"
+              },
+              "code": {
+                "id": "OM0209_al-barik",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_qasabiah-al-bu-sid",
+              "name": {
+                "local": "قصبية ال بو سعيد",
+                "en": "Qasabiah Al Bu Sid",
+                "slug": "qasabiah-al-bu-sid"
+              },
+              "code": {
+                "id": "OM0209_qasabiah-al-bu-sid",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_al-zawyahr",
+              "name": {
+                "local": "الظويهر",
+                "en": "Al Zawyahr",
+                "slug": "al-zawyahr"
+              },
+              "code": {
+                "id": "OM0209_al-zawyahr",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_abasah",
+              "name": {
+                "local": "عباسة",
+                "en": "Abasah",
+                "slug": "abasah"
+              },
+              "code": {
+                "id": "OM0209_abasah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_falaj-bani-rabih",
+              "name": {
+                "local": "فلج بني ربيعه",
+                "en": "Falaj Bani Rabih",
+                "slug": "falaj-bani-rabih"
+              },
+              "code": {
+                "id": "OM0209_falaj-bani-rabih",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_al-radidah",
+              "name": {
+                "local": "الرديدة",
+                "en": "Al Radidah",
+                "slug": "al-radidah"
+              },
+              "code": {
+                "id": "OM0209_al-radidah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_sana-bani-ghafar",
+              "name": {
+                "local": "صنعاء بني غافر",
+                "en": "Sana Bani Ghafar",
+                "slug": "sana-bani-ghafar"
+              },
+              "code": {
+                "id": "OM0209_sana-bani-ghafar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_falaj-al-majajah",
+              "name": {
+                "local": "فلج المجاجعه",
+                "en": "Falaj Al Majajah",
+                "slug": "falaj-al-majajah"
+              },
+              "code": {
+                "id": "OM0209_falaj-al-majajah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_al-hajari",
+              "name": {
+                "local": "الهجاري",
+                "en": "Al Hajari",
+                "slug": "al-hajari"
+              },
+              "code": {
+                "id": "OM0209_al-hajari",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_al-qalah",
+              "name": {
+                "local": "القلعه",
+                "en": "Al Qalah",
+                "slug": "al-qalah"
+              },
+              "code": {
+                "id": "OM0209_al-qalah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_khadara-al-makatim",
+              "name": {
+                "local": "خضراء المكاتيم",
+                "en": "Khadara Al Makatim",
+                "slug": "khadara-al-makatim"
+              },
+              "code": {
+                "id": "OM0209_khadara-al-makatim",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0209_mihah-bani-kaywam",
+              "name": {
+                "local": "ميحة بني كيوم",
+                "en": "Mihah Bani Kaywam",
+                "slug": "mihah-bani-kaywam"
+              },
+              "code": {
+                "id": "OM0209_mihah-bani-kaywam",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0210",
+          "name": {
+            "local": "السـويق",
+            "en": "As Suwaiq",
+            "slug": "as-suwaiq-om0210"
+          },
+          "code": {
+            "id": "OM0210",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0210_sur-hayan",
+              "name": {
+                "local": "سور هيان",
+                "en": "Sur Hayan",
+                "slug": "sur-hayan"
+              },
+              "code": {
+                "id": "OM0210_sur-hayan",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_dayan-al-jahawar",
+              "name": {
+                "local": "ضيان الجهاور",
+                "en": "Dayan Al Jahawar",
+                "slug": "dayan-al-jahawar"
+              },
+              "code": {
+                "id": "OM0210_dayan-al-jahawar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_halah-al-nahdah",
+              "name": {
+                "local": "حلة النهضة",
+                "en": "Halah Al Nahdah",
+                "slug": "halah-al-nahdah"
+              },
+              "code": {
+                "id": "OM0210_halah-al-nahdah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-bawarah",
+              "name": {
+                "local": "البوارح",
+                "en": "Al Bawarah",
+                "slug": "al-bawarah"
+              },
+              "code": {
+                "id": "OM0210_al-bawarah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-khadara",
+              "name": {
+                "local": "الخضراء",
+                "en": "Al Khadara",
+                "slug": "al-khadara"
+              },
+              "code": {
+                "id": "OM0210_al-khadara",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-badayah",
+              "name": {
+                "local": "البداية",
+                "en": "Al Badayah",
+                "slug": "al-badayah"
+              },
+              "code": {
+                "id": "OM0210_al-badayah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-qarhah",
+              "name": {
+                "local": "القرحه",
+                "en": "Al Qarhah",
+                "slug": "al-qarhah"
+              },
+              "code": {
+                "id": "OM0210_al-qarhah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-awayadat",
+              "name": {
+                "local": "العويدات",
+                "en": "Al Awayadat",
+                "slug": "al-awayadat"
+              },
+              "code": {
+                "id": "OM0210_al-awayadat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-fau",
+              "name": {
+                "local": "الفاو",
+                "en": "Al Fau",
+                "slug": "al-fau"
+              },
+              "code": {
+                "id": "OM0210_al-fau",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-gharifah",
+              "name": {
+                "local": "الغريفه",
+                "en": "Al Gharifah",
+                "slug": "al-gharifah"
+              },
+              "code": {
+                "id": "OM0210_al-gharifah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_sur-al-halal",
+              "name": {
+                "local": "سور آل هلال",
+                "en": "Sur Al Halal",
+                "slug": "sur-al-halal"
+              },
+              "code": {
+                "id": "OM0210_sur-al-halal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-sabikhi",
+              "name": {
+                "local": "الصبيخي",
+                "en": "Al Sabikhi",
+                "slug": "al-sabikhi"
+              },
+              "code": {
+                "id": "OM0210_al-sabikhi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_bataha-halal",
+              "name": {
+                "local": "بطحاء  هلال",
+                "en": "Bataha Halal",
+                "slug": "bataha-halal"
+              },
+              "code": {
+                "id": "OM0210_bataha-halal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-hajirah",
+              "name": {
+                "local": "الحجيره",
+                "en": "Al Hajirah",
+                "slug": "al-hajirah"
+              },
+              "code": {
+                "id": "OM0210_al-hajirah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_dayan-al-busid",
+              "name": {
+                "local": "ضيان البوسعيد",
+                "en": "Dayan Al Busid",
+                "slug": "dayan-al-busid"
+              },
+              "code": {
+                "id": "OM0210_dayan-al-busid",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_am-sayh-north",
+              "name": {
+                "local": "أم سيح الشمالية",
+                "en": "Am Sayh North",
+                "slug": "am-sayh-north"
+              },
+              "code": {
+                "id": "OM0210_am-sayh-north",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_khadara-al-burashid",
+              "name": {
+                "local": "خضراء ال بورشيد",
+                "en": "Khadara Al Burashid",
+                "slug": "khadara-al-burashid"
+              },
+              "code": {
+                "id": "OM0210_khadara-al-burashid",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_ghalil-al-hanadis",
+              "name": {
+                "local": "غليل الهناديس",
+                "en": "Ghalil Al Hanadis",
+                "slug": "ghalil-al-hanadis"
+              },
+              "code": {
+                "id": "OM0210_ghalil-al-hanadis",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_sayh-al-rahamat",
+              "name": {
+                "local": "سيح الرحمات",
+                "en": "Sayh Al Rahamat",
+                "slug": "sayh-al-rahamat"
+              },
+              "code": {
+                "id": "OM0210_sayh-al-rahamat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_khabah-al-khamis",
+              "name": {
+                "local": "خبة أل خميس",
+                "en": "Khabah Al Khamis",
+                "slug": "khabah-al-khamis"
+              },
+              "code": {
+                "id": "OM0210_khabah-al-khamis",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-hilin",
+              "name": {
+                "local": "الحيلين",
+                "en": "Al Hilin",
+                "slug": "al-hilin"
+              },
+              "code": {
+                "id": "OM0210_al-hilin",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_badiuh",
+              "name": {
+                "local": "بديعوه",
+                "en": "Badiuh",
+                "slug": "badiuh"
+              },
+              "code": {
+                "id": "OM0210_badiuh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_qarah-bani-kharus",
+              "name": {
+                "local": "قارح بني خروص",
+                "en": "Qarah Bani Kharus",
+                "slug": "qarah-bani-kharus"
+              },
+              "code": {
+                "id": "OM0210_qarah-bani-kharus",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_khabah-al-nawafal",
+              "name": {
+                "local": "خبة النوافل",
+                "en": "Khabah Al Nawafal",
+                "slug": "khabah-al-nawafal"
+              },
+              "code": {
+                "id": "OM0210_khabah-al-nawafal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0210_al-mabrah",
+              "name": {
+                "local": "المبرح",
+                "en": "Al Mabrah",
+                "slug": "al-mabrah"
+              },
+              "code": {
+                "id": "OM0210_al-mabrah",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0211",
+          "name": {
+            "local": "لـوى",
+            "en": "Liwa",
+            "slug": "liwa-om0211"
+          },
+          "code": {
+            "id": "OM0211",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0211_madinat-lauwi-al-namudhajiah",
+              "name": {
+                "local": "مدينة لوى النموذجية",
+                "en": "Madinat Lauwi Al Namudhajiah",
+                "slug": "madinat-lauwi-al-namudhajiah"
+              },
+              "code": {
+                "id": "OM0211_madinat-lauwi-al-namudhajiah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0211_lauwi-new-east",
+              "name": {
+                "local": "لوى الجديدة الشرق",
+                "en": "Lauwi New East",
+                "slug": "lauwi-new-east"
+              },
+              "code": {
+                "id": "OM0211_lauwi-new-east",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0211_al-zahiyah",
+              "name": {
+                "local": "الزاهيه",
+                "en": "Al Zahiyah",
+                "slug": "al-zahiyah"
+              },
+              "code": {
+                "id": "OM0211_al-zahiyah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0211_lauwi-new-west",
+              "name": {
+                "local": "لوى الجديدة الغرب",
+                "en": "Lauwi New West",
+                "slug": "lauwi-new-west"
+              },
+              "code": {
+                "id": "OM0211_lauwi-new-west",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0211_aqadah-al-mawan",
+              "name": {
+                "local": "عقدة الموانع",
+                "en": "Aqadah Al Mawan",
+                "slug": "aqadah-al-mawan"
+              },
+              "code": {
+                "id": "OM0211_aqadah-al-mawan",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0211_halah-al-shikh",
+              "name": {
+                "local": "حلـة الشيخ",
+                "en": "Halah Al Shikh",
+                "slug": "halah-al-shikh"
+              },
+              "code": {
+                "id": "OM0211_halah-al-shikh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0211_fazah",
+              "name": {
+                "local": "فـزح",
+                "en": "Fazah",
+                "slug": "fazah"
+              },
+              "code": {
+                "id": "OM0211_fazah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0211_ghadafan",
+              "name": {
+                "local": "غضفان",
+                "en": "Ghadafan",
+                "slug": "ghadafan"
+              },
+              "code": {
+                "id": "OM0211_ghadafan",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0211_rahab",
+              "name": {
+                "local": "رحــب",
+                "en": "Rahab",
+                "slug": "rahab"
+              },
+              "code": {
+                "id": "OM0211_rahab",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0212",
+          "name": {
+            "local": "صــحم",
+            "en": "Saham",
+            "slug": "saham-om0212"
+          },
+          "code": {
+            "id": "OM0212",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0212_al-radah",
+              "name": {
+                "local": "الردة",
+                "en": "Al Radah",
+                "slug": "al-radah"
+              },
+              "code": {
+                "id": "OM0212_al-radah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_maqasah",
+              "name": {
+                "local": "مقاعسة",
+                "en": "Maqasah",
+                "slug": "maqasah"
+              },
+              "code": {
+                "id": "OM0212_maqasah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_abu-al-zarus",
+              "name": {
+                "local": "أبو الظروس",
+                "en": "Abu Al Zarus",
+                "slug": "abu-al-zarus"
+              },
+              "code": {
+                "id": "OM0212_abu-al-zarus",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_dil-al-abadalasalam",
+              "name": {
+                "local": "ديل آل عبدالسلام",
+                "en": "Dil Al Abadalasalam",
+                "slug": "dil-al-abadalasalam"
+              },
+              "code": {
+                "id": "OM0212_dil-al-abadalasalam",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_makhilif",
+              "name": {
+                "local": "مخيليف",
+                "en": "Makhilif",
+                "slug": "makhilif"
+              },
+              "code": {
+                "id": "OM0212_makhilif",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_al-hawyal-new",
+              "name": {
+                "local": "الحويل الجديدة",
+                "en": "Al Hawyal New",
+                "slug": "al-hawyal-new"
+              },
+              "code": {
+                "id": "OM0212_al-hawyal-new",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_al-hawyal-old",
+              "name": {
+                "local": "الحويل القديمة",
+                "en": "Al Hawyal Old",
+                "slug": "al-hawyal-old"
+              },
+              "code": {
+                "id": "OM0212_al-hawyal-old",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_am-al-jarif",
+              "name": {
+                "local": "ام الجعاريف",
+                "en": "Am Al Jarif",
+                "slug": "am-al-jarif"
+              },
+              "code": {
+                "id": "OM0212_am-al-jarif",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_majaz-al-saghari",
+              "name": {
+                "local": "مجز الصغرى",
+                "en": "Majaz Al Saghari",
+                "slug": "majaz-al-saghari"
+              },
+              "code": {
+                "id": "OM0212_majaz-al-saghari",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_halahalabraj",
+              "name": {
+                "local": "حلةالبرج",
+                "en": "Halahalabraj",
+                "slug": "halahalabraj"
+              },
+              "code": {
+                "id": "OM0212_halahalabraj",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_daqal",
+              "name": {
+                "local": "دقال",
+                "en": "Daqal",
+                "slug": "daqal"
+              },
+              "code": {
+                "id": "OM0212_daqal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_al-falij",
+              "name": {
+                "local": "الفليج",
+                "en": "Al Falij",
+                "slug": "al-falij"
+              },
+              "code": {
+                "id": "OM0212_al-falij",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_al-sahami",
+              "name": {
+                "local": "الصحمي",
+                "en": "Al Sahami",
+                "slug": "al-sahami"
+              },
+              "code": {
+                "id": "OM0212_al-sahami",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_al-lihaban",
+              "name": {
+                "local": "الليهبان",
+                "en": "Al Lihaban",
+                "slug": "al-lihaban"
+              },
+              "code": {
+                "id": "OM0212_al-lihaban",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_al-maraf",
+              "name": {
+                "local": "المرفع",
+                "en": "Al Maraf",
+                "slug": "al-maraf"
+              },
+              "code": {
+                "id": "OM0212_al-maraf",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_al-khashadah",
+              "name": {
+                "local": "الخشدة",
+                "en": "Al Khashadah",
+                "slug": "al-khashadah"
+              },
+              "code": {
+                "id": "OM0212_al-khashadah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_khur-al-malah",
+              "name": {
+                "local": "خور الملح",
+                "en": "Khur Al Malah",
+                "slug": "khur-al-malah"
+              },
+              "code": {
+                "id": "OM0212_khur-al-malah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_hafit",
+              "name": {
+                "local": "حفيت",
+                "en": "Hafit",
+                "slug": "hafit"
+              },
+              "code": {
+                "id": "OM0212_hafit",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_khur-al-hamam",
+              "name": {
+                "local": "خور الحمام",
+                "en": "Khur Al Hamam",
+                "slug": "khur-al-hamam"
+              },
+              "code": {
+                "id": "OM0212_khur-al-hamam",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_al-aqir",
+              "name": {
+                "local": "العقير",
+                "en": "Al Aqir",
+                "slug": "al-aqir"
+              },
+              "code": {
+                "id": "OM0212_al-aqir",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0212_shidah",
+              "name": {
+                "local": "شيده",
+                "en": "Shidah",
+                "slug": "shidah"
+              },
+              "code": {
+                "id": "OM0212_shidah",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0213",
+          "name": {
+            "local": "شـناص",
+            "en": "Shinas",
+            "slug": "shinas-om0213"
+          },
+          "code": {
+            "id": "OM0213",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0213_sur-al-ibri",
+              "name": {
+                "local": "سور العبري",
+                "en": "Sur Al Ibri",
+                "slug": "sur-al-ibri"
+              },
+              "code": {
+                "id": "OM0213_sur-al-ibri",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_al-nami",
+              "name": {
+                "local": "النعمى",
+                "en": "Al Nami",
+                "slug": "al-nami"
+              },
+              "code": {
+                "id": "OM0213_al-nami",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_al-halah-south",
+              "name": {
+                "local": "الحله الجنوبيه",
+                "en": "Al Halah South",
+                "slug": "al-halah-south"
+              },
+              "code": {
+                "id": "OM0213_al-halah-south",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_abu-baqarah",
+              "name": {
+                "local": "ابو بقرة",
+                "en": "Abu Baqarah",
+                "slug": "abu-baqarah"
+              },
+              "code": {
+                "id": "OM0213_abu-baqarah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_hamira",
+              "name": {
+                "local": "حميراء",
+                "en": "Hamira",
+                "slug": "hamira"
+              },
+              "code": {
+                "id": "OM0213_hamira",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_al-sifih",
+              "name": {
+                "local": "السيفيه",
+                "en": "Al Sifih",
+                "slug": "al-sifih"
+              },
+              "code": {
+                "id": "OM0213_al-sifih",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_al-dawanij",
+              "name": {
+                "local": "الدوانيج",
+                "en": "Al Dawanij",
+                "slug": "al-dawanij"
+              },
+              "code": {
+                "id": "OM0213_al-dawanij",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_tarif-haji",
+              "name": {
+                "local": "طريف حجي",
+                "en": "Tarif Haji",
+                "slug": "tarif-haji"
+              },
+              "code": {
+                "id": "OM0213_tarif-haji",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_khadarawayan",
+              "name": {
+                "local": "خضراوين",
+                "en": "Khadarawayan",
+                "slug": "khadarawayan"
+              },
+              "code": {
+                "id": "OM0213_khadarawayan",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_al-aqar",
+              "name": {
+                "local": "الـعقر",
+                "en": "Al Aqar",
+                "slug": "al-aqar"
+              },
+              "code": {
+                "id": "OM0213_al-aqar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_asud",
+              "name": {
+                "local": "اســود",
+                "en": "Asud",
+                "slug": "asud"
+              },
+              "code": {
+                "id": "OM0213_asud",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0213_al-amani",
+              "name": {
+                "local": "العماني",
+                "en": "Al Amani",
+                "slug": "al-amani"
+              },
+              "code": {
+                "id": "OM0213_al-amani",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0214",
+          "name": {
+            "local": "صــحار",
+            "en": "Sohar",
+            "slug": "sohar-om0214"
+          },
+          "code": {
+            "id": "OM0214",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0214_al-tarif",
+              "name": {
+                "local": "الطريف",
+                "en": "Al Tarif",
+                "slug": "al-tarif"
+              },
+              "code": {
+                "id": "OM0214_al-tarif",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_mawyalh",
+              "name": {
+                "local": "مويلح",
+                "en": "Mawyalh",
+                "slug": "mawyalh"
+              },
+              "code": {
+                "id": "OM0214_mawyalh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_majaz-al-kabari",
+              "name": {
+                "local": "مجز الكبرى",
+                "en": "Majaz Al Kabari",
+                "slug": "majaz-al-kabari"
+              },
+              "code": {
+                "id": "OM0214_majaz-al-kabari",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_ghil-al-shabul",
+              "name": {
+                "local": "غيل الشبول",
+                "en": "Ghil Al Shabul",
+                "slug": "ghil-al-shabul"
+              },
+              "code": {
+                "id": "OM0214_ghil-al-shabul",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_falaj-al-qabayal",
+              "name": {
+                "local": "فلج القبايل",
+                "en": "Falaj Al Qabayal",
+                "slug": "falaj-al-qabayal"
+              },
+              "code": {
+                "id": "OM0214_falaj-al-qabayal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-afifah",
+              "name": {
+                "local": "العفيفة",
+                "en": "Al Afifah",
+                "slug": "al-afifah"
+              },
+              "code": {
+                "id": "OM0214_al-afifah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-hamabar",
+              "name": {
+                "local": "الهمبار",
+                "en": "Al Hamabar",
+                "slug": "al-hamabar"
+              },
+              "code": {
+                "id": "OM0214_al-hamabar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_majis",
+              "name": {
+                "local": "مجيس",
+                "en": "Majis",
+                "slug": "majis"
+              },
+              "code": {
+                "id": "OM0214_majis",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-sawyahrah",
+              "name": {
+                "local": "الصويحره",
+                "en": "Al Sawyahrah",
+                "slug": "al-sawyahrah"
+              },
+              "code": {
+                "id": "OM0214_al-sawyahrah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-awayanat",
+              "name": {
+                "local": "العوينات",
+                "en": "Al Awayanat",
+                "slug": "al-awayanat"
+              },
+              "code": {
+                "id": "OM0214_al-awayanat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-shabibat",
+              "name": {
+                "local": "الشبيبات",
+                "en": "Al Shabibat",
+                "slug": "al-shabibat"
+              },
+              "code": {
+                "id": "OM0214_al-shabibat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-hazirah",
+              "name": {
+                "local": "الحظيرة",
+                "en": "Al Hazirah",
+                "slug": "al-hazirah"
+              },
+              "code": {
+                "id": "OM0214_al-hazirah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-ghashabah",
+              "name": {
+                "local": "الغشبة",
+                "en": "Al Ghashabah",
+                "slug": "al-ghashabah"
+              },
+              "code": {
+                "id": "OM0214_al-ghashabah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-maltaqi",
+              "name": {
+                "local": "الملتقى",
+                "en": "Al Maltaqi",
+                "slug": "al-maltaqi"
+              },
+              "code": {
+                "id": "OM0214_al-maltaqi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-matarashah",
+              "name": {
+                "local": "المتعارشه",
+                "en": "Al Matarashah",
+                "slug": "al-matarashah"
+              },
+              "code": {
+                "id": "OM0214_al-matarashah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_wadi-al-jazi",
+              "name": {
+                "local": "وادى الجزى",
+                "en": "Wadi Al Jazi",
+                "slug": "wadi-al-jazi"
+              },
+              "code": {
+                "id": "OM0214_wadi-al-jazi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_hibi",
+              "name": {
+                "local": "حيبي",
+                "en": "Hibi",
+                "slug": "hibi"
+              },
+              "code": {
+                "id": "OM0214_hibi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_sayh-al-barir",
+              "name": {
+                "local": "سيح البرير",
+                "en": "Sayh Al Barir",
+                "slug": "sayh-al-barir"
+              },
+              "code": {
+                "id": "OM0214_sayh-al-barir",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-khawyariah",
+              "name": {
+                "local": "الخويرية",
+                "en": "Al Khawyariah",
+                "slug": "al-khawyariah"
+              },
+              "code": {
+                "id": "OM0214_al-khawyariah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_harat-al-shikh",
+              "name": {
+                "local": "حارة الشيخ",
+                "en": "Harat Al Shikh",
+                "slug": "harat-al-shikh"
+              },
+              "code": {
+                "id": "OM0214_harat-al-shikh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_al-khad",
+              "name": {
+                "local": "الخد",
+                "en": "Al Khad",
+                "slug": "al-khad"
+              },
+              "code": {
+                "id": "OM0214_al-khad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0214_falaj-al-auhi",
+              "name": {
+                "local": "فلج العوهي",
+                "en": "Falaj Al Auhi",
+                "slug": "falaj-al-auhi"
+              },
+              "code": {
+                "id": "OM0214_falaj-al-auhi",
+                "iso": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OM03",
+      "name": {
+        "local": "جنوب الباطنة",
+        "en": "Al Batinah South",
+        "slug": "al-batinah-south-om03"
+      },
+      "code": {
+        "id": "OM03",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0315",
+          "name": {
+            "local": "A Rustaq",
+            "en": "A Rustaq",
+            "slug": "a-rustaq-om0315"
+          },
+          "code": {
+            "id": "OM0315",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0316",
+          "name": {
+            "local": "العـوابي",
+            "en": "Al Awabi",
+            "slug": "al-awabi-om0316"
+          },
+          "code": {
+            "id": "OM0316",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0316_al-awabi-west",
+              "name": {
+                "local": "العوابي الغربية",
+                "en": "Al Awabi West",
+                "slug": "al-awabi-west"
+              },
+              "code": {
+                "id": "OM0316_al-awabi-west",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0316_al-hajar",
+              "name": {
+                "local": "الهجار",
+                "en": "Al Hajar",
+                "slug": "al-hajar"
+              },
+              "code": {
+                "id": "OM0316_al-hajar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0316_al-rami",
+              "name": {
+                "local": "الرامي",
+                "en": "Al Rami",
+                "slug": "al-rami"
+              },
+              "code": {
+                "id": "OM0316_al-rami",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0316_thaqab",
+              "name": {
+                "local": "ثقب",
+                "en": "Thaqab",
+                "slug": "thaqab"
+              },
+              "code": {
+                "id": "OM0316_thaqab",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0316_satal",
+              "name": {
+                "local": "سـتال",
+                "en": "Satal",
+                "slug": "satal"
+              },
+              "code": {
+                "id": "OM0316_satal",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0317",
+          "name": {
+            "local": "Al Masnaah",
+            "en": "Al Masnaah",
+            "slug": "al-masnaah-om0317"
+          },
+          "code": {
+            "id": "OM0317",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0318",
+          "name": {
+            "local": "بـركـاء",
+            "en": "Barka",
+            "slug": "barka-om0318"
+          },
+          "code": {
+            "id": "OM0318",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0318_qarahah-al-balush",
+              "name": {
+                "local": "قرحة البلوش",
+                "en": "Qarahah Al Balush",
+                "slug": "qarahah-al-balush"
+              },
+              "code": {
+                "id": "OM0318_qarahah-al-balush",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-ramis-north",
+              "name": {
+                "local": "الرميس الشمالية",
+                "en": "Al Ramis North",
+                "slug": "al-ramis-north"
+              },
+              "code": {
+                "id": "OM0318_al-ramis-north",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-maragh",
+              "name": {
+                "local": "المراغ",
+                "en": "Al Maragh",
+                "slug": "al-maragh"
+              },
+              "code": {
+                "id": "OM0318_al-maragh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_hayy-asam-west",
+              "name": {
+                "local": "حي عاصم الغربية",
+                "en": "Hayy Asam West",
+                "slug": "hayy-asam-west"
+              },
+              "code": {
+                "id": "OM0318_hayy-asam-west",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_halah-al-ajam",
+              "name": {
+                "local": "حلة العجم",
+                "en": "Halah Al Ajam",
+                "slug": "halah-al-ajam"
+              },
+              "code": {
+                "id": "OM0318_halah-al-ajam",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-basat",
+              "name": {
+                "local": "الباسط",
+                "en": "Al Basat",
+                "slug": "al-basat"
+              },
+              "code": {
+                "id": "OM0318_al-basat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-balah",
+              "name": {
+                "local": "البلة",
+                "en": "Al Balah",
+                "slug": "al-balah"
+              },
+              "code": {
+                "id": "OM0318_al-balah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-sumahan-south",
+              "name": {
+                "local": "الصومحان الجنوبية",
+                "en": "Al Sumahan South",
+                "slug": "al-sumahan-south"
+              },
+              "code": {
+                "id": "OM0318_al-sumahan-south",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-janinah",
+              "name": {
+                "local": "الجنينه",
+                "en": "Al Janinah",
+                "slug": "al-janinah"
+              },
+              "code": {
+                "id": "OM0318_al-janinah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-aqadah-west",
+              "name": {
+                "local": "العقدة الغربية",
+                "en": "Al Aqadah West",
+                "slug": "al-aqadah-west"
+              },
+              "code": {
+                "id": "OM0318_al-aqadah-west",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-sawadi-al-sahal",
+              "name": {
+                "local": "السوادي الساحل",
+                "en": "Al Sawadi Al Sahal",
+                "slug": "al-sawadi-al-sahal"
+              },
+              "code": {
+                "id": "OM0318_al-sawadi-al-sahal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_sawadi-al-hakaman",
+              "name": {
+                "local": "سوادي الحكمان",
+                "en": "Sawadi Al Hakaman",
+                "slug": "sawadi-al-hakaman"
+              },
+              "code": {
+                "id": "OM0318_sawadi-al-hakaman",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-jahilah-east",
+              "name": {
+                "local": "الجحيله (شرق)",
+                "en": "Al Jahilah (East)",
+                "slug": "al-jahilah-east"
+              },
+              "code": {
+                "id": "OM0318_al-jahilah-east",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-haram-south",
+              "name": {
+                "local": "الهرم الجنوبية",
+                "en": "Al Haram South",
+                "slug": "al-haram-south"
+              },
+              "code": {
+                "id": "OM0318_al-haram-south",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-marisi",
+              "name": {
+                "local": "المريصي",
+                "en": "Al Marisi",
+                "slug": "al-marisi"
+              },
+              "code": {
+                "id": "OM0318_al-marisi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-marighat",
+              "name": {
+                "local": "المريغات",
+                "en": "Al Marighat",
+                "slug": "al-marighat"
+              },
+              "code": {
+                "id": "OM0318_al-marighat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0318_al-aqir",
+              "name": {
+                "local": "العقير",
+                "en": "Al Aqir",
+                "slug": "al-aqir"
+              },
+              "code": {
+                "id": "OM0318_al-aqir",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0319",
+          "name": {
+            "local": "نـخـل",
+            "en": "Nakhal",
+            "slug": "nakhal-om0319"
+          },
+          "code": {
+            "id": "OM0319",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0319_bab-al-zafur-west",
+              "name": {
+                "local": "باب الظفور الغربية",
+                "en": "Bab Al Zafur West",
+                "slug": "bab-al-zafur-west"
+              },
+              "code": {
+                "id": "OM0319_bab-al-zafur-west",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0319_al-abid",
+              "name": {
+                "local": "الأبيض",
+                "en": "Al Abid",
+                "slug": "al-abid"
+              },
+              "code": {
+                "id": "OM0319_al-abid",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0319_buh",
+              "name": {
+                "local": "بــوه",
+                "en": "Buh",
+                "slug": "buh"
+              },
+              "code": {
+                "id": "OM0319_buh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0319_halaban",
+              "name": {
+                "local": "حلـبان",
+                "en": "Halaban",
+                "slug": "halaban"
+              },
+              "code": {
+                "id": "OM0319_halaban",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0319_al-safalah",
+              "name": {
+                "local": "السفاله",
+                "en": "Al Safalah",
+                "slug": "al-safalah"
+              },
+              "code": {
+                "id": "OM0319_al-safalah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0319_bab-al-zafur-north",
+              "name": {
+                "local": "باب الظفور الشمالية",
+                "en": "Bab Al Zafur North",
+                "slug": "bab-al-zafur-north"
+              },
+              "code": {
+                "id": "OM0319_bab-al-zafur-north",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0319_wadi-mastal",
+              "name": {
+                "local": "وادي مستل",
+                "en": "Wadi Mastal",
+                "slug": "wadi-mastal"
+              },
+              "code": {
+                "id": "OM0319_wadi-mastal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0319_al-tu",
+              "name": {
+                "local": "الـطـو",
+                "en": "Al Tu",
+                "slug": "al-tu"
+              },
+              "code": {
+                "id": "OM0319_al-tu",
+                "iso": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OM04",
+      "name": {
+        "local": "البريمي",
+        "en": "Al Buraymi",
+        "slug": "al-buraymi-om04"
+      },
+      "code": {
+        "id": "OM04",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0420",
+          "name": {
+            "local": "البريمي",
+            "en": "Al Buraimi",
+            "slug": "al-buraimi-om0420"
+          },
+          "code": {
+            "id": "OM0420",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0421",
+          "name": {
+            "local": "Mahdha",
+            "en": "Mahdha",
+            "slug": "mahdha-om0421"
+          },
+          "code": {
+            "id": "OM0421",
+            "iso": null
+          },
+          "village": []
+        }
+      ]
+    },
+    {
+      "id": "OM05",
+      "name": {
+        "local": "الظاهرة",
+        "en": "Al Dhahira",
+        "slug": "al-dhahira-om05"
+      },
+      "code": {
+        "id": "OM05",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0522",
+          "name": {
+            "local": "ضـنـك",
+            "en": "Dhank",
+            "slug": "dhank-om0522"
+          },
+          "code": {
+            "id": "OM0522",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0523",
+          "name": {
+            "local": "عبـري",
+            "en": "Ibri",
+            "slug": "ibri-om0523"
+          },
+          "code": {
+            "id": "OM0523",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0523_al-hayal",
+              "name": {
+                "local": "الهيال",
+                "en": "Al Hayal",
+                "slug": "al-hayal"
+              },
+              "code": {
+                "id": "OM0523_al-hayal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-hajar",
+              "name": {
+                "local": "الهجر",
+                "en": "Al Hajar",
+                "slug": "al-hajar"
+              },
+              "code": {
+                "id": "OM0523_al-hajar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_amala",
+              "name": {
+                "local": "عملا",
+                "en": "Amala",
+                "slug": "amala"
+              },
+              "code": {
+                "id": "OM0523_amala",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-mazam",
+              "name": {
+                "local": "المازم",
+                "en": "Al Mazam",
+                "slug": "al-mazam"
+              },
+              "code": {
+                "id": "OM0523_al-mazam",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_tanam",
+              "name": {
+                "local": "تنعم",
+                "en": "Tanam",
+                "slug": "tanam"
+              },
+              "code": {
+                "id": "OM0523_tanam",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_kawas",
+              "name": {
+                "local": "كاواس",
+                "en": "Kawas",
+                "slug": "kawas"
+              },
+              "code": {
+                "id": "OM0523_kawas",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-dariz",
+              "name": {
+                "local": "الدريز",
+                "en": "Al Dariz",
+                "slug": "al-dariz"
+              },
+              "code": {
+                "id": "OM0523_al-dariz",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-arad",
+              "name": {
+                "local": "العارض",
+                "en": "Al Arad",
+                "slug": "al-arad"
+              },
+              "code": {
+                "id": "OM0523_al-arad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-salif",
+              "name": {
+                "local": "السليف",
+                "en": "Al Salif",
+                "slug": "al-salif"
+              },
+              "code": {
+                "id": "OM0523_al-salif",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-martaf",
+              "name": {
+                "local": "المرتفع",
+                "en": "Al Martaf",
+                "slug": "al-martaf"
+              },
+              "code": {
+                "id": "OM0523_al-martaf",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-najid",
+              "name": {
+                "local": "النجيد",
+                "en": "Al Najid",
+                "slug": "al-najid"
+              },
+              "code": {
+                "id": "OM0523_al-najid",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-zahar",
+              "name": {
+                "local": "الظاهر",
+                "en": "Al Zahar",
+                "slug": "al-zahar"
+              },
+              "code": {
+                "id": "OM0523_al-zahar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_bat",
+              "name": {
+                "local": "بـات",
+                "en": "Bat",
+                "slug": "bat"
+              },
+              "code": {
+                "id": "OM0523_bat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_balad-al-shahum",
+              "name": {
+                "local": "بلاد الشهوم",
+                "en": "Balad Al Shahum",
+                "slug": "balad-al-shahum"
+              },
+              "code": {
+                "id": "OM0523_balad-al-shahum",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-ainin",
+              "name": {
+                "local": "العينين",
+                "en": "Al Ainin",
+                "slug": "al-ainin"
+              },
+              "code": {
+                "id": "OM0523_al-ainin",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_maqnayat",
+              "name": {
+                "local": "مقنيات",
+                "en": "Maqnayat",
+                "slug": "maqnayat"
+              },
+              "code": {
+                "id": "OM0523_maqnayat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_hayy-al-aqabah",
+              "name": {
+                "local": "حي العقبة",
+                "en": "Hayy Al Aqabah",
+                "slug": "hayy-al-aqabah"
+              },
+              "code": {
+                "id": "OM0523_hayy-al-aqabah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_kahanat",
+              "name": {
+                "local": "كهنـات",
+                "en": "Kahanat",
+                "slug": "kahanat"
+              },
+              "code": {
+                "id": "OM0523_kahanat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_hayy-al-nahdah",
+              "name": {
+                "local": "حي النهضة",
+                "en": "Hayy Al Nahdah",
+                "slug": "hayy-al-nahdah"
+              },
+              "code": {
+                "id": "OM0523_hayy-al-nahdah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_wadi-al-ain",
+              "name": {
+                "local": "وادي العين",
+                "en": "Wadi Al Ain",
+                "slug": "wadi-al-ain"
+              },
+              "code": {
+                "id": "OM0523_wadi-al-ain",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_majazi---al-balad",
+              "name": {
+                "local": "مجزي - البلاد",
+                "en": "Majazi - Al Balad",
+                "slug": "majazi---al-balad"
+              },
+              "code": {
+                "id": "OM0523_majazi---al-balad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_zaharalafawaras",
+              "name": {
+                "local": "ظاهرالفوارس",
+                "en": "Zaharalafawaras",
+                "slug": "zaharalafawaras"
+              },
+              "code": {
+                "id": "OM0523_zaharalafawaras",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-hail",
+              "name": {
+                "local": "الحيل",
+                "en": "Al Hail",
+                "slug": "al-hail"
+              },
+              "code": {
+                "id": "OM0523_al-hail",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-araqi",
+              "name": {
+                "local": "العراقي",
+                "en": "Al Araqi",
+                "slug": "al-araqi"
+              },
+              "code": {
+                "id": "OM0523_al-araqi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_maskan",
+              "name": {
+                "local": "مسكن",
+                "en": "Maskan",
+                "slug": "maskan"
+              },
+              "code": {
+                "id": "OM0523_maskan",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0523_al-mamur",
+              "name": {
+                "local": "المعمور",
+                "en": "Al Mamur",
+                "slug": "al-mamur"
+              },
+              "code": {
+                "id": "OM0523_al-mamur",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0524",
+          "name": {
+            "local": "ينقل",
+            "en": "Yanqul",
+            "slug": "yanqul-om0524"
+          },
+          "code": {
+            "id": "OM0524",
+            "iso": null
+          },
+          "village": []
+        }
+      ]
+    },
+    {
+      "id": "OM06",
+      "name": {
+        "local": "الوسطى",
+        "en": "Al Wusta",
+        "slug": "al-wusta-om06"
+      },
+      "code": {
+        "id": "OM06",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0625",
+          "name": {
+            "local": "Al Wusta",
+            "en": "Al Wusta",
+            "slug": "al-wusta-om0625"
+          },
+          "code": {
+            "id": "OM0625",
+            "iso": null
+          },
+          "village": []
+        }
+      ]
+    },
+    {
+      "id": "OM07",
+      "name": {
+        "local": "شمال الشرقية",
+        "en": "Ash Sharqiyah North",
+        "slug": "ash-sharqiyah-north-om07"
+      },
+      "code": {
+        "id": "OM07",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0726",
+          "name": {
+            "local": "المضيبي",
+            "en": "Al Mudhaibi",
+            "slug": "al-mudhaibi-om0726"
+          },
+          "code": {
+            "id": "OM0726",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0726_al-rudah",
+              "name": {
+                "local": "الروضه",
+                "en": "Al Rudah",
+                "slug": "al-rudah"
+              },
+              "code": {
+                "id": "OM0726_al-rudah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-madibi",
+              "name": {
+                "local": "المضيبي",
+                "en": "Al Madibi",
+                "slug": "al-madibi"
+              },
+              "code": {
+                "id": "OM0726_al-madibi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_samad-new",
+              "name": {
+                "local": "سمد الجديدة",
+                "en": "Samad New",
+                "slug": "samad-new"
+              },
+              "code": {
+                "id": "OM0726_samad-new",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-afalaj",
+              "name": {
+                "local": "الافلاج",
+                "en": "Al Afalaj",
+                "slug": "al-afalaj"
+              },
+              "code": {
+                "id": "OM0726_al-afalaj",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-alaya",
+              "name": {
+                "local": "العلياء",
+                "en": "Al Alaya",
+                "slug": "al-alaya"
+              },
+              "code": {
+                "id": "OM0726_al-alaya",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-fatah",
+              "name": {
+                "local": "الفتح",
+                "en": "Al Fatah",
+                "slug": "al-fatah"
+              },
+              "code": {
+                "id": "OM0726_al-fatah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-sawyarij",
+              "name": {
+                "local": "الصويريج",
+                "en": "Al Sawyarij",
+                "slug": "al-sawyarij"
+              },
+              "code": {
+                "id": "OM0726_al-sawyarij",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-khadara-west",
+              "name": {
+                "local": "الخضراء غرب",
+                "en": "Al Khadara West",
+                "slug": "al-khadara-west"
+              },
+              "code": {
+                "id": "OM0726_al-khadara-west",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-ainin",
+              "name": {
+                "local": "العينين",
+                "en": "Al Ainin",
+                "slug": "al-ainin"
+              },
+              "code": {
+                "id": "OM0726_al-ainin",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-makhtar",
+              "name": {
+                "local": "المخترع",
+                "en": "Al Makhtar",
+                "slug": "al-makhtar"
+              },
+              "code": {
+                "id": "OM0726_al-makhtar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_bad",
+              "name": {
+                "local": "بعد",
+                "en": "Bad",
+                "slug": "bad"
+              },
+              "code": {
+                "id": "OM0726_bad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-shariah",
+              "name": {
+                "local": "الشريعة",
+                "en": "Al Shariah",
+                "slug": "al-shariah"
+              },
+              "code": {
+                "id": "OM0726_al-shariah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-khashabah",
+              "name": {
+                "local": "الخشبة",
+                "en": "Al Khashabah",
+                "slug": "al-khashabah"
+              },
+              "code": {
+                "id": "OM0726_al-khashabah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-jarada",
+              "name": {
+                "local": "الجرداء",
+                "en": "Al Jarada",
+                "slug": "al-jarada"
+              },
+              "code": {
+                "id": "OM0726_al-jarada",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-sharaq",
+              "name": {
+                "local": "الشارق",
+                "en": "Al Sharaq",
+                "slug": "al-sharaq"
+              },
+              "code": {
+                "id": "OM0726_al-sharaq",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-zaharah",
+              "name": {
+                "local": "الزاهرة",
+                "en": "Al Zaharah",
+                "slug": "al-zaharah"
+              },
+              "code": {
+                "id": "OM0726_al-zaharah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_lazaq",
+              "name": {
+                "local": "لـزق",
+                "en": "Lazaq",
+                "slug": "lazaq"
+              },
+              "code": {
+                "id": "OM0726_lazaq",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-shibah",
+              "name": {
+                "local": "الشعيبه",
+                "en": "Al Shibah",
+                "slug": "al-shibah"
+              },
+              "code": {
+                "id": "OM0726_al-shibah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_abu-abali-al-sahal",
+              "name": {
+                "local": "ابو عبالي الساحل",
+                "en": "Abu Abali Al Sahal",
+                "slug": "abu-abali-al-sahal"
+              },
+              "code": {
+                "id": "OM0726_abu-abali-al-sahal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_maharah",
+              "name": {
+                "local": "محاره",
+                "en": "Maharah",
+                "slug": "maharah"
+              },
+              "code": {
+                "id": "OM0726_maharah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-qarim",
+              "name": {
+                "local": "القريم",
+                "en": "Al Qarim",
+                "slug": "al-qarim"
+              },
+              "code": {
+                "id": "OM0726_al-qarim",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_wadam-al-ghaf",
+              "name": {
+                "local": "ودام الغاف",
+                "en": "Wadam Al Ghaf",
+                "slug": "wadam-al-ghaf"
+              },
+              "code": {
+                "id": "OM0726_wadam-al-ghaf",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_wadam-al-sahal",
+              "name": {
+                "local": "ودام الساحل",
+                "en": "Wadam Al Sahal",
+                "slug": "wadam-al-sahal"
+              },
+              "code": {
+                "id": "OM0726_wadam-al-sahal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-tarif-north",
+              "name": {
+                "local": "الطريف الشمالية",
+                "en": "Al Tarif North",
+                "slug": "al-tarif-north"
+              },
+              "code": {
+                "id": "OM0726_al-tarif-north",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_baraj-al-khamis",
+              "name": {
+                "local": "برج آل خميس",
+                "en": "Baraj Al Khamis",
+                "slug": "baraj-al-khamis"
+              },
+              "code": {
+                "id": "OM0726_baraj-al-khamis",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-maghsar",
+              "name": {
+                "local": "المغسر",
+                "en": "Al Maghsar",
+                "slug": "al-maghsar"
+              },
+              "code": {
+                "id": "OM0726_al-maghsar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-maladah",
+              "name": {
+                "local": "الملدة",
+                "en": "Al Maladah",
+                "slug": "al-maladah"
+              },
+              "code": {
+                "id": "OM0726_al-maladah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-badiah",
+              "name": {
+                "local": "البديعة",
+                "en": "Al Badiah",
+                "slug": "al-badiah"
+              },
+              "code": {
+                "id": "OM0726_al-badiah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-qarat",
+              "name": {
+                "local": "القرط",
+                "en": "Al Qarat",
+                "slug": "al-qarat"
+              },
+              "code": {
+                "id": "OM0726_al-qarat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-sharas",
+              "name": {
+                "local": "الشرس",
+                "en": "Al Sharas",
+                "slug": "al-sharas"
+              },
+              "code": {
+                "id": "OM0726_al-sharas",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-masinah-west",
+              "name": {
+                "local": "المصينعة الغربية",
+                "en": "Al Masinah West",
+                "slug": "al-masinah-west"
+              },
+              "code": {
+                "id": "OM0726_al-masinah-west",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0726_al-qarihat",
+              "name": {
+                "local": "القريحات",
+                "en": "Al Qarihat",
+                "slug": "al-qarihat"
+              },
+              "code": {
+                "id": "OM0726_al-qarihat",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0727",
+          "name": {
+            "local": "القابل",
+            "en": "Al Qabil",
+            "slug": "al-qabil-om0727"
+          },
+          "code": {
+            "id": "OM0727",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0727_al-naba",
+              "name": {
+                "local": "النبـأ",
+                "en": "Al Naba",
+                "slug": "al-naba"
+              },
+              "code": {
+                "id": "OM0727_al-naba",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0727_al-madirab",
+              "name": {
+                "local": "المضيرب",
+                "en": "Al Madirab",
+                "slug": "al-madirab"
+              },
+              "code": {
+                "id": "OM0727_al-madirab",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0727_al-matrad",
+              "name": {
+                "local": "المعترض",
+                "en": "Al Matrad",
+                "slug": "al-matrad"
+              },
+              "code": {
+                "id": "OM0727_al-matrad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0727_al-qabal",
+              "name": {
+                "local": "القابل",
+                "en": "Al Qabal",
+                "slug": "al-qabal"
+              },
+              "code": {
+                "id": "OM0727_al-qabal",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0728",
+          "name": {
+            "local": "Al Wafi",
+            "en": "Al Wafi",
+            "slug": "al-wafi-om0728"
+          },
+          "code": {
+            "id": "OM0728",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0729",
+          "name": {
+            "local": "Biddiya",
+            "en": "Biddiya",
+            "slug": "biddiya-om0729"
+          },
+          "code": {
+            "id": "OM0729",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0730",
+          "name": {
+            "local": "ابـراء",
+            "en": "Ibra",
+            "slug": "ibra-om0730"
+          },
+          "code": {
+            "id": "OM0730",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0730_al-nasib",
+              "name": {
+                "local": "النصيب",
+                "en": "Al Nasib",
+                "slug": "al-nasib"
+              },
+              "code": {
+                "id": "OM0730_al-nasib",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_al-matrad",
+              "name": {
+                "local": "المعترض",
+                "en": "Al Matrad",
+                "slug": "al-matrad"
+              },
+              "code": {
+                "id": "OM0730_al-matrad",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_qafifah",
+              "name": {
+                "local": "قفيفة",
+                "en": "Qafifah",
+                "slug": "qafifah"
+              },
+              "code": {
+                "id": "OM0730_qafifah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_al-dakik",
+              "name": {
+                "local": "الدكيك",
+                "en": "Al Dakik",
+                "slug": "al-dakik"
+              },
+              "code": {
+                "id": "OM0730_al-dakik",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_al-thabati",
+              "name": {
+                "local": "الثابتي",
+                "en": "Al Thabati",
+                "slug": "al-thabati"
+              },
+              "code": {
+                "id": "OM0730_al-thabati",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_al-ihamadi",
+              "name": {
+                "local": "اليحمدي",
+                "en": "Al Ihamadi",
+                "slug": "al-ihamadi"
+              },
+              "code": {
+                "id": "OM0730_al-ihamadi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_al-najadi",
+              "name": {
+                "local": "النجادي",
+                "en": "Al Najadi",
+                "slug": "al-najadi"
+              },
+              "code": {
+                "id": "OM0730_al-najadi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_sayh-al-afiah",
+              "name": {
+                "local": "سيح العافية",
+                "en": "Sayh Al Afiah",
+                "slug": "sayh-al-afiah"
+              },
+              "code": {
+                "id": "OM0730_sayh-al-afiah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_al-safih",
+              "name": {
+                "local": "الصفيح",
+                "en": "Al Safih",
+                "slug": "al-safih"
+              },
+              "code": {
+                "id": "OM0730_al-safih",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0730_masarun",
+              "name": {
+                "local": "مصرون",
+                "en": "Masarun",
+                "slug": "masarun"
+              },
+              "code": {
+                "id": "OM0730_masarun",
+                "iso": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OM08",
+      "name": {
+        "local": "جنوب الشرقية",
+        "en": "Ash Sharqiyah South",
+        "slug": "ash-sharqiyah-south-om08"
+      },
+      "code": {
+        "id": "OM08",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0831",
+          "name": {
+            "local": "Jalan Bani",
+            "en": "Jalan Bani",
+            "slug": "jalan-bani-om0831"
+          },
+          "code": {
+            "id": "OM0831",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0831_al-sawyah",
+              "name": {
+                "local": "السويح",
+                "en": "Al Sawyah",
+                "slug": "al-sawyah"
+              },
+              "code": {
+                "id": "OM0831_al-sawyah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-maribi",
+              "name": {
+                "local": "المريبي",
+                "en": "Al Maribi",
+                "slug": "al-maribi"
+              },
+              "code": {
+                "id": "OM0831_al-maribi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-martaf-al-ashakharah",
+              "name": {
+                "local": "المرتفع ( الاشخرة )",
+                "en": "Al Martaf ( Al Ashakharah )",
+                "slug": "al-martaf-al-ashakharah"
+              },
+              "code": {
+                "id": "OM0831_al-martaf-al-ashakharah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-rawyas",
+              "name": {
+                "local": "الرويس",
+                "en": "Al Rawyas",
+                "slug": "al-rawyas"
+              },
+              "code": {
+                "id": "OM0831_al-rawyas",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-tahayam",
+              "name": {
+                "local": "الطحايم",
+                "en": "Al Tahayam",
+                "slug": "al-tahayam"
+              },
+              "code": {
+                "id": "OM0831_al-tahayam",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-bandar-new",
+              "name": {
+                "local": "البندر الجديد",
+                "en": "Al Bandar New",
+                "slug": "al-bandar-new"
+              },
+              "code": {
+                "id": "OM0831_al-bandar-new",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_sayh-al-ramath",
+              "name": {
+                "local": "سيح الرمث",
+                "en": "Sayh Al Ramath",
+                "slug": "sayh-al-ramath"
+              },
+              "code": {
+                "id": "OM0831_sayh-al-ramath",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-hadah",
+              "name": {
+                "local": "الحـده",
+                "en": "Al Hadah",
+                "slug": "al-hadah"
+              },
+              "code": {
+                "id": "OM0831_al-hadah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-sayh-east",
+              "name": {
+                "local": "السيح الشرقي",
+                "en": "Al Sayh East",
+                "slug": "al-sayh-east"
+              },
+              "code": {
+                "id": "OM0831_al-sayh-east",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_qarun",
+              "name": {
+                "local": "قــرون",
+                "en": "Qarun",
+                "slug": "qarun"
+              },
+              "code": {
+                "id": "OM0831_qarun",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_harat-al-souq",
+              "name": {
+                "local": "حارة السوق",
+                "en": "Harat Al Souq",
+                "slug": "harat-al-souq"
+              },
+              "code": {
+                "id": "OM0831_harat-al-souq",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_sayh-al-sadar",
+              "name": {
+                "local": "سيح الصادر",
+                "en": "Sayh Al Sadar",
+                "slug": "sayh-al-sadar"
+              },
+              "code": {
+                "id": "OM0831_sayh-al-sadar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_sayh-al-zabiri",
+              "name": {
+                "local": "سيح الزبيري",
+                "en": "Sayh Al Zabiri",
+                "slug": "sayh-al-zabiri"
+              },
+              "code": {
+                "id": "OM0831_sayh-al-zabiri",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_sayh-al-ala",
+              "name": {
+                "local": "سيح العلا",
+                "en": "Sayh Al Ala",
+                "slug": "sayh-al-ala"
+              },
+              "code": {
+                "id": "OM0831_sayh-al-ala",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_asilah",
+              "name": {
+                "local": "اصيله",
+                "en": "Asilah",
+                "slug": "asilah"
+              },
+              "code": {
+                "id": "OM0831_asilah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-litaq",
+              "name": {
+                "local": "الليتاق",
+                "en": "Al Litaq",
+                "slug": "al-litaq"
+              },
+              "code": {
+                "id": "OM0831_al-litaq",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-mahyawl",
+              "name": {
+                "local": "المحيول",
+                "en": "Al Mahyawl",
+                "slug": "al-mahyawl"
+              },
+              "code": {
+                "id": "OM0831_al-mahyawl",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-shabiah",
+              "name": {
+                "local": "الشعبية",
+                "en": "Al Shabiah",
+                "slug": "al-shabiah"
+              },
+              "code": {
+                "id": "OM0831_al-shabiah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_jawyarh",
+              "name": {
+                "local": "جويره",
+                "en": "Jawyarh",
+                "slug": "jawyarh"
+              },
+              "code": {
+                "id": "OM0831_jawyarh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-ashakhrah",
+              "name": {
+                "local": "الاشخره",
+                "en": "Al Ashakhrah",
+                "slug": "al-ashakhrah"
+              },
+              "code": {
+                "id": "OM0831_al-ashakhrah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_falaj-al-mashayakh",
+              "name": {
+                "local": "فلج المشايخ",
+                "en": "Falaj Al Mashayakh",
+                "slug": "falaj-al-mashayakh"
+              },
+              "code": {
+                "id": "OM0831_falaj-al-mashayakh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_sayh-qarihah",
+              "name": {
+                "local": "سيح قريحه",
+                "en": "Sayh Qarihah",
+                "slug": "sayh-qarihah"
+              },
+              "code": {
+                "id": "OM0831_sayh-qarihah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_abu-fashighah",
+              "name": {
+                "local": "ابو فشيغة",
+                "en": "Abu Fashighah",
+                "slug": "abu-fashighah"
+              },
+              "code": {
+                "id": "OM0831_abu-fashighah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_jahlah",
+              "name": {
+                "local": "جحلـه",
+                "en": "Jahlah",
+                "slug": "jahlah"
+              },
+              "code": {
+                "id": "OM0831_jahlah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_wadi-sal",
+              "name": {
+                "local": "وادي سال",
+                "en": "Wadi Sal",
+                "slug": "wadi-sal"
+              },
+              "code": {
+                "id": "OM0831_wadi-sal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-dafah",
+              "name": {
+                "local": "الدفـه",
+                "en": "Al Dafah",
+                "slug": "al-dafah"
+              },
+              "code": {
+                "id": "OM0831_al-dafah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_jawabi",
+              "name": {
+                "local": "جـوابي",
+                "en": "Jawabi",
+                "slug": "jawabi"
+              },
+              "code": {
+                "id": "OM0831_jawabi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_khawyamh",
+              "name": {
+                "local": "خـويمه",
+                "en": "Khawyamh",
+                "slug": "khawyamh"
+              },
+              "code": {
+                "id": "OM0831_khawyamh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-shabiah-old",
+              "name": {
+                "local": "الشعبية القديمه",
+                "en": "Al Shabiah Old",
+                "slug": "al-shabiah-old"
+              },
+              "code": {
+                "id": "OM0831_al-shabiah-old",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_al-labidah",
+              "name": {
+                "local": "اللبيدعه",
+                "en": "Al Labidah",
+                "slug": "al-labidah"
+              },
+              "code": {
+                "id": "OM0831_al-labidah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_shabah-al-aud",
+              "name": {
+                "local": "شعبة العود",
+                "en": "Shabah Al Aud",
+                "slug": "shabah-al-aud"
+              },
+              "code": {
+                "id": "OM0831_shabah-al-aud",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0831_sayh-sandah",
+              "name": {
+                "local": "سيح سنده",
+                "en": "Sayh Sandah",
+                "slug": "sayh-sandah"
+              },
+              "code": {
+                "id": "OM0831_sayh-sandah",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0832",
+          "name": {
+            "local": "مصـيره",
+            "en": "Masirah",
+            "slug": "masirah-om0832"
+          },
+          "code": {
+            "id": "OM0832",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0832_ras-halaf",
+              "name": {
+                "local": "راس حلف",
+                "en": "Ras Halaf",
+                "slug": "ras-halaf"
+              },
+              "code": {
+                "id": "OM0832_ras-halaf",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM0833",
+          "name": {
+            "local": "صـور",
+            "en": "Sur",
+            "slug": "sur-om0833"
+          },
+          "code": {
+            "id": "OM0833",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM0833_al-shariah",
+              "name": {
+                "local": "الشرية",
+                "en": "Al Shariah",
+                "slug": "al-shariah"
+              },
+              "code": {
+                "id": "OM0833_al-shariah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_al-rashah",
+              "name": {
+                "local": "الرشه",
+                "en": "Al Rashah",
+                "slug": "al-rashah"
+              },
+              "code": {
+                "id": "OM0833_al-rashah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_al-aijah",
+              "name": {
+                "local": "العيجه",
+                "en": "Al Aijah",
+                "slug": "al-aijah"
+              },
+              "code": {
+                "id": "OM0833_al-aijah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_al-bar",
+              "name": {
+                "local": "البر",
+                "en": "Al Bar",
+                "slug": "al-bar"
+              },
+              "code": {
+                "id": "OM0833_al-bar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_abu-qal",
+              "name": {
+                "local": "ابو قلع",
+                "en": "Abu Qal",
+                "slug": "abu-qal"
+              },
+              "code": {
+                "id": "OM0833_abu-qal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_al-falij",
+              "name": {
+                "local": "الفليج",
+                "en": "Al Falij",
+                "slug": "al-falij"
+              },
+              "code": {
+                "id": "OM0833_al-falij",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_hawajar",
+              "name": {
+                "local": "حواجر",
+                "en": "Hawajar",
+                "slug": "hawajar"
+              },
+              "code": {
+                "id": "OM0833_hawajar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_al-rasagh",
+              "name": {
+                "local": "الرصاغ",
+                "en": "Al Rasagh",
+                "slug": "al-rasagh"
+              },
+              "code": {
+                "id": "OM0833_al-rasagh",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_ras-al-had",
+              "name": {
+                "local": "رأس الحد",
+                "en": "Ras Al Had",
+                "slug": "ras-al-had"
+              },
+              "code": {
+                "id": "OM0833_ras-al-had",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_qaran-bu-abas",
+              "name": {
+                "local": "قرن بو عباس",
+                "en": "Qaran Bu Abas",
+                "slug": "qaran-bu-abas"
+              },
+              "code": {
+                "id": "OM0833_qaran-bu-abas",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_qalahat",
+              "name": {
+                "local": "قلهات",
+                "en": "Qalahat",
+                "slug": "qalahat"
+              },
+              "code": {
+                "id": "OM0833_qalahat",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_tayauwi",
+              "name": {
+                "local": "طيـوي",
+                "en": "Tayauwi",
+                "slug": "tayauwi"
+              },
+              "code": {
+                "id": "OM0833_tayauwi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_qab",
+              "name": {
+                "local": "قعب",
+                "en": "Qab",
+                "slug": "qab"
+              },
+              "code": {
+                "id": "OM0833_qab",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_al-ais",
+              "name": {
+                "local": "العيص",
+                "en": "Al Ais",
+                "slug": "al-ais"
+              },
+              "code": {
+                "id": "OM0833_al-ais",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_harahalakharba",
+              "name": {
+                "local": "حارةالكهرباء",
+                "en": "Harahalakharba",
+                "slug": "harahalakharba"
+              },
+              "code": {
+                "id": "OM0833_harahalakharba",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_sayh-al-matar",
+              "name": {
+                "local": "سيح المطار",
+                "en": "Sayh Al Matar",
+                "slug": "sayh-al-matar"
+              },
+              "code": {
+                "id": "OM0833_sayh-al-matar",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_al-jazir",
+              "name": {
+                "local": "الجزير",
+                "en": "Al Jazir",
+                "slug": "al-jazir"
+              },
+              "code": {
+                "id": "OM0833_al-jazir",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM0833_rinih",
+              "name": {
+                "local": "رعينيه",
+                "en": "Rinih",
+                "slug": "rinih"
+              },
+              "code": {
+                "id": "OM0833_rinih",
+                "iso": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OM09",
+      "name": {
+        "local": "ظفار",
+        "en": "Dhofar",
+        "slug": "dhofar-om09"
+      },
+      "code": {
+        "id": "OM09",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM0934",
+          "name": {
+            "local": "Al Halaniyat Islands",
+            "en": "Al Halaniyat Islands",
+            "slug": "al-halaniyat-islands-om0934"
+          },
+          "code": {
+            "id": "OM0934",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0935",
+          "name": {
+            "local": "Marbat",
+            "en": "Marbat",
+            "slug": "marbat-om0935"
+          },
+          "code": {
+            "id": "OM0935",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0936",
+          "name": {
+            "local": "مقشن",
+            "en": "Muqshin",
+            "slug": "muqshin-om0936"
+          },
+          "code": {
+            "id": "OM0936",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0937",
+          "name": {
+            "local": "صــلالـة",
+            "en": "Salalah",
+            "slug": "salalah-om0937"
+          },
+          "code": {
+            "id": "OM0937",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0938",
+          "name": {
+            "local": "Sudh",
+            "en": "Sudh",
+            "slug": "sudh-om0938"
+          },
+          "code": {
+            "id": "OM0938",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0939",
+          "name": {
+            "local": "طاقة",
+            "en": "Taqah",
+            "slug": "taqah-om0939"
+          },
+          "code": {
+            "id": "OM0939",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM0940",
+          "name": {
+            "local": "ثمريت",
+            "en": "Thumrait",
+            "slug": "thumrait-om0940"
+          },
+          "code": {
+            "id": "OM0940",
+            "iso": null
+          },
+          "village": []
+        }
+      ]
+    },
+    {
+      "id": "OM10",
+      "name": {
+        "local": "مسندم",
+        "en": "Musandam",
+        "slug": "musandam-om10"
+      },
+      "code": {
+        "id": "OM10",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM1041",
+          "name": {
+            "local": "Al Khasab",
+            "en": "Al Khasab",
+            "slug": "al-khasab-om1041"
+          },
+          "code": {
+            "id": "OM1041",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM1042",
+          "name": {
+            "local": "Bukha",
+            "en": "Bukha",
+            "slug": "bukha-om1042"
+          },
+          "code": {
+            "id": "OM1042",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM1043",
+          "name": {
+            "local": "Diba",
+            "en": "Diba",
+            "slug": "diba-om1043"
+          },
+          "code": {
+            "id": "OM1043",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM1044",
+          "name": {
+            "local": "Madha",
+            "en": "Madha",
+            "slug": "madha-om1044"
+          },
+          "code": {
+            "id": "OM1044",
+            "iso": null
+          },
+          "village": []
+        }
+      ]
+    },
+    {
+      "id": "OM11",
+      "name": {
+        "local": "مسقط",
+        "en": "Muscat",
+        "slug": "muscat-om11"
+      },
+      "code": {
+        "id": "OM11",
+        "iso": null
+      },
+      "wilayat": [
+        {
+          "id": "OM1145",
+          "name": {
+            "local": "A Seeb",
+            "en": "A Seeb",
+            "slug": "a-seeb-om1145"
+          },
+          "code": {
+            "id": "OM1145",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM1146",
+          "name": {
+            "local": "Bausher",
+            "en": "Bausher",
+            "slug": "bausher-om1146"
+          },
+          "code": {
+            "id": "OM1146",
+            "iso": null
+          },
+          "village": []
+        },
+        {
+          "id": "OM1147",
+          "name": {
+            "local": "مسـقط",
+            "en": "Muscat",
+            "slug": "muscat-om1147"
+          },
+          "code": {
+            "id": "OM1147",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM1147_sidab",
+              "name": {
+                "local": "سـداب",
+                "en": "Sidab",
+                "slug": "sidab"
+              },
+              "code": {
+                "id": "OM1147_sidab",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1147_al-khairan",
+              "name": {
+                "local": "الخيران",
+                "en": "Al Khairan",
+                "slug": "al-khairan"
+              },
+              "code": {
+                "id": "OM1147_al-khairan",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1147_mayabin",
+              "name": {
+                "local": "ميابين",
+                "en": "Mayabin",
+                "slug": "mayabin"
+              },
+              "code": {
+                "id": "OM1147_mayabin",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1147_al-sifah",
+              "name": {
+                "local": "السيفة",
+                "en": "Al Sifah",
+                "slug": "al-sifah"
+              },
+              "code": {
+                "id": "OM1147_al-sifah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1147_al-rawayah",
+              "name": {
+                "local": "الراوية",
+                "en": "Al Rawayah",
+                "slug": "al-rawayah"
+              },
+              "code": {
+                "id": "OM1147_al-rawayah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1147_qantab",
+              "name": {
+                "local": "قنتب",
+                "en": "Qantab",
+                "slug": "qantab"
+              },
+              "code": {
+                "id": "OM1147_qantab",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1147_yiti",
+              "name": {
+                "local": "يتـي",
+                "en": "Yiti",
+                "slug": "yiti"
+              },
+              "code": {
+                "id": "OM1147_yiti",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM1148",
+          "name": {
+            "local": "مطرح",
+            "en": "Muttrah",
+            "slug": "muttrah-om1148"
+          },
+          "code": {
+            "id": "OM1148",
+            "iso": null
+          },
+          "village": [
+            {
+              "id": "OM1148_al-washal",
+              "name": {
+                "local": "الوشل",
+                "en": "Al Washal",
+                "slug": "al-washal"
+              },
+              "code": {
+                "id": "OM1148_al-washal",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_ruwi",
+              "name": {
+                "local": "روي",
+                "en": "Ruwi",
+                "slug": "ruwi"
+              },
+              "code": {
+                "id": "OM1148_ruwi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_wadi-kabir",
+              "name": {
+                "local": "الوادي الكبير",
+                "en": "Wadi Kabir",
+                "slug": "wadi-kabir"
+              },
+              "code": {
+                "id": "OM1148_wadi-kabir",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_halah-al-saghah",
+              "name": {
+                "local": "حلة الصاغة",
+                "en": "Halah Al Saghah",
+                "slug": "halah-al-saghah"
+              },
+              "code": {
+                "id": "OM1148_halah-al-saghah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_halah-al-qarin",
+              "name": {
+                "local": "حلة القرين",
+                "en": "Halah Al Qarin",
+                "slug": "halah-al-qarin"
+              },
+              "code": {
+                "id": "OM1148_halah-al-qarin",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_al-wutayyah",
+              "name": {
+                "local": "الوطيه",
+                "en": "Al Wutayyah",
+                "slug": "al-wutayyah"
+              },
+              "code": {
+                "id": "OM1148_al-wutayyah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_darsait-coast",
+              "name": {
+                "local": "دارسيت الساحل",
+                "en": "Darsait Coast",
+                "slug": "darsait-coast"
+              },
+              "code": {
+                "id": "OM1148_darsait-coast",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_wadi-adi",
+              "name": {
+                "local": "وادي عدي",
+                "en": "Wadi Adi",
+                "slug": "wadi-adi"
+              },
+              "code": {
+                "id": "OM1148_wadi-adi",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_al-walajah",
+              "name": {
+                "local": "الولجة",
+                "en": "Al Walajah",
+                "slug": "al-walajah"
+              },
+              "code": {
+                "id": "OM1148_al-walajah",
+                "iso": null
+              }
+            },
+            {
+              "id": "OM1148_al-zahiyah",
+              "name": {
+                "local": "الزاهيه",
+                "en": "Al Zahiyah",
+                "slug": "al-zahiyah"
+              },
+              "code": {
+                "id": "OM1148_al-zahiyah",
+                "iso": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "OM1149",
+          "name": {
+            "local": "Quriyat",
+            "en": "Quriyat",
+            "slug": "quriyat-om1149"
+          },
+          "code": {
+            "id": "OM1149",
+            "iso": null
+          },
+          "village": []
+        }
+      ]
+    }
+  ]
+}
